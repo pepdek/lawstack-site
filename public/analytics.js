@@ -124,7 +124,7 @@
       }
 
       var href = target.getAttribute('href') || '';
-      if (/\.(pdf|xlsx|xls|docx|doc|zip|csv|pptx)(\?.*)?$/i.test(href)) {
+      if (/\.(pdf|xlsx|xls|docx|doc|zip|csv|pptx)(\?.*)?$/i.test(href) || /^\/download(\?|$)/i.test(href)) {
         track('file_download', {
           file_name: href.split('/').pop() || href,
           link_url: target.href || href,

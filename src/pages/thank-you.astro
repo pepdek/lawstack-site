@@ -23,26 +23,46 @@ catalog['full-stack-lifetime'] = {
 
 <Base
   title="Thank you for your order"
-  description="Your LawStack order is confirmed. We'll email your files within 24 hours."
+  description="Your LawStack order is confirmed and your private download is ready."
   noindex={true}
 >
   <div data-ga-purchase-catalog={JSON.stringify(catalog)}>
     <p class="kicker">Order confirmed</p>
-    <h1>Thank you for your order.</h1>
-    <p class="lede">
-      Your payment for <strong data-purchased-item>your LawStack kit</strong> was received through Stripe.
+    <h1 data-order-heading>Confirming your order...</h1>
+    <p class="lede" data-order-lede>
+      We're verifying your Stripe payment and preparing your private download link.
     </p>
-    <div class="callout">
-      <h2>How you will get your files</h2>
+
+    <div class="callout" data-order-loading>
+      <p>Checking your order with Stripe. This usually takes a second.</p>
+    </div>
+
+    <div class="callout" data-order-ready hidden>
+      <h2>Your files are ready</h2>
       <p>
-        <strong>We'll email your files within 24 hours</strong> to the email address you entered at checkout,
-        along with your Stripe receipt.
+        Order for <strong data-purchased-item>your LawStack kit</strong>. Click below to download your ZIP archive:
+      </p>
+      <div data-download-list style="display:flex;flex-direction:column;gap:0.75rem;margin:1.25rem 0;"></div>
+      <p data-order-expiry>
+        Your download links stay active for <strong>30 days</strong> after purchase. Bookmark this page if you want to download again later.
       </p>
       <p>
-        Need a receipt copy or have a question about your order? Email{' '}
+        Need a receipt copy, a fresh link after 30 days, or have a question about your files? Email{' '}
         <a href="mailto:team@lawstack.co">team@lawstack.co</a>.
       </p>
     </div>
+
+    <div class="callout" data-order-error hidden>
+      <h2>We couldn't load your download yet</h2>
+      <p data-order-error-msg>
+        This page needs a valid Stripe order link to unlock your files.
+      </p>
+      <p>
+        If you just completed checkout, wait a few seconds and refresh this page. Still stuck? Email{' '}
+        <a href="mailto:team@lawstack.co">team@lawstack.co</a> with your Stripe receipt and we'll help right away.
+      </p>
+    </div>
+
     <p>
       <a class="btn btn-secondary" href="/store/">Back to the store</a>{' '}
       <a class="btn btn-secondary" href="/guides/">Read the free guides</a>

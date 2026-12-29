@@ -9,7 +9,7 @@ export const checkout = {
   provider: 'stripe-payment-links' as 'polar' | 'payhip' | 'stripe-payment-links',
   providerName: 'Stripe',
   providerUrl: 'https://stripe.com',
-  live: false,
+  live: true,
   urls: {
     '3l-to-solo-decision-kit': 'https://buy.stripe.com/7sY00j0hjfEM0TOf049Zm0q',
     '90-day-firm-launch-checklist': 'https://buy.stripe.com/3cIcN5c01gIQ4605pu9Zm0r',
