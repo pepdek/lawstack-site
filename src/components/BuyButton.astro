@@ -1,6 +1,7 @@
 ---
 import { checkoutHref, isCheckoutLive, type CheckoutId } from '../config/checkout';
 import { formatUsd } from '../config/pricing';
+import RefundNote from './RefundNote.astro';
 
 interface Props {
   id: CheckoutId;
@@ -25,6 +26,7 @@ const href = checkoutHref(id);
   {label} · {formatUsd(price)}
   {!live && <span class="visually-hidden"> (checkout placeholder)</span>}
 </a>
+<RefundNote />
 {!live && <p class="small muted">Checkout is not open yet. No payment will be taken.</p>}
 
 <style>

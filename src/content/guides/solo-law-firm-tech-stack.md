@@ -1,6 +1,6 @@
 ---
 title: "The Solo Law Firm Tech Stack: Every Tool You Need and What It Costs per Month"
-description: "A lean, standard, and growth stack for a new solo, with dated prices where vendors publish them and placeholders where they do not."
+description: "A lean, standard, and growth stack for a new solo, with dated prices where vendors publish them and unverified rows where they do not."
 updated: "2026-12-29"
 affiliates: true
 ---

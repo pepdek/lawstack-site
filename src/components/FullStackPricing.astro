@@ -1,0 +1,28 @@
+---
+import { pricing, formatUsd } from '../config/pricing';
+import BuyButton from './BuyButton.astro';
+---
+
+<section class="section" aria-labelledby="full-stack-pricing-heading">
+  <p class="kicker">Full Stack pricing</p>
+  <h2 id="full-stack-pricing-heading">All 15 products, with lifetime updates.</h2>
+  <p>
+    Bought separately, the 15 products cost <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
+    Full Stack + lifetime updates is {formatUsd(pricing.fullStack.lifetimeUpdates)}.
+  </p>
+  <div class="pricing-cards pricing-cards-single">
+    <article class="price-card target">
+      <span class="badge">Best value</span>
+      <h3>Full Stack + lifetime updates</h3>
+      <p>
+        <span class="strike">{formatUsd(pricing.allSeparately)}</span>
+        <span class="price"> {formatUsd(pricing.fullStack.lifetimeUpdates)}</span>
+      </p>
+      <p>All 15 products, plus every future update and new product added to the Full Stack. Instant download after checkout. Licensed for use in your own firm.</p>
+      <BuyButton id="full-stack-lifetime" price={pricing.fullStack.lifetimeUpdates} label="Buy Full Stack" name="LawStack Full Stack + Lifetime Updates" />
+    </article>
+  </div>
+  <p class="small muted">
+    Prefer a smaller set? <a href="/store/bundles/">Category bundles</a> start at {formatUsd(59)}.
+  </p>
+</section>

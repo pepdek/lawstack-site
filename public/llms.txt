@@ -1,21 +1,23 @@
 # LawStack
 
-> DIY tools, prices, templates, and AI workflows for solos and firms of up to 5 attorneys, from 3L through a $1M/year practice. One-time downloads. No coaching contract. No monthly fee.
+> Editable templates, checklists, and spreadsheets for solos and firms of up to 5 attorneys. Instant download. Licensed for use in your own firm. Pay once. No coaching contract. No monthly fee.
 
-LawStack is a faceless publishing site. It is not a law firm. Pages are business and operations material. Not legal advice. No attorney-client relationship. Rules vary by state.
+LawStack publishes business and operations material for lawyers. It is not a law firm. Not legal advice. No attorney-client relationship. Rules vary by state.
+
+Payments are processed by Stripe. After purchase, the buyer gets an instant download page. The download link is valid for 30 days. 7-day money-back guarantee: email team@lawstack.co within 7 days of purchase for a full refund.
 
 Canonical site: https://lawstack.co
 
 ## Key pages
 
-- [Home](https://lawstack.co/): positioning, stages, stacks, and Full Stack pricing
+- [Home](https://lawstack.co/): templates, stages, stacks, and Full Stack pricing
 - [Stages](https://lawstack.co/stages/3l-bar-prep/): five stage guides from 3L to a $1M year
-- [Stacks](https://lawstack.co/stacks/): named vendor stacks with dated prices or unverified placeholders
+- [Stacks](https://lawstack.co/stacks/): named vendor stacks with dated prices or unverified prices
 - [Guides](https://lawstack.co/guides/): buying and operations guides
 - [Guides RSS](https://lawstack.co/guides/rss.xml): guide feed
 - [Store](https://lawstack.co/store/): 15 one-time downloads
-- [Full Stack](https://lawstack.co/store/full-stack/): all 15 products, with lifetime-updates pricing
-- [Newsletter](https://lawstack.co/newsletter/): The Weekly Stack
+- [Full Stack](https://lawstack.co/store/full-stack/): all 15 products with lifetime updates, $149
+- [Updates](https://lawstack.co/newsletter/): email team@lawstack.co
 - [About and disclosures](https://lawstack.co/about/)
 - [Affiliate disclosure](https://lawstack.co/affiliate-disclosure/)
 - [Disclaimer](https://lawstack.co/disclaimer/)

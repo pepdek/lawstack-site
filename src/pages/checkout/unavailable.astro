@@ -1,24 +1,23 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { checkout } from '../../config/checkout';
 ---
 
 <Base
-  title="Checkout not connected"
-  description="LawStack checkout is not connected yet. Polar checkout links will be added before sales open."
+  title="Checkout unavailable"
+  description="This LawStack checkout link is not available. No payment was taken."
   noindex
 >
-  <h1>Checkout is not connected yet</h1>
+  <h1>Checkout is not available</h1>
   <p class="lede">
-    The buy button for <strong data-checkout-item>this product</strong> is a placeholder. No payment was taken.
+    The buy button for <strong data-checkout-item>this product</strong> did not open a live checkout. No payment was taken.
   </p>
   <p>
-    Sales will run through {checkout.providerName}, a merchant of record that handles payment, sales
-    tax, and file delivery. Checkout is not open on this preview.
+    Return to the store and use the buy button on the product page. If you already paid and need
+    help with a download, email <a href="mailto:team@lawstack.co">team@lawstack.co</a>.
   </p>
   <p>
     <a class="btn btn-secondary" href="/store/">Back to the store</a>
-    <a class="btn btn-primary" href="/newsletter/">Get The Weekly Stack</a>
+    <a class="btn btn-primary" href="mailto:team@lawstack.co">Email the team</a>
   </p>
 </Base>
 

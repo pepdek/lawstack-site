@@ -9,8 +9,8 @@ import { guides } from '../../data/nav';
 >
   <h1>Guides</h1>
   <p class="lede">
-    Practical buying guides. Search volumes were not checked before these titles were chosen. Vendor
-    prices are dated or marked unverified.
+    Practical buying guides for new solo and small-firm lawyers. Vendor prices are dated or marked
+    unverified.
   </p>
   <p class="small"><a href="/guides/rss.xml">RSS feed for guides</a></p>
   <ol>
@@ -18,7 +18,6 @@ import { guides } from '../../data/nav';
       guides.map((guide) => (
         <li>
           <a href={`/guides/${guide.slug}/`}>{guide.title}</a>
-          {guide.cornerstone && <span class="small muted"> · cornerstone</span>}
         </li>
       ))
     }

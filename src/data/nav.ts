@@ -131,5 +131,5 @@ export const mainNav = [
   { href: '/stacks/', label: 'Stacks' },
   { href: '/guides/', label: 'Guides' },
   { href: '/store/', label: 'Store' },
-  { href: '/newsletter/', label: 'Newsletter' },
+  { href: '/newsletter/', label: 'Updates' },
 ] as const;

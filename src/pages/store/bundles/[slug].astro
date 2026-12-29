@@ -4,7 +4,7 @@ import BuyButton from '../../../components/BuyButton.astro';
 import Disclaimer from '../../../components/Disclaimer.astro';
 import { bundles } from '../../../data/bundles';
 import { getProduct } from '../../../data/products';
-import { formatUsd, pricing } from '../../../config/pricing';
+import { formatUsd } from '../../../config/pricing';
 import { site } from '../../../config/site';
 
 export function getStaticPaths() {
@@ -55,14 +55,9 @@ const schema = {
       ))
     }
   </ul>
+  <p class="small">One-time download. Instant download after checkout. Licensed for use in your own firm.</p>
   <BuyButton id={bundle.checkoutId} price={bundle.price} label={`Buy ${bundle.name}`} name={bundle.name} />
-  <h2>Planned checkout add-ons</h2>
-  <ul>
-    <li>Add the AI Prompt Pack: +{formatUsd(pricing.bumps.aiPromptPack)} (estimate)</li>
-    <li>Add lifetime updates: +{formatUsd(pricing.bumps.lifetimeUpdates)} (estimate)</li>
-  </ul>
   <p>
-    After purchase, the planned upsell is to upgrade to Full Stack + lifetime updates and pay only the
-    difference. <a href="/store/full-stack/">See Full Stack</a>.
+    Want every product, plus future updates? <a href="/store/full-stack/">See Full Stack + lifetime updates</a>.
   </p>
 </Base>

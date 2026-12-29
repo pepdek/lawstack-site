@@ -17,7 +17,7 @@ From [smith.ai/pricing](https://smith.ai/pricing):
 
 The page also lists per-call add-ons such as appointment booking and conflict checks. Confirm current add-on prices before you enable them.
 
-Other answering services exist. Their prices were not verified for this v1 and are not listed here.
+Other answering services exist. Their prices were not verified and are not listed here.
 
 ## How to decide
 
@@ -27,6 +27,6 @@ Other answering services exist. Their prices were not verified for this v1 and a
 4. Write the intake script the receptionist will follow.
 5. Decide what may be said about fees and availability.
 
-Smith.ai’s affiliate program, as described on its public page, is a discount on the affiliate’s own bill, not a cash commission. It is a weak fit for this site. The link above is the official pricing page.
+The link above is Smith.ai’s official pricing page.
 
-See [intake stack](/stacks/intake-reception/).
+See [intake stack](/stacks/intake-reception/). The [Intake & Speed-to-Lead SOP](/store/intake-speed-to-lead-sop/) is the intake script, callback workflow, follow-up messages, form, and lead tracker a receptionist or a solo can follow.

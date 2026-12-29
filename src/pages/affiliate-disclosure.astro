@@ -1,45 +1,33 @@
 ---
 import Base from '../layouts/Base.astro';
-import { affiliates } from '../config/affiliates';
+import { anyAffiliateLive } from '../config/affiliates';
+
+const live = anyAffiliateLive();
 ---
 
 <Base
   title="Affiliate disclosure"
-  description="How LawStack uses affiliate links, and which programs are still placeholders."
+  description="How LawStack uses affiliate links, and whether vendor links currently earn a commission."
 >
   <h1>Affiliate disclosure</h1>
   <p>
     LawStack may earn a commission if you buy through an affiliate link. That commission does not
     change the price you pay. Rankings and recommendations are not sold.
   </p>
-  <p>
-    As of this v1 publish, affiliate programs are not approved. Vendor names currently link to
-    official sites. When a program is approved, the affiliate URL will be added in one config file
-    and those links will be marked.
-  </p>
-  <h2>Programs tracked in the config</h2>
-  <div class="table-wrap">
-    <table>
-      <thead>
-        <tr>
-          <th scope="col">Program</th>
-          <th scope="col">Status</th>
-          <th scope="col">Notes from the public program page</th>
-        </tr>
-      </thead>
-      <tbody>
-        {
-          Object.values(affiliates).map((program) => (
-            <tr>
-              <td>{program.name}</td>
-              <td>{program.approved ? 'Approved' : 'Placeholder — not approved'}</td>
-              <td>{program.notes}</td>
-            </tr>
-          ))
-        }
-      </tbody>
-    </table>
-  </div>
+  {
+    live ? (
+      <p>
+        Some vendor links on this site are affiliate links. Those links are marked. See the notice
+        on pages that use them.
+      </p>
+    ) : (
+      <p>
+        Right now, vendor names link to official sites. LawStack does not currently earn a
+        commission from those links. If that changes, affiliate links will be marked and this page
+        will say so.
+      </p>
+    )
+  }
   <p>
     This disclosure follows the FTC’s expectation that material connections be stated clearly. If a
     page contains an affiliate link, it also shows a short notice near the top.

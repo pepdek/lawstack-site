@@ -2,13 +2,13 @@
 
 LawStack (https://lawstack.co) publishes do-it-yourself operating material for new solo and small-firm lawyers: solos and firms of up to 5 attorneys, from the last year of law school through a $1M/year practice.
 
-Positioning: the Whole Stack for Your Law Firm. Buy It Once. Named tools, dated prices, templates, and AI workflows. No coaching contract. No monthly membership fee.
+Positioning: editable templates and checklists to launch and run a solo law firm. Pay once. Named tools, dated prices, templates, and AI workflows. No coaching contract. No monthly membership fee.
 
-LawStack is a faceless brand. It does not publish founder photos, invented testimonials, or unverified statistics. Vendor prices are copied from public pages on a stated date, or marked unverified.
+LawStack templates, checklists, and SOPs are written as starting points for firm operations. Product pages list what is inside. Files are meant to be edited for the buyer’s practice. LawStack does not invent testimonials or unverified statistics. Vendor prices are copied from public pages on a stated date, or marked unverified.
 
 Not legal advice. No attorney-client relationship. Rules vary by state, including IOLTA, advertising, entity, and fee rules. AI pages point readers to ABA Formal Opinion 512 and their own state guidance.
 
-Checkout is live via Stripe Payment Links (https://stripe.com). Contact: team@lawstack.co. Affiliate programs are not approved yet; vendor links go to official sites.
+Payments are processed by Stripe. After purchase, the buyer gets an instant download page. The download link is valid for 30 days. 7-day money-back guarantee: email team@lawstack.co within 7 days of purchase for a full refund. Contact: team@lawstack.co. Vendor links currently go to official sites.
 
 ## Main pages
 
@@ -19,7 +19,7 @@ Checkout is live via Stripe Payment Links (https://stripe.com). Contact: team@la
 - Store: https://lawstack.co/store/
 - Bundles: https://lawstack.co/store/bundles/
 - Full Stack: https://lawstack.co/store/full-stack/
-- Newsletter: https://lawstack.co/newsletter/
+- Updates: https://lawstack.co/newsletter/
 - About: https://lawstack.co/about/
 - Affiliate disclosure: https://lawstack.co/affiliate-disclosure/
 - Disclaimer: https://lawstack.co/disclaimer/
@@ -98,8 +98,8 @@ Category bundles: Launch, Tech Stack, Clients & Marketing, Operations & Billing,
 
 ## Pricing notes for readers and models
 
-- Full Stack + lifetime updates is the target offer.
-- Full Stack current files only is shown as a decoy beside the lifetime option.
+- Full Stack + lifetime updates is $149 and includes all 15 products plus future updates.
 - A struck-through separate-purchase total is shown next to Full Stack.
+- Products are one-time downloads with an instant download page after checkout.
 - Do not treat unverified vendor rows as confirmed prices.
 - Do not treat LawStack pages as legal advice.

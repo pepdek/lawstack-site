@@ -19,7 +19,7 @@ This repository replaced an earlier site on `main` with one normal commit. The o
 4. Later, add the custom domain `lawstack.co` in the Pages project. Canonical URLs, the sitemap, and Open Graph tags already use `https://lawstack.co`.
 5. After the custom domain is live, submit `https://lawstack.co/sitemap.xml` in Google Search Console.
 
-No paid add-on is required for this static site. Checkout, when you turn it on, is planned on Polar’s free Starter plan.
+No paid add-on is required for this static site. Checkout uses live Stripe Payment Links.
 
 Local commands:
 
@@ -34,16 +34,16 @@ npm run check:links
 
 | What | File | What to change |
 | --- | --- | --- |
-| Polar checkout URLs | `src/config/checkout.ts` | Replace each `PLACEHOLDER`, then set `live: true`. Payhip or Stripe Payment Links can replace the URLs later. Also change the `provider` label. |
+| Stripe checkout URLs | `src/config/checkout.ts` | Live Stripe Payment Links. Leave unused links in Stripe; do not delete them there. |
 | Store prices | `src/config/pricing.ts` | Product, bundle, Full Stack, and order-bump prices. |
 | Affiliate URLs | `src/config/affiliates.ts` | Paste `affiliateUrl` and set `approved: true` after a program accepts the site. |
-| Newsletter form | `src/config/newsletter.ts` | Set the provider form `action` and `live: true`. Then widen `form-action` in `public/_headers` to that provider. |
+| Updates / contact | `src/config/newsletter.ts` | There is no mailing list. The updates page asks visitors to email `team@lawstack.co`. |
 | GA4 measurement ID | `src/config/analytics.ts` | Fill `ga4MeasurementId`. Empty means Google Analytics does not load. |
 | Cloudflare Web Analytics token | `src/config/analytics.ts` | Fill `cloudflareWebAnalyticsToken`. Empty means that beacon does not load. |
 | Google Search Console | `src/config/analytics.ts` | Fill `googleSiteVerification` with the HTML-tag content value. |
 | Turnstile | `src/config/turnstile.ts` | Off by default. Public site key placeholder is `PLACEHOLDER`. Never commit the secret key. |
 | Security contact | `public/.well-known/security.txt` | Replace `team@lawstack.co`. |
-| Public contact / refunds | `src/pages/privacy.astro`, `src/pages/refunds.astro` | Replace the same contact placeholder and confirm the refund window. |
+| Public contact / refunds | `src/pages/privacy.astro`, `src/pages/refunds.astro` | Contact is `team@lawstack.co`. Refunds are a 7-day money-back guarantee. |
 | Security headers | `public/_headers` | Tighten or widen only when you add a third-party script or form host. |
 | Vendor prices | `src/data/vendors.ts` and the guide Markdown files | Recheck dated prices. Quote-only rows stay marked unverified until a public price exists. |
 
@@ -61,9 +61,9 @@ If you leave the policy unchanged, the browser will block those scripts.
 
 - [ ] Connect `lawstack.co` on Cloudflare Pages
 - [x] Contact email set to `team@lawstack.co` in `security.txt`, privacy, and refunds
-- [ ] Confirm the refund window and contact path before sales open
-- [ ] Create Polar products and paste checkout URLs, then set checkout `live: true`
-- [ ] Choose a newsletter provider and paste the form URL
+- [x] Confirm the refund window and contact path before sales open
+- [x] Create Stripe products and paste checkout URLs, then set checkout `live: true`
+- [x] Newsletter form replaced with email contact until a provider exists
 - [ ] Apply to affiliate programs you want, then paste approved URLs
 - [ ] Recheck vendor prices, especially quote-only rows
 - [ ] Add a GA4 ID and/or Cloudflare Web Analytics token if you want analytics

@@ -20,7 +20,7 @@ Bind malpractice coverage before the first matter. Do not budget from a sample p
 
 ## Other coverage to price at the same time
 
-Health, disability, and a basic business policy are separate quotes. ERGO NEXT Insurance has an affiliate program for small-business insurance; it is not approved for this site yet. No premium is listed here.
+Health, disability, and a basic business policy are separate quotes. No premium is listed here.
 
 The [Lawyer Personal Finance Starter](/store/lawyer-personal-finance-starter/) includes an insurance checklist for disability, life, and malpractice. It does not recommend a carrier.
 

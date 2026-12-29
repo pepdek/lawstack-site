@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import { analytics } from '../config/analytics';
-import { newsletter } from '../config/newsletter';
 ---
 
 <Base title="Privacy" description="How LawStack handles information on this static site.">
@@ -20,15 +19,14 @@ import { newsletter } from '../config/newsletter';
       <strong>Checkout:</strong> Payments are processed by Stripe (<a href="https://stripe.com/privacy" rel="noopener noreferrer" target="_blank">Stripe Privacy Policy</a>). Stripe collects the email address and payment details needed to complete your order and issue a receipt. LawStack never sees or stores your card number.
     </li>
     <li>
-      <strong>Newsletter:</strong> {!newsletter.live
-        ? 'The newsletter form is currently a placeholder and does not send or store email addresses until a provider is connected.'
-        : 'When you subscribe, your email address is handled by our newsletter provider.'}
+      <strong>Email:</strong> If you write to <a href="mailto:team@lawstack.co">team@lawstack.co</a>, we use that message and your email address to reply. This site does not collect newsletter signups.
     </li>
   </ul>
   <h2>Forms and Turnstile</h2>
   <p>
-    Future forms are set up to use Cloudflare Turnstile. Turnstile is off by default. When it is
-    turned on, Cloudflare may process technical signals needed to tell people from bots.
+    This site does not currently collect form submissions. If a form is added later, it may use
+    Cloudflare Turnstile. Turnstile is off by default. When it is turned on, Cloudflare may process
+    technical signals needed to tell people from bots.
   </p>
   <h2>Affiliate links</h2>
   <p>

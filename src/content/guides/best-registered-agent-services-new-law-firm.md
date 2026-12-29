@@ -1,6 +1,6 @@
 ---
 title: "Best Registered Agent Services for a New Law Firm"
-description: "What a registered agent does, and why v1 does not rank providers without verified prices."
+description: "What a registered agent does, and why this guide does not rank providers without verified prices."
 updated: "2026-12-29"
 affiliates: true
 ---
@@ -17,8 +17,8 @@ A registered agent receives service of process and official mail for the entity.
 
 ## Prices
 
-Registered-agent prices were not verified on official pages for this v1. This guide does not rank Northwest Registered Agent, Rocket Lawyer, or any other provider. Check the current fee on the provider site.
-
-Affiliate programs for those providers were also not verified. Links, when added, will go through the affiliate config.
+Registered-agent prices were not verified on official pages. This guide does not rank Northwest Registered Agent, Rocket Lawyer, or any other provider. Check the current fee on the provider site.
 
 See [LLC vs. PLLC](/guides/llc-vs-pllc-new-law-firm/) and [formation stack](/stacks/formation-insurance/).
+
+The [Entity, Bank & Trust Account Setup Workbook](/store/entity-bank-trust-account-setup-workbook/) is a setup-order checklist for the entity, bank accounts, and trust account. It is not a formation filing and not legal advice. The [Launch Bundle](/store/bundles/launch/) adds the 90-day checklist and the 3L-to-solo decision kit.

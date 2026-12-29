@@ -40,4 +40,4 @@ Pick the product you will still open on a Friday afternoon. Feature lists do not
 
 Related: [practice management stack](/stacks/practice-management/), [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/).
 
-Affiliate programs for these vendors are not approved yet. Links go to official sites.
+Vendor links on this page go to official sites.

@@ -15,7 +15,7 @@ Do not run ads until the website converts, the phone is answered, and intake fol
 5. Track calls and forms, not clicks.
 6. Pause keywords that spend without consults.
 
-This site does not publish a recommended dollar budget or a cost-per-case. Those numbers depend on market, practice area, and competition, and they were not researched for v1.
+This site does not publish a recommended dollar budget or a cost-per-case. Those numbers depend on market, practice area, and competition.
 
 Ad copy must follow your state’s lawyer-advertising rules. No result promises. No “best” claims.
 

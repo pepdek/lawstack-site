@@ -23,4 +23,4 @@ Open the operating account in the entity’s name. Keep personal and firm money 
 
 The [Entity, Bank & Trust Account Setup Workbook](/store/entity-bank-trust-account-setup-workbook/) is a setup-order checklist. It is not a formation filing and not legal advice.
 
-Registered-agent prices were not verified for v1. See [registered agent services](/guides/best-registered-agent-services-new-law-firm/).
+Registered-agent prices were not verified. See [registered agent services](/guides/best-registered-agent-services-new-law-firm/).

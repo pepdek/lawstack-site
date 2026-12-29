@@ -23,6 +23,6 @@ A new solo site has one job: help a person understand what you do and contact yo
 - Advertising rules for your state have been read
 - Google Business Profile matches the site name and phone
 
-The [New Firm Marketing Swipe File](/store/new-firm-marketing-swipe-file/) has outlines and an advertising-rules reminder. Website-builder prices were not verified for v1. Check the vendor before you subscribe.
+The [New Firm Marketing Swipe File](/store/new-firm-marketing-swipe-file/) has outlines and an advertising-rules reminder. Website-builder prices were not verified. Check the vendor before you subscribe.
 
 See [Stage 4](/stages/grow-clients/).
