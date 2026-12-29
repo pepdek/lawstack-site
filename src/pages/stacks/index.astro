@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+import AffiliateNote from '../../components/AffiliateNote.astro';
+import { stackCategories, practices } from '../../data/nav';
+---
+
+<Base
+  title="Stacks"
+  description="Named vendor stacks for new solo and small-firm lawyers, with dated prices or clear placeholders."
+>
+  <h1>Stacks</h1>
+  <p class="lede">
+    Pick tools by job. Each category page compares named vendors. Prices are copied from the vendor
+    page on the check date, or marked unverified.
+  </p>
+  <AffiliateNote />
+  <div class="card-grid three">
+    {
+      stackCategories.map((stack) => (
+        <a class="card" href={stack.href} style="text-decoration:none;color:inherit;">
+          <h2>{stack.title}</h2>
+          <p>{stack.summary}</p>
+        </a>
+      ))
+    }
+  </div>
+  <h2>Stacks by practice type</h2>
+  <p>Exact-stack pages with monthly cost. Unverified line items stay marked until a price is checked.</p>
+  <ul>
+    {practices.map((practice) => <li><a href={practice.href}>{practice.title}</a></li>)}
+  </ul>
+</Base>

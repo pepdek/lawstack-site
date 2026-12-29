@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import AffiliateNote from '../../components/AffiliateNote.astro';
+import { guides } from '../../data/nav';
+import { site } from '../../config/site';
+
+export function getStaticPaths() {
+  return guides.map((guide) => ({ params: { slug: guide.slug }, props: { guide } }));
+}
+
+const { guide } = Astro.props;
+const pages = import.meta.glob('../../content/guides/*.md', { eager: true }) as Record<
+  string,
+  {
+    Content: any;
+    frontmatter: { title: string; description: string; updated: string; affiliates?: boolean };
+  }
+>;
+const entry = pages[`../../content/guides/${guide.slug}.md`];
+if (!entry) {
+  throw new Error(`Missing guide content for ${guide.slug}`);
+}
+const { Content, frontmatter } = entry;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: frontmatter.title,
+  description: frontmatter.description,
+  dateModified: frontmatter.updated,
+  image: `${site.url}/og.jpg`,
+  mainEntityOfPage: `${site.url}/guides/${guide.slug}/`,
+  author: { '@type': 'Organization', name: site.name, url: site.url },
+  publisher: { '@type': 'Organization', name: site.name, url: site.url },
+};
+---
+
+<Base title={frontmatter.title} description={frontmatter.description} schema={schema} ogType="article">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/guides/">Guides</a></li>
+      <li>{frontmatter.title}</li>
+    </ol>
+  </nav>
+  <h1>{frontmatter.title}</h1>
+  <p class="lede">{frontmatter.description}</p>
+  <p class="meta">Updated {frontmatter.updated}</p>
+  {frontmatter.affiliates && <AffiliateNote />}
+  <Disclaimer />
+  <article class="prose">
+    <Content />
+  </article>
+</Base>

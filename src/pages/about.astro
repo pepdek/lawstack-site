@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  title="About and disclosures"
+  description="LawStack is a faceless publishing brand for new solo and small-firm lawyers. How reviews, prices, and money work."
+>
+  <h1>About and disclosures</h1>
+  <p class="lede">{site.positioning}</p>
+  <h2>Who runs this</h2>
+  <p>
+    LawStack is a faceless brand. There is no founder photo and no personal bio on this site. Trust
+    has to come from dated price tables, side-by-side comparisons, free guides, and a clear statement
+    of how the site makes money.
+  </p>
+  <h2>Who it is for</h2>
+  <p>{site.audience} The products are business and operations tools for lawyers. They are not sold as legal advice to the public.</p>
+  <h2>How reviews are done</h2>
+  <ul>
+    <li>Vendor prices are copied from the vendor’s public page on a stated date, or marked unverified.</li>
+    <li>If a vendor does not publish a price, the page says so.</li>
+    <li>LawStack does not invent ratings, testimonials, or user counts.</li>
+    <li>Search volumes for guide titles were not checked before v1. Titles may change after keyword research.</li>
+  </ul>
+  <h2>How LawStack makes money</h2>
+  <ul>
+    <li>One-time sales of templates, SOPs, calculators, and prompt packs.</li>
+    <li>Affiliate commissions, once programs are approved. Until then, vendor links go to official sites.</li>
+  </ul>
+  <p>
+    Read the <a href="/affiliate-disclosure/">affiliate disclosure</a> and the <a href="/disclaimer/">disclaimer</a>.
+  </p>
+  <h2>What this site is not</h2>
+  <p>
+    LawStack is not a law firm, not a coaching membership, and not a substitute for your state bar,
+    malpractice carrier, CPA, or ethics counsel.
+  </p>
+</Base>

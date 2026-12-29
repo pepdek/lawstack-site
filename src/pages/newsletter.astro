@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import { newsletter } from '../config/newsletter';
+---
+
+<Base
+  title="The Weekly Stack"
+  description="The Weekly Stack: one email on tools, prices, and the next step for a new solo or small firm."
+>
+  <h1>{newsletter.name}</h1>
+  <p class="lede">
+    One email on named tools, dated prices, and the next operating step for a solo or a firm of up to
+    five attorneys. No coaching contract.
+  </p>
+  <NewsletterForm />
+  <h2>What it covers</h2>
+  <ul>
+    <li>A stack or price change worth checking</li>
+    <li>One launch, billing, intake, or money task</li>
+    <li>New LawStack downloads when they exist</li>
+  </ul>
+</Base>

@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { categories, productsInCategory } from '../../data/products';
+import { formatUsd, pricing } from '../../config/pricing';
+import { bundles } from '../../data/bundles';
+---
+
+<Base
+  title="Store"
+  description="15 one-time downloads for new solo and small-firm lawyers, from $19 to $49, plus bundles and Full Stack."
+>
+  <h1>Store</h1>
+  <p class="lede">
+    One-time downloads. No coaching contract. No monthly fee. All 15 separately:
+    <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
+    Full Stack + lifetime updates: {formatUsd(pricing.fullStack.lifetimeUpdates)}.
+  </p>
+  <Disclaimer />
+  <p>
+    <a href="/store/bundles/">Category bundles</a> ·
+    <a href="/store/full-stack/">Full Stack</a>
+  </p>
+  {
+    categories.map((category) => (
+      <section class="section">
+        <h2>{category.name}</h2>
+        <p>{category.summary}</p>
+        <div class="card-grid">
+          {productsInCategory(category.id).map((product) => (
+            <article class="card">
+              <p class="small muted">Product {product.number}</p>
+              <h3><a href={`/store/${product.id}/`}>{product.name}</a></h3>
+              <p>{product.promise}</p>
+              <p class="price">{formatUsd(product.price)}</p>
+            </article>
+          ))}
+        </div>
+        <p>
+          Bundle:{' '}
+          <a href={`/store/bundles/${category.id}/`}>
+            {bundles.find((bundle) => bundle.category === category.id)?.name}
+          </a>
+        </p>
+      </section>
+    ))
+  }
+</Base>

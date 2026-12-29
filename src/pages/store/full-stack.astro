@@ -1,0 +1,46 @@
+---
+import Base from '../../layouts/Base.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import DecoyPricing from '../../components/DecoyPricing.astro';
+import { products } from '../../data/products';
+import { formatUsd, pricing } from '../../config/pricing';
+import { site } from '../../config/site';
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: 'LawStack Full Stack + lifetime updates',
+  description: 'All 15 LawStack products, plus every future update and new product added to the Full Stack.',
+  brand: { '@type': 'Brand', name: site.name },
+  image: `${site.url}/og.jpg`,
+  offers: {
+    '@type': 'Offer',
+    priceCurrency: 'USD',
+    price: pricing.fullStack.lifetimeUpdates,
+    availability: 'https://schema.org/PreOrder',
+    url: `${site.url}/store/full-stack/`,
+  },
+};
+---
+
+<Base
+  title="Full Stack"
+  description="All 15 LawStack products for $149 with lifetime updates, versus $515 bought separately."
+  schema={schema}
+>
+  <h1>Full Stack</h1>
+  <p class="lede">
+    All 15 products. Bought separately: <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
+    Full Stack + lifetime updates: {formatUsd(pricing.fullStack.lifetimeUpdates)}.
+  </p>
+  <Disclaimer />
+  <DecoyPricing />
+  <h2>What's in the set</h2>
+  <ol>
+    {products.map((product) => (
+      <li>
+        <a href={`/store/${product.id}/`}>{product.name}</a> · {formatUsd(product.price)}
+      </li>
+    ))}
+  </ol>
+</Base>

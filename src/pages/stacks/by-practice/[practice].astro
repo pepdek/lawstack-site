@@ -1,0 +1,116 @@
+---
+import Base from '../../../layouts/Base.astro';
+import AffiliateNote from '../../../components/AffiliateNote.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import { practices } from '../../../data/nav';
+
+const stacks: Record<
+  string,
+  { title: string; summary: string; rows: { job: string; pick: string; monthly: string; verified: boolean }[] }
+> = {
+  'solo-personal-injury': {
+    title: 'Solo personal injury stack',
+    summary:
+      'A PI solo usually needs matter management, a way to take cards or eCheck, intake that can handle a high volume of calls, and a file system for records. Contingency billing changes what “getting paid” looks like.',
+    rows: [
+      { job: 'Practice management', pick: 'Clio, MyCase, or PracticePanther', monthly: 'See dated prices on the practice-management stack page', verified: true },
+      { job: 'Payments', pick: 'Processor included in the practice platform, or LawPay', monthly: 'LawPay $19/month plus processing, checked 2026-12-29', verified: true },
+      { job: 'Intake / CRM', pick: 'Lawmatics or intake built into the practice platform', monthly: 'Lawmatics is quote-only on its public pricing page', verified: false },
+      { job: 'Phones', pick: 'Smith.ai or another receptionist, only if calls are being missed', monthly: 'Smith.ai Starter $300/month for 30 calls, checked 2026-12-29', verified: true },
+      { job: 'Records and files', pick: 'The document system inside the practice platform, plus a naming convention', monthly: 'Usually included in the practice-management seat', verified: false },
+    ],
+  },
+  'family-law': {
+    title: 'Family law stack',
+    summary:
+      'Family practices live on calendars, document assembly, retainers, and trust accounting. Intake needs a conflict check before a consult is booked.',
+    rows: [
+      { job: 'Practice management', pick: 'A plan that includes trust accounting and a client portal', monthly: 'See dated prices on the practice-management stack page', verified: true },
+      { job: 'Payments and retainers', pick: 'Trust-safe card or eCheck deposits', monthly: 'Confirm the processor can deposit unearned fees to trust', verified: false },
+      { job: 'Calendar and deadlines', pick: 'Court-rules calendaring if your courts are supported', monthly: 'Clio lists extra jurisdictions at $10 each per firm per month, checked 2026-12-29', verified: true },
+      { job: 'Intake', pick: 'Form + conflict-check workflow before the consult', monthly: 'Depends on whether intake is in the practice plan', verified: false },
+    ],
+  },
+  'estate-planning': {
+    title: 'Estate planning stack',
+    summary:
+      'Estate planning is document-heavy and often flat-fee. The stack should make drafting, signing, and storing the binder repeatable.',
+    rows: [
+      { job: 'Practice management', pick: 'Matters, contacts, and billing in one system', monthly: 'See dated prices on the practice-management stack page', verified: true },
+      { job: 'Document assembly', pick: 'Templates inside the practice platform or a dedicated assembler', monthly: 'Price not verified for standalone assemblers', verified: false },
+      { job: 'E-signature', pick: 'Native e-sign or a separate signing tool', monthly: 'Depends on the practice-management tier', verified: false },
+      { job: 'Flat-fee pricing', pick: 'A cost-and-time calculator before you publish a fee menu', monthly: 'LawStack Flat-Fee Pricing Calculator is a one-time $29 download', verified: true },
+    ],
+  },
+  'criminal-defense': {
+    title: 'Criminal defense stack',
+    summary:
+      'Criminal defense needs fast intake, reliable court calendars, and a way to take retainers. After-hours calls are common.',
+    rows: [
+      { job: 'Practice management', pick: 'Matters, calendar, and trust accounting', monthly: 'See dated prices on the practice-management stack page', verified: true },
+      { job: 'Phones', pick: 'After-hours answering if you cannot pick up', monthly: 'Smith.ai Starter $300/month for 30 calls, checked 2026-12-29', verified: true },
+      { job: 'Payments', pick: 'Retainer deposits that follow your trust rules', monthly: 'Confirm with the processor and your state IOLTA rules', verified: false },
+      { job: 'Intake', pick: 'Short form plus a same-day callback rule', monthly: 'Can start as a form and a spreadsheet', verified: false },
+    ],
+  },
+  immigration: {
+    title: 'Immigration stack',
+    summary:
+      'Immigration work is form-heavy, deadline-heavy, and often multilingual. The stack should track case status and keep client documents findable.',
+    rows: [
+      { job: 'Practice management', pick: 'Matters, contacts, and document storage', monthly: 'See dated prices on the practice-management stack page', verified: true },
+      { job: 'Forms and files', pick: 'A naming convention and a matter folder template', monthly: 'Can start in Drive or the practice platform', verified: false },
+      { job: 'Intake', pick: 'Questionnaire that captures status, deadlines, and family members', monthly: 'Price depends on the intake tool', verified: false },
+      { job: 'Payments', pick: 'Flat-fee invoices with a payment link', monthly: 'See billing stack for LawPay rates checked 2026-12-29', verified: true },
+    ],
+  },
+};
+
+export function getStaticPaths() {
+  return practices.map((practice) => ({ params: { practice: practice.slug }, props: { practice } }));
+}
+
+const { practice } = Astro.props;
+const page = stacks[practice.slug];
+---
+
+<Base title={page.title} description={page.summary}>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/stacks/">Stacks</a></li>
+      <li>{practice.title}</li>
+    </ol>
+  </nav>
+  <h1>{page.title}</h1>
+  <p class="lede">{page.summary}</p>
+  <AffiliateNote />
+  <Disclaimer />
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Job</th>
+          <th scope="col">Named options</th>
+          <th scope="col">Monthly cost</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          page.rows.map((row) => (
+            <tr>
+              <td>{row.job}</td>
+              <td>{row.pick}</td>
+              <td>
+                {row.monthly} {!row.verified && <span class="unverified">Unverified</span>}
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <p>
+    A full monthly total is not published here until every line has a checked price. Use the <a href="/store/solo-tech-stack-blueprint/">Solo Tech Stack Blueprint</a> calculator with quotes you collect yourself.
+  </p>
+  <p><a href="/stacks/">Back to stacks</a></p>
+</Base>

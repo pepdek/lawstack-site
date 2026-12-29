@@ -1,0 +1,30 @@
+---
+import { mainNav } from '../data/nav';
+
+const path = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="/">
+      <span class="wordmark-mark" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      LAWSTACK
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menu
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      {
+        mainNav.map((item) => (
+          <a href={item.href} aria-current={path.startsWith(item.href) ? 'page' : undefined}>
+            {item.label}
+          </a>
+        ))
+      }
+    </nav>
+  </div>
+</header>
+
+<script is:inline src="/nav.js" defer></script>

@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import { guides } from '../../data/nav';
+---
+
+<Base
+  title="Guides"
+  description="Buying-intent guides for new solo and small-firm lawyers: software, launch, trust accounts, AI, and marketing."
+>
+  <h1>Guides</h1>
+  <p class="lede">
+    Practical buying guides. Search volumes were not checked before these titles were chosen. Vendor
+    prices are dated or marked unverified.
+  </p>
+  <p class="small"><a href="/guides/rss.xml">RSS feed for guides</a></p>
+  <ol>
+    {
+      guides.map((guide) => (
+        <li>
+          <a href={`/guides/${guide.slug}/`}>{guide.title}</a>
+          {guide.cornerstone && <span class="small muted"> · cornerstone</span>}
+        </li>
+      ))
+    }
+  </ol>
+</Base>

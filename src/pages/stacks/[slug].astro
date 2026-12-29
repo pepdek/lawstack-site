@@ -1,0 +1,161 @@
+---
+import Base from '../../layouts/Base.astro';
+import AffiliateNote from '../../components/AffiliateNote.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import VendorLink from '../../components/VendorLink.astro';
+import { stackCategories } from '../../data/nav';
+import { vendors, priceCheckNote, type Vendor } from '../../data/vendors';
+import type { AffiliateId } from '../../config/affiliates';
+
+const copy: Record<
+  string,
+  { intro: string; vendorIds: string[]; notes: string[]; guide?: string }
+> = {
+  'practice-management': {
+    intro:
+      'Practice management is the system of record for matters, contacts, time, bills, and usually trust accounting. For a new solo, the useful question is which plan includes trust accounting and payments without a second tool.',
+    vendorIds: ['clio', 'mycase', 'practicepanther', 'smokeball'],
+    notes: [
+      'Confirm that the plan you pick can keep trust and operating funds separate, and that it can produce the reports your state bar or IOLTA program expects.',
+      'A starting price is not the price of the plan you will actually use. Read the feature list for the tier that includes trust accounting, intake, or e-signature if you need those.',
+    ],
+    guide: '/guides/best-practice-management-software-solo-lawyers/',
+  },
+  'billing-payments': {
+    intro:
+      'Clients pay faster when the invoice has a card or eCheck link. Legal processors also need to keep earned fees and trust deposits apart. Confirm that with the processor and your bank.',
+    vendorIds: ['lawpay', 'clio', 'mycase', 'practicepanther'],
+    notes: [
+      'Processing rates matter more than the monthly fee once collections grow. Read the current rate card, including card-brand pass-through fees.',
+      'If payments already live inside your practice-management plan, a second processor may be unnecessary.',
+    ],
+    guide: '/guides/best-legal-billing-payment-software/',
+  },
+  'intake-reception': {
+    intro:
+      'A new firm loses work when the phone rings during a hearing or a web form sits overnight. Intake software and a receptionist solve different parts of that problem.',
+    vendorIds: ['lawmatics', 'smithai', 'mycase', 'clio'],
+    notes: [
+      'Write the intake questions before you buy software. The tool should store answers, assign a follow-up, and keep a conflict-check step in the workflow.',
+      'A live receptionist is a monthly cost that only makes sense if missed calls are already costing you consults. Price the plan against your actual call volume.',
+    ],
+    guide: '/guides/best-client-intake-software/',
+  },
+  'ai-tools': {
+    intro:
+      'Use AI for firm operations first: intake summaries with client identifiers removed, SOP drafts, marketing outlines, and research prep. Do not paste confidential client facts into a tool until you have checked confidentiality, competence, and supervision duties.',
+    vendorIds: ['clio', 'mycase'],
+    notes: [
+      'ABA Formal Opinion 512 applies existing Model Rules to generative AI. It is not a safe harbor. Read your own state guidance as well.',
+      'Review every output. A prompt pack is a starting draft, not a filing.',
+      'Practice-management AI features are optional. A general model plus a written review checklist can be enough for operations work.',
+    ],
+    guide: '/guides/best-ai-tools-solo-lawyers/',
+  },
+  marketing: {
+    intro:
+      'A new solo needs a clear website, a Google Business Profile, and a way to ask for reviews. Ads come after the site can convert a visitor into a consult.',
+    vendorIds: [],
+    notes: [
+      'Website builders, SEO tools, and ad platforms change prices often. This page does not list unverified monthly costs. Check the vendor before you subscribe.',
+      'Lawyer advertising rules vary by state. Do not use “best lawyer” claims, and do not promise results.',
+      'Start with pages that answer who you help, where you practice, and how to contact you.',
+    ],
+    guide: '/guides/law-firm-website-checklist-new-solos/',
+  },
+  'formation-insurance': {
+    intro:
+      'Formation, a registered agent, malpractice coverage, and a business bank account have to happen in an order your state allows. Entity type for a law practice is a state question.',
+    vendorIds: ['nextinsurance', 'northwestregisteredagent', 'rocketlawyer'],
+    notes: [
+      'Ask your state bar whether a PLLC, PC, LLC, or another form is required or allowed for lawyers.',
+      'Malpractice premiums depend on practice area, claims history, limits, and state. Get quotes. Do not budget from a sample rate.',
+      'Registered-agent prices were not verified for this v1. Confirm the current fee on the provider site.',
+    ],
+    guide: '/guides/malpractice-insurance-new-solo-lawyers/',
+  },
+};
+
+export function getStaticPaths() {
+  return stackCategories.map((stack) => ({ params: { slug: stack.slug }, props: { stack } }));
+}
+
+const { stack } = Astro.props;
+const page = copy[stack.slug];
+const listed: Vendor[] = page.vendorIds
+  .map((id) => vendors.find((vendor) => vendor.id === id))
+  .filter((vendor): vendor is Vendor => Boolean(vendor));
+---
+
+<Base title={stack.title} description={stack.summary}>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/stacks/">Stacks</a></li>
+      <li>{stack.title}</li>
+    </ol>
+  </nav>
+  <h1>{stack.title}</h1>
+  <p class="lede">{page.intro}</p>
+  <AffiliateNote />
+  <Disclaimer />
+  {
+    listed.length > 0 && (
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Vendor</th>
+              <th scope="col">What it is for</th>
+              <th scope="col">Price facts</th>
+              <th scope="col">Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            {listed.map((vendor) => (
+              <tr>
+                <td>{vendor.name}</td>
+                <td>{vendor.summary}</td>
+                <td>
+                  <ul>
+                    {vendor.prices.map((price) => (
+                      <li>
+                        {price.label}: {price.value}{' '}
+                        {price.verified ? (
+                          <span class="small muted">Verified {price.source ? '' : ''}</span>
+                        ) : (
+                          <span class="unverified">Unverified</span>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                </td>
+                <td>
+                  {vendor.affiliateId ? (
+                    <VendorLink id={vendor.affiliateId as AffiliateId} label="Official site" />
+                  ) : (
+                    <a href={vendor.officialUrl} rel="noopener noreferrer" target="_blank">
+                      Official site
+                    </a>
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )
+  }
+  <p class="small muted">{priceCheckNote} Unverified rows need a fresh check before you buy.</p>
+  <h2>How to choose</h2>
+  <ul>
+    {page.notes.map((note) => <li>{note}</li>)}
+  </ul>
+  {page.guide && (
+    <p>
+      Related guide: <a href={page.guide}>read the longer comparison</a>
+    </p>
+  )}
+  <p>
+    The <a href="/store/solo-tech-stack-blueprint/">Solo Tech Stack Blueprint</a> is the paid worksheet if you want the maps and monthly-cost calculator in one file.
+  </p>
+</Base>

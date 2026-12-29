@@ -1,0 +1,85 @@
+# LawStack.co
+
+Static site and digital-product store for new solo and small-firm lawyers.
+
+LawStack is the do-it-yourself operating system for solos and firms of up to 5 attorneys, from 3L to a $1M practice. One-time downloads. No coaching contract. No monthly fee.
+
+This repository replaced an earlier site on `main` with one normal commit. The old files are still in git history if you need to roll back.
+
+## Deploy for free on Cloudflare Pages
+
+1. Open [Cloudflare Pages](https://pages.cloudflare.com/) and create a project from this GitHub repository.
+2. Use these build settings:
+   - Framework preset: Astro
+   - Build command: `npm run build`
+   - Build output directory: `dist`
+   - Root directory: `/`
+   - Node.js version: `22` (set environment variable `NODE_VERSION` to `22` if the build image is older)
+3. Deploy. Pages will give you a `*.pages.dev` URL.
+4. Later, add the custom domain `lawstack.co` in the Pages project. Canonical URLs, the sitemap, and Open Graph tags already use `https://lawstack.co`.
+5. After the custom domain is live, submit `https://lawstack.co/sitemap.xml` in Google Search Console.
+
+No paid add-on is required for this static site. Checkout, when you turn it on, is planned on Polar’s free Starter plan.
+
+Local commands:
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run check:links
+```
+
+## Where every placeholder lives
+
+| What | File | What to change |
+| --- | --- | --- |
+| Polar checkout URLs | `src/config/checkout.ts` | Replace each `PLACEHOLDER`, then set `live: true`. Payhip or Stripe Payment Links can replace the URLs later. Also change the `provider` label. |
+| Store prices | `src/config/pricing.ts` | Product, bundle, Full Stack, and order-bump prices. |
+| Affiliate URLs | `src/config/affiliates.ts` | Paste `affiliateUrl` and set `approved: true` after a program accepts the site. |
+| Newsletter form | `src/config/newsletter.ts` | Set the provider form `action` and `live: true`. Then widen `form-action` in `public/_headers` to that provider. |
+| GA4 measurement ID | `src/config/analytics.ts` | Fill `ga4MeasurementId`. Empty means Google Analytics does not load. |
+| Cloudflare Web Analytics token | `src/config/analytics.ts` | Fill `cloudflareWebAnalyticsToken`. Empty means that beacon does not load. |
+| Google Search Console | `src/config/analytics.ts` | Fill `googleSiteVerification` with the HTML-tag content value. |
+| Turnstile | `src/config/turnstile.ts` | Off by default. Public site key placeholder is `PLACEHOLDER`. Never commit the secret key. |
+| Security contact | `public/.well-known/security.txt` | Replace `PLACEHOLDER@lawstack.co`. |
+| Public contact / refunds | `src/pages/privacy.astro`, `src/pages/refunds.astro` | Replace the same contact placeholder and confirm the refund window. |
+| Security headers | `public/_headers` | Tighten or widen only when you add a third-party script or form host. |
+| Vendor prices | `src/data/vendors.ts` and the guide Markdown files | Recheck dated prices. Quote-only rows stay marked unverified until a public price exists. |
+
+## Content-Security-Policy when you turn services on
+
+The current policy only allows this site. After you fill an analytics ID, add the matching hosts to `script-src`, `connect-src`, and `img-src` in `public/_headers`:
+
+- GA4: `https://www.googletagmanager.com` and `https://www.google-analytics.com` (and `https://analytics.google.com` if reports require it)
+- Cloudflare Web Analytics: `https://static.cloudflareinsights.com` and `https://cloudflareinsights.com`
+- Turnstile: `https://challenges.cloudflare.com` in `script-src` and `frame-src`
+
+If you leave the policy unchanged, the browser will block those scripts.
+
+## Owner checklist
+
+- [ ] Connect `lawstack.co` on Cloudflare Pages
+- [ ] Replace `PLACEHOLDER@lawstack.co` in `security.txt`, privacy, and refunds
+- [ ] Confirm the refund window and contact path before sales open
+- [ ] Create Polar products and paste checkout URLs, then set checkout `live: true`
+- [ ] Choose a newsletter provider and paste the form URL
+- [ ] Apply to affiliate programs you want, then paste approved URLs
+- [ ] Recheck vendor prices, especially quote-only rows
+- [ ] Add a GA4 ID and/or Cloudflare Web Analytics token if you want analytics
+- [ ] Add the Search Console verification value and submit the sitemap
+- [ ] Turn on Turnstile only after a form backend or provider can verify it
+- [ ] Update `_headers` if you enable any third-party script or form host
+- [ ] Read the disclaimer, privacy, terms, refunds, and affiliate pages once more before launch
+
+## What this site already includes
+
+- Security headers for Cloudflare Pages and Netlify
+- Canonical URLs, Open Graph, Twitter cards, JSON-LD, sitemap, robots.txt, and a 404 page
+- `llms.txt` and `llms-full.txt`, plus robots rules that allow major AI crawlers
+- Analytics and Search Console placeholders that load nothing while empty
+- Favicon set, web manifest, and a guides RSS feed
+- Site-wide “not legal advice / no attorney-client relationship” language
+- Privacy, terms, refunds, and affiliate disclosure pages
+
+Checkout stays on Polar placeholders until you paste real URLs. Do not put secrets in this repository.

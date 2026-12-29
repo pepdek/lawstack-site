@@ -1,0 +1,58 @@
+---
+import Base from '../../layouts/Base.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { stages } from '../../data/nav';
+import { site } from '../../config/site';
+
+export function getStaticPaths() {
+  return stages.map((stage) => ({ params: { slug: stage.slug }, props: { stage } }));
+}
+
+const { stage } = Astro.props;
+const pages = import.meta.glob('../../content/stages/*.md', { eager: true }) as Record<
+  string,
+  { Content: any; frontmatter: { title: string; description: string; updated: string } }
+>;
+const entry = pages[`../../content/stages/${stage.slug}.md`];
+if (!entry) {
+  throw new Error(`Missing stage content for ${stage.slug}`);
+}
+const { Content, frontmatter } = entry;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: frontmatter.title,
+  description: frontmatter.description,
+  dateModified: frontmatter.updated,
+  image: `${site.url}/og.jpg`,
+  mainEntityOfPage: `${site.url}/stages/${stage.slug}/`,
+  author: { '@type': 'Organization', name: site.name, url: site.url },
+  publisher: { '@type': 'Organization', name: site.name, url: site.url },
+};
+---
+
+<Base title={frontmatter.title} description={frontmatter.description} schema={schema} ogType="article">
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li>Stage {stage.number}</li>
+    </ol>
+  </nav>
+  <p class="kicker">Stage {stage.number}</p>
+  <h1>{frontmatter.title}</h1>
+  <p class="lede">{frontmatter.description}</p>
+  <p class="meta">Updated {frontmatter.updated}</p>
+  <Disclaimer />
+  <article class="prose">
+    <Content />
+  </article>
+  <nav class="section" aria-label="Other stages">
+    <h2>Other stages</h2>
+    <ul>
+      {stages.filter((item) => item.slug !== stage.slug).map((item) => (
+        <li><a href={item.href}>{item.title}</a></li>
+      ))}
+    </ul>
+  </nav>
+</Base>

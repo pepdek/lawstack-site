@@ -1,0 +1,22 @@
+---
+import { anyAffiliateLive } from '../config/affiliates';
+
+const live = anyAffiliateLive();
+---
+
+<aside class="affiliate-note" role="note">
+  {
+    live ? (
+      <p>
+        Some links on this page are affiliate links. If you buy through them, LawStack may earn a
+        commission at no extra cost to you. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.
+      </p>
+    ) : (
+      <p>
+        Affiliate programs are not approved yet. Vendor links currently go to official sites, not
+        affiliate URLs. When programs are approved, those links will be marked and this page will say
+        so. See the <a href="/affiliate-disclosure/">affiliate disclosure</a>.
+      </p>
+    )
+  }
+</aside>

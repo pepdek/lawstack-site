@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../config/site';
+---
+
+<Base
+  title="Disclaimer"
+  description="LawStack publishes business templates for law firm operations. Not legal advice. Rules vary by state."
+>
+  <h1>Disclaimer</h1>
+  <p class="lede">
+    Not legal advice. No attorney-client relationship. {site.productDisclaimer}
+  </p>
+  <h2>Not legal advice</h2>
+  <p>
+    LawStack publishes business and operations materials for lawyers: checklists, SOPs, calculators,
+    and prompt packs. Nothing on this site or in a download is legal advice to the public, and
+    nothing creates an attorney-client relationship.
+  </p>
+  <h2>Rules vary by state</h2>
+  <p>
+    Ethics, advertising, entity, trust-account, and fee rules differ by jurisdiction. Check your
+    state bar’s rules before you use a template.
+  </p>
+  <h2>Trust accounts and IOLTA</h2>
+  <p>
+    IOLTA and trust-account rules differ by state, including approved banks, recordkeeping, and
+    three-way reconciliation. LawStack’s trust-account materials are a checklist and tracker with a
+    “verify with your state bar / IOLTA program” step. They do not state one national rule.
+  </p>
+  <h2>Artificial intelligence</h2>
+  <p>
+    AI products tell users to check confidentiality, competence, and supervision duties, and to
+    review all AI output. They point to <a href="https://thebarexaminer.ncbex.org/article/fall-2024/generative-artificial-intelligence-tools/" rel="noopener noreferrer">ABA Formal Opinion 512</a> on generative AI and to the user’s own state guidance. They do not promise compliance.
+  </p>
+  <h2>Marketing materials</h2>
+  <p>
+    Marketing templates do not promise results and do not make “best lawyer” claims. Follow your
+    state’s advertising rules.
+  </p>
+  <h2>Engagement and fee templates</h2>
+  <p>
+    Engagement, fee, and payment-plan templates are starting points for the attorney to adapt and
+    review. They are not presented as compliant forms.
+  </p>
+  <h2>Vendor prices</h2>
+  <p>
+    Software and service prices change. Dated figures on this site are a snapshot. Confirm the
+    current price on the vendor’s site before you buy.
+  </p>
+</Base>

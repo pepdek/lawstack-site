@@ -1,0 +1,16 @@
+---
+import { vendorHref, type AffiliateId } from '../config/affiliates';
+
+interface Props {
+  id: AffiliateId;
+  label?: string;
+}
+
+const { id, label } = Astro.props;
+const link = vendorHref(id);
+---
+
+<a href={link.href} rel={link.rel} target="_blank">
+  {label ?? 'Vendor site'}
+  {link.isAffiliate ? ' (affiliate)' : ''}
+</a>

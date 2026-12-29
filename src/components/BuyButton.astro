@@ -1,0 +1,30 @@
+---
+import { checkoutHref, isCheckoutLive, type CheckoutId } from '../config/checkout';
+import { formatUsd } from '../config/pricing';
+
+interface Props {
+  id: CheckoutId;
+  price: number;
+  label?: string;
+}
+
+const { id, price, label = 'Buy' } = Astro.props;
+const live = isCheckoutLive(id);
+const href = checkoutHref(id);
+---
+
+<a class="btn btn-primary" href={href} rel={live ? 'noopener noreferrer' : undefined}>
+  {label} · {formatUsd(price)}
+  {!live && <span class="visually-hidden"> (checkout placeholder)</span>}
+</a>
+{!live && <p class="small muted">Checkout is not open yet. No payment will be taken.</p>}
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+</style>

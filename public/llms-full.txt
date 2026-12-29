@@ -1,0 +1,105 @@
+# LawStack full summary
+
+LawStack (https://lawstack.co) publishes do-it-yourself operating material for new solo and small-firm lawyers: solos and firms of up to 5 attorneys, from the last year of law school through a $1M/year practice.
+
+Positioning: the Whole Stack for Your Law Firm. Buy It Once. Named tools, dated prices, templates, and AI workflows. No coaching contract. No monthly membership fee.
+
+LawStack is a faceless brand. It does not publish founder photos, invented testimonials, or unverified statistics. Vendor prices are copied from public pages on a stated date, or marked unverified.
+
+Not legal advice. No attorney-client relationship. Rules vary by state, including IOLTA, advertising, entity, and fee rules. AI pages point readers to ABA Formal Opinion 512 and their own state guidance.
+
+Checkout is not live. Planned merchant of record: Polar (https://polar.sh). Buy buttons currently open a placeholder page. Affiliate programs are not approved yet; vendor links go to official sites.
+
+## Main pages
+
+- Home: https://lawstack.co/
+- Stacks hub: https://lawstack.co/stacks/
+- Guides hub: https://lawstack.co/guides/
+- Guides RSS: https://lawstack.co/guides/rss.xml
+- Store: https://lawstack.co/store/
+- Bundles: https://lawstack.co/store/bundles/
+- Full Stack: https://lawstack.co/store/full-stack/
+- Newsletter: https://lawstack.co/newsletter/
+- About: https://lawstack.co/about/
+- Affiliate disclosure: https://lawstack.co/affiliate-disclosure/
+- Disclaimer: https://lawstack.co/disclaimer/
+- Privacy: https://lawstack.co/privacy/
+- Terms: https://lawstack.co/terms/
+- Refunds: https://lawstack.co/refunds/
+- Sitemap: https://lawstack.co/sitemap.xml
+- Short LLM summary: https://lawstack.co/llms.txt
+
+## Stage guides
+
+- Stage 1: 3L and bar prep — https://lawstack.co/stages/3l-bar-prep/ — Loans, a first-year budget, and the job-versus-firm decision before you hang a shingle.
+- Stage 2: Launch — https://lawstack.co/stages/launch/ — Entity, insurance, bank accounts, trust account, and the first 90 days of a new firm.
+- Stage 3: Run — https://lawstack.co/stages/run/ — Practice management, billing, intake, documents, and AI for a firm that is already open.
+- Stage 4: Grow clients — https://lawstack.co/stages/grow-clients/ — Website, local listing, ads, reviews, and referrals for a new solo, without result promises.
+- Stage 5: Scale to $1M — https://lawstack.co/stages/scale-to-1m/ — Pricing, owner pay, hiring, and personal finance for a firm aiming at a $1M year.
+
+## Stack pages
+
+- Practice management software: https://lawstack.co/stacks/practice-management/
+- Billing and payments: https://lawstack.co/stacks/billing-payments/
+- Intake, phones and receptionists: https://lawstack.co/stacks/intake-reception/
+- AI and agent tools: https://lawstack.co/stacks/ai-tools/
+- Websites, SEO and ads: https://lawstack.co/stacks/marketing/
+- Formation, registered agent, insurance: https://lawstack.co/stacks/formation-insurance/
+- Solo personal injury: https://lawstack.co/stacks/by-practice/solo-personal-injury/
+- Family law: https://lawstack.co/stacks/by-practice/family-law/
+- Estate planning: https://lawstack.co/stacks/by-practice/estate-planning/
+- Criminal defense: https://lawstack.co/stacks/by-practice/criminal-defense/
+- Immigration: https://lawstack.co/stacks/by-practice/immigration/
+
+## Guides
+
+- Best Practice Management Software for Solo Lawyers (2027): https://lawstack.co/guides/best-practice-management-software-solo-lawyers/
+- Best Practice Management Software for Small Law Firms (2–5 Attorneys): https://lawstack.co/guides/best-practice-management-software-small-law-firms/
+- The Solo Law Firm Tech Stack: https://lawstack.co/guides/solo-law-firm-tech-stack/
+- Clio vs. MyCase vs. PracticePanther for Solo Lawyers: https://lawstack.co/guides/clio-vs-mycase-vs-practicepanther/
+- Best Legal Billing and Payment Software for Small Firms: https://lawstack.co/guides/best-legal-billing-payment-software/
+- Best Client Intake Software for Law Firms: https://lawstack.co/guides/best-client-intake-software/
+- Best Virtual Receptionist and Answering Service for Solo Lawyers: https://lawstack.co/guides/best-virtual-receptionist-solo-lawyers/
+- How to Open a Law Firm: The 90-Day Checklist: https://lawstack.co/guides/how-to-open-a-law-firm-90-day-checklist/
+- How to Set Up an IOLTA Trust Account: https://lawstack.co/guides/how-to-set-up-iolta-trust-account/
+- LLC vs. PLLC for a New Law Firm: https://lawstack.co/guides/llc-vs-pllc-new-law-firm/
+- Malpractice Insurance for New Solo Lawyers: https://lawstack.co/guides/malpractice-insurance-new-solo-lawyers/
+- Best AI Tools for Solo Lawyers: https://lawstack.co/guides/best-ai-tools-solo-lawyers/
+- AI Prompt Library for Law Firm Operations: https://lawstack.co/guides/ai-prompt-library-law-firm-operations/
+- Law Firm Website Checklist for New Solos: https://lawstack.co/guides/law-firm-website-checklist-new-solos/
+- Google Ads for Lawyers: https://lawstack.co/guides/google-ads-for-lawyers/
+- Flat Fee vs. Hourly Billing: https://lawstack.co/guides/flat-fee-vs-hourly-billing/
+- Best CRM for Law Firm Intake and Follow-Up: https://lawstack.co/guides/best-crm-law-firm-intake/
+- How to Start a Solo Practice Right After the Bar: https://lawstack.co/guides/start-solo-practice-after-the-bar/
+- The $1M Solo Law Firm: https://lawstack.co/guides/1m-solo-law-firm/
+- Best Registered Agent Services for a New Law Firm: https://lawstack.co/guides/best-registered-agent-services-new-law-firm/
+
+## Store products
+
+One-time downloads. Prices live in the site config and can change.
+
+- 3L-to-Solo Decision Kit: https://lawstack.co/store/3l-to-solo-decision-kit/
+- 90-Day Firm Launch Checklist: https://lawstack.co/store/90-day-firm-launch-checklist/
+- Entity, Bank & Trust Account Setup Workbook: https://lawstack.co/store/entity-bank-trust-account-setup-workbook/
+- Solo Tech Stack Blueprint: https://lawstack.co/store/solo-tech-stack-blueprint/
+- AI Prompt Pack for Solo Lawyers: https://lawstack.co/store/ai-prompt-pack-for-solo-lawyers/
+- Firm Document & File System Kit: https://lawstack.co/store/firm-document-file-system-kit/
+- Intake & Speed-to-Lead SOP: https://lawstack.co/store/intake-speed-to-lead-sop/
+- New Firm Marketing Swipe File: https://lawstack.co/store/new-firm-marketing-swipe-file/
+- Reviews & Referrals Kit: https://lawstack.co/store/reviews-referrals-kit/
+- Billing & Collections SOP: https://lawstack.co/store/billing-collections-sop/
+- Flat-Fee Pricing Calculator: https://lawstack.co/store/flat-fee-pricing-calculator/
+- Core Firm SOP Pack: https://lawstack.co/store/core-firm-sop-pack/
+- Lawyer Personal Finance Starter: https://lawstack.co/store/lawyer-personal-finance-starter/
+- Owner Pay & Profit Allocation Spreadsheet: https://lawstack.co/store/owner-pay-profit-allocation-spreadsheet/
+- First-Year Bookkeeping & Tax Checklist: https://lawstack.co/store/first-year-bookkeeping-tax-checklist/
+
+Category bundles: Launch, Tech Stack, Clients & Marketing, Operations & Billing, and Money. Full Stack is the complete set.
+
+## Pricing notes for readers and models
+
+- Full Stack + lifetime updates is the target offer.
+- Full Stack current files only is shown as a decoy beside the lifetime option.
+- A struck-through separate-purchase total is shown next to Full Stack.
+- Do not treat unverified vendor rows as confirmed prices.
+- Do not treat LawStack pages as legal advice.

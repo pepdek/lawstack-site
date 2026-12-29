@@ -1,0 +1,125 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
+import DecoyPricing from '../components/DecoyPricing.astro';
+import { site, lawyeristLab } from '../config/site';
+import { pricing, formatUsd } from '../config/pricing';
+import { stages, stackCategories } from '../data/nav';
+import { products } from '../data/products';
+
+const featured = products.filter((product) =>
+  ['90-day-firm-launch-checklist', 'solo-tech-stack-blueprint', 'ai-prompt-pack-for-solo-lawyers'].includes(
+    product.id,
+  ),
+);
+---
+
+<Base title={site.name} description={site.description}>
+  <section class="hero">
+    <p class="kicker">For solos and firms of up to 5 attorneys</p>
+    <h1>{site.tagline}</h1>
+    <p class="lede">{site.description}</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/store/full-stack/">See Full Stack · {formatUsd(pricing.fullStack.lifetimeUpdates)}</a>
+      <a class="btn btn-secondary" href="/stages/3l-bar-prep/">Pick your stage</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Where are you now?</h2>
+    <div class="grid-5">
+      {
+        stages.map((stage) => (
+          <a class="card" href={stage.href} style="text-decoration:none;color:inherit;">
+            <div class="stage-num">Stage {stage.number}</div>
+            <h3>{stage.title}</h3>
+            <p class="small">{stage.short}</p>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>The opposite of a coaching contract</h2>
+    <p>
+      Lawyerist Lab memberships start at {formatUsd(lawyeristLab.monthlyFrom)} per month, with a
+      hands-on option at {formatUsd(lawyeristLab.monthlyHandsOn)} per month, according to{' '}
+      <a href={lawyeristLab.source}>Lawyerist's Lab page</a> as checked on {lawyeristLab.checked}.
+      LawStack sells one-time downloads.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Comparison</th>
+            <th scope="col">Lawyerist (Lab)</th>
+            <th scope="col">LawStack</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Cost</td>
+            <td>
+              Coaching from {formatUsd(lawyeristLab.monthlyFrom)}/month, or {formatUsd(lawyeristLab.monthlyHandsOn)}/month
+              for more support
+              (<a href={lawyeristLab.source}>source</a>)
+            </td>
+            <td>One-time downloads from {formatUsd(19)} to {formatUsd(149)}. No subscription.</td>
+          </tr>
+          <tr>
+            <td>How you get help</td>
+            <td>A dedicated strategist, check-ins and a community</td>
+            <td>Do-it-yourself templates, SOPs, calculators and AI prompt packs you use today</td>
+          </tr>
+          <tr>
+            <td>What you get</td>
+            <td>Strategy and accountability for firms that already have staff</td>
+            <td>Named vendor stacks with real prices, set up for new solos and 3Ls</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Named stacks, dated prices</h2>
+    <p>Comparison pages list tools by job, with prices checked on the vendor site or marked unverified.</p>
+    <div class="card-grid three">
+      {
+        stackCategories.map((stack) => (
+          <a class="card" href={stack.href} style="text-decoration:none;color:inherit;">
+            <h3>{stack.title}</h3>
+            <p>{stack.summary}</p>
+          </a>
+        ))
+      }
+    </div>
+    <p><a href="/stacks/">All stacks</a> · <a href="/stacks/by-practice/solo-personal-injury/">Stacks by practice type</a></p>
+  </section>
+
+  <section class="section">
+    <h2>Store highlights</h2>
+    <div class="card-grid three">
+      {
+        featured.map((product) => (
+          <article class="card">
+            <p class="small muted">#{product.number}</p>
+            <h3><a href={`/store/${product.id}/`}>{product.name}</a></h3>
+            <p>{product.promise}</p>
+            <p class="price">{formatUsd(product.price)}</p>
+          </article>
+        ))
+      }
+    </div>
+    <p><a href="/store/">All 15 products</a> · <a href="/store/bundles/">Bundles</a></p>
+  </section>
+
+  <DecoyPricing />
+
+  <section class="section">
+    <h2>The Weekly Stack</h2>
+    <p>One email on tools, prices, and the next step for a new firm. No coaching pitch.</p>
+    <NewsletterForm />
+  </section>
+</Base>

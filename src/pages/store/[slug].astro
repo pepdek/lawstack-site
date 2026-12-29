@@ -1,0 +1,89 @@
+---
+import Base from '../../layouts/Base.astro';
+import BuyButton from '../../components/BuyButton.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { products, categoryById } from '../../data/products';
+import { bundles } from '../../data/bundles';
+import { formatUsd, pricing } from '../../config/pricing';
+import { site } from '../../config/site';
+import { guides } from '../../data/nav';
+
+export function getStaticPaths() {
+  return products.map((product) => ({ params: { slug: product.id }, props: { product } }));
+}
+
+const { product } = Astro.props;
+const category = categoryById(product.category);
+const bundle = bundles.find((item) => item.category === product.category);
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: product.name,
+  description: product.promise,
+  brand: { '@type': 'Brand', name: site.name },
+  image: `${site.url}/og.jpg`,
+  offers: {
+    '@type': 'Offer',
+    priceCurrency: 'USD',
+    price: product.price,
+    availability: 'https://schema.org/PreOrder',
+    url: `${site.url}/store/${product.id}/`,
+  },
+};
+---
+
+<Base title={product.name} description={product.promise} schema={schema}>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li><a href="/store/">Store</a></li>
+      <li>{product.name}</li>
+    </ol>
+  </nav>
+  <div class="product-hero">
+    <div>
+      <p class="kicker">{category?.name} · Product {product.number}</p>
+      <h1>{product.name}</h1>
+      <p class="lede">{product.promise}</p>
+      <Disclaimer />
+      <h2>What's inside</h2>
+      <ul>
+        {product.inside.map((item) => <li>{item}</li>)}
+      </ul>
+      <h2>Related guides</h2>
+      <ul>
+        {
+          product.relatedGuides.map((slug) => {
+            const guide = guides.find((item) => item.slug === slug);
+            return guide ? <li><a href={`/guides/${guide.slug}/`}>{guide.title}</a></li> : null;
+          })
+        }
+      </ul>
+    </div>
+    <aside class="buy-box">
+      <p class="price" style="font-size:1.8rem;">{formatUsd(product.price)}</p>
+      <p class="small">One-time download. Digital product for law firm operations.</p>
+      <BuyButton id={product.id} price={product.price} />
+      {
+        bundle && (
+          <p>
+            Or get the <a href={`/store/bundles/${bundle.id}/`}>{bundle.name}</a> for {formatUsd(bundle.price)}.
+          </p>
+        )
+      }
+      <h2>Planned checkout add-ons</h2>
+      <ul class="small">
+        <li>Add the rest of this category bundle: +{formatUsd(pricing.bumps.restOfCategory)} (estimate)</li>
+        {
+          product.id !== 'ai-prompt-pack-for-solo-lawyers' && (
+            <li>
+              Add the AI Prompt Pack: +{formatUsd(pricing.bumps.aiPromptPack)} (normally {formatUsd(pricing.bumps.aiPromptPackRegular)}; estimate)
+            </li>
+          )
+        }
+      </ul>
+      <p class="small muted">Add-ons will appear at checkout once sales open.</p>
+    </aside>
+  </div>
+</Base>

@@ -1,0 +1,31 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Disclaimer from '../../../components/Disclaimer.astro';
+import DecoyPricing from '../../../components/DecoyPricing.astro';
+import { bundles } from '../../../data/bundles';
+import { formatUsd } from '../../../config/pricing';
+---
+
+<Base
+  title="Bundles"
+  description="Category bundles and Full Stack pricing for LawStack downloads."
+>
+  <h1>Bundles</h1>
+  <p class="lede">Buy a category, or buy the whole stack. Bundle prices are launch estimates.</p>
+  <Disclaimer />
+  <div class="card-grid">
+    {
+      bundles.map((bundle) => (
+        <article class="card">
+          <h2><a href={`/store/bundles/${bundle.id}/`}>{bundle.name}</a></h2>
+          <p>
+            <span class="strike">{formatUsd(bundle.separately)}</span>
+            <span class="price"> {formatUsd(bundle.price)}</span>
+          </p>
+          <p>Save {formatUsd(bundle.savings)} versus buying the three products separately.</p>
+        </article>
+      ))
+    }
+  </div>
+  <DecoyPricing />
+</Base>

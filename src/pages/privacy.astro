@@ -1,0 +1,59 @@
+---
+import Base from '../layouts/Base.astro';
+import { analytics } from '../config/analytics';
+import { newsletter } from '../config/newsletter';
+---
+
+<Base title="Privacy" description="How LawStack handles information on this static site.">
+  <h1>Privacy</h1>
+  <p>Last updated: December 29, 2026.</p>
+  <p>
+    This site is a static publication. It does not run its own user accounts or comments.
+  </p>
+  <h2>What this site collects today</h2>
+  <ul>
+    <li>The host may keep standard server logs, such as IP address, browser type, and requested URL.</li>
+    <li>
+      The newsletter form is a placeholder. It does not send or store email addresses until a
+      provider is connected.
+    </li>
+    <li>Buy buttons currently open a placeholder page on this site. No payment data is collected here.</li>
+    <li>
+      Analytics IDs are empty
+      {analytics.ga4MeasurementId || analytics.cloudflareWebAnalyticsToken
+        ? ', except a configured analytics service listed below'
+        : ''}
+      . When both the GA4 measurement ID and the Cloudflare Web Analytics token are empty, those
+      scripts do not load.
+    </li>
+  </ul>
+  <h2>Analytics placeholders</h2>
+  <p>
+    Google Analytics 4 and Cloudflare Web Analytics are off until the site owner turns them on.
+    {' '}Google Search Console verification is also unset. Until those values are filled, this site
+    does not load Google Analytics or Cloudflare Web Analytics.
+  </p>
+  <h2>What will change when checkout and the newsletter go live</h2>
+  <p>
+    Polar, as merchant of record, will collect the information needed to take payment, calculate
+    tax, and deliver files. A newsletter provider will collect the email address you submit. Those
+    services have their own privacy policies. This page will be updated with the provider names
+    before those forms go live.
+    {!newsletter.live && ' Newsletter signup is not connected yet.'}
+  </p>
+  <h2>Forms and Turnstile</h2>
+  <p>
+    Future forms are set up to use Cloudflare Turnstile. Turnstile is off by default. When it is
+    turned on, Cloudflare may process technical signals needed to tell people from bots.
+  </p>
+  <h2>Affiliate links</h2>
+  <p>
+    When affiliate links are approved, clicking one may take you to a vendor site that uses its own
+    cookies. LawStack does not control those sites.
+  </p>
+  <h2>Contact</h2>
+  <p>
+    A public contact address will be added when the owner publishes one. Placeholder:
+    PLACEHOLDER@lawstack.co.
+  </p>
+</Base>

@@ -1,0 +1,47 @@
+---
+import Base from '../layouts/Base.astro';
+import { affiliates } from '../config/affiliates';
+---
+
+<Base
+  title="Affiliate disclosure"
+  description="How LawStack uses affiliate links, and which programs are still placeholders."
+>
+  <h1>Affiliate disclosure</h1>
+  <p>
+    LawStack may earn a commission if you buy through an affiliate link. That commission does not
+    change the price you pay. Rankings and recommendations are not sold.
+  </p>
+  <p>
+    As of this v1 publish, affiliate programs are not approved. Vendor names currently link to
+    official sites. When a program is approved, the affiliate URL will be added in one config file
+    and those links will be marked.
+  </p>
+  <h2>Programs tracked in the config</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Program</th>
+          <th scope="col">Status</th>
+          <th scope="col">Notes from the public program page</th>
+        </tr>
+      </thead>
+      <tbody>
+        {
+          Object.values(affiliates).map((program) => (
+            <tr>
+              <td>{program.name}</td>
+              <td>{program.approved ? 'Approved' : 'Placeholder — not approved'}</td>
+              <td>{program.notes}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <p>
+    This disclosure follows the FTC’s expectation that material connections be stated clearly. If a
+    page contains an affiliate link, it also shows a short notice near the top.
+  </p>
+</Base>
