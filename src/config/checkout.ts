@@ -1,46 +1,38 @@
 /**
  * Checkout URLs for the digital-product store.
  *
- * Planned storefront: Polar (https://polar.sh), merchant of record.
- * Buy buttons read only from this file. To go live:
- *   1. Create each product in Polar (or Payhip / Stripe Payment Links later).
- *   2. Replace PLACEHOLDER with the checkout URL.
- *   3. Set `live` to true.
- *
- * `provider` is a label for docs and the placeholder page. Buttons do not
- * depend on a Polar SDK, so Payhip or Stripe Payment Links can be dropped in
- * by changing the URLs.
- *
+ * Live storefront: Stripe Payment Links (https://stripe.com).
+ * Buy buttons read only from this file.
  * Until a URL is live, buy buttons go to /checkout/unavailable/.
  */
 export const checkout = {
-  provider: 'polar' as 'polar' | 'payhip' | 'stripe-payment-links',
-  providerName: 'Polar',
-  providerUrl: 'https://polar.sh',
-  live: false,
+  provider: 'stripe-payment-links' as 'polar' | 'payhip' | 'stripe-payment-links',
+  providerName: 'Stripe',
+  providerUrl: 'https://stripe.com',
+  live: true,
   urls: {
-    '3l-to-solo-decision-kit': 'PLACEHOLDER',
-    '90-day-firm-launch-checklist': 'PLACEHOLDER',
-    'entity-bank-trust-account-setup-workbook': 'PLACEHOLDER',
-    'solo-tech-stack-blueprint': 'PLACEHOLDER',
-    'ai-prompt-pack-for-solo-lawyers': 'PLACEHOLDER',
-    'firm-document-file-system-kit': 'PLACEHOLDER',
-    'intake-speed-to-lead-sop': 'PLACEHOLDER',
-    'new-firm-marketing-swipe-file': 'PLACEHOLDER',
-    'reviews-referrals-kit': 'PLACEHOLDER',
-    'billing-collections-sop': 'PLACEHOLDER',
-    'flat-fee-pricing-calculator': 'PLACEHOLDER',
-    'core-firm-sop-pack': 'PLACEHOLDER',
-    'lawyer-personal-finance-starter': 'PLACEHOLDER',
-    'owner-pay-profit-allocation-spreadsheet': 'PLACEHOLDER',
-    'first-year-bookkeeping-tax-checklist': 'PLACEHOLDER',
-    'bundle-launch': 'PLACEHOLDER',
-    'bundle-tech-stack': 'PLACEHOLDER',
-    'bundle-clients-marketing': 'PLACEHOLDER',
-    'bundle-operations-billing': 'PLACEHOLDER',
-    'bundle-money': 'PLACEHOLDER',
-    'full-stack-current-files': 'PLACEHOLDER',
-    'full-stack-lifetime': 'PLACEHOLDER',
+    '3l-to-solo-decision-kit': 'https://buy.stripe.com/7sY00j0hjfEM0TOf049Zm0q',
+    '90-day-firm-launch-checklist': 'https://buy.stripe.com/3cIcN5c01gIQ4605pu9Zm0r',
+    'entity-bank-trust-account-setup-workbook': 'https://buy.stripe.com/7sY8wP9RT2S06e89FK9Zm0s',
+    'solo-tech-stack-blueprint': 'https://buy.stripe.com/eVq00jaVXgIQcCw5pu9Zm0t',
+    'ai-prompt-pack-for-solo-lawyers': 'https://buy.stripe.com/5kQ28r8NP508fOI9FK9Zm0u',
+    'firm-document-file-system-kit': 'https://buy.stripe.com/9B6dR90hj1NWeKEg489Zm0v',
+    'intake-speed-to-lead-sop': 'https://buy.stripe.com/cNi6oHaVX2S0gSMf049Zm0w',
+    'new-firm-marketing-swipe-file': 'https://buy.stripe.com/5kQ3cv2prgIQcCw6ty9Zm0x',
+    'reviews-referrals-kit': 'https://buy.stripe.com/9B6cN5e89dwE1XSf049Zm0y',
+    'billing-collections-sop': 'https://buy.stripe.com/bJefZhfcddwEbysf049Zm0z',
+    'flat-fee-pricing-calculator': 'https://buy.stripe.com/4gMcN58NP0JS8mg19e9Zm0A',
+    'core-firm-sop-pack': 'https://buy.stripe.com/00w5kD8NP9go8mg19e9Zm0B',
+    'lawyer-personal-finance-starter': 'https://buy.stripe.com/eVq14n3tv78gbys05a9Zm0C',
+    'owner-pay-profit-allocation-spreadsheet': 'https://buy.stripe.com/fZufZh3tvfEM31W5pu9Zm0D',
+    'first-year-bookkeeping-tax-checklist': 'https://buy.stripe.com/8x25kD8NP64cauo3hm9Zm0E',
+    'bundle-launch': 'https://buy.stripe.com/aFafZhc01fEM5a47xC9Zm0F',
+    'bundle-tech-stack': 'https://buy.stripe.com/4gMaEX3tv78g1XS6ty9Zm0G',
+    'bundle-clients-marketing': 'https://buy.stripe.com/bJeeVd0hj8ck6e84lq9Zm0H',
+    'bundle-operations-billing': 'https://buy.stripe.com/bJedR99RTfEMcCwg489Zm0I',
+    'bundle-money': 'https://buy.stripe.com/3cI28r2prdwE4603hm9Zm0J',
+    'full-stack-current-files': 'https://buy.stripe.com/14A3cv3tvfEM9qk9FK9Zm0K',
+    'full-stack-lifetime': 'https://buy.stripe.com/4gMeVd2prfEMcCwbNS9Zm0L',
   },
 } as const;
 

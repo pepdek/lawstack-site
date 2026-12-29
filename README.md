@@ -42,7 +42,7 @@ npm run check:links
 | Cloudflare Web Analytics token | `src/config/analytics.ts` | Fill `cloudflareWebAnalyticsToken`. Empty means that beacon does not load. |
 | Google Search Console | `src/config/analytics.ts` | Fill `googleSiteVerification` with the HTML-tag content value. |
 | Turnstile | `src/config/turnstile.ts` | Off by default. Public site key placeholder is `PLACEHOLDER`. Never commit the secret key. |
-| Security contact | `public/.well-known/security.txt` | Replace `PLACEHOLDER@lawstack.co`. |
+| Security contact | `public/.well-known/security.txt` | Replace `team@lawstack.co`. |
 | Public contact / refunds | `src/pages/privacy.astro`, `src/pages/refunds.astro` | Replace the same contact placeholder and confirm the refund window. |
 | Security headers | `public/_headers` | Tighten or widen only when you add a third-party script or form host. |
 | Vendor prices | `src/data/vendors.ts` and the guide Markdown files | Recheck dated prices. Quote-only rows stay marked unverified until a public price exists. |
@@ -60,7 +60,7 @@ If you leave the policy unchanged, the browser will block those scripts.
 ## Owner checklist
 
 - [ ] Connect `lawstack.co` on Cloudflare Pages
-- [ ] Replace `PLACEHOLDER@lawstack.co` in `security.txt`, privacy, and refunds
+- [x] Contact email set to `team@lawstack.co` in `security.txt`, privacy, and refunds
 - [ ] Confirm the refund window and contact path before sales open
 - [ ] Create Polar products and paste checkout URLs, then set checkout `live: true`
 - [ ] Choose a newsletter provider and paste the form URL
@@ -82,4 +82,4 @@ If you leave the policy unchanged, the browser will block those scripts.
 - Site-wide “not legal advice / no attorney-client relationship” language
 - Privacy, terms, refunds, and affiliate disclosure pages
 
-Checkout stays on Polar placeholders until you paste real URLs. Do not put secrets in this repository.
+Checkout uses live Stripe Payment Links (no secrets in this repository). GA4 (`G-7684XHBVTX`) and Cloudflare Web Analytics are active.

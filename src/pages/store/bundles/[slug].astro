@@ -25,7 +25,7 @@ const schema = {
     '@type': 'Offer',
     priceCurrency: 'USD',
     price: bundle.price,
-    availability: 'https://schema.org/PreOrder',
+    availability: 'https://schema.org/InStock',
     url: `${site.url}/store/bundles/${bundle.id}/`,
   },
 };
@@ -39,7 +39,7 @@ const schema = {
       <li>{bundle.name}</li>
     </ol>
   </nav>
-  <h1>{bundle.name}</h1>
+  <h1 data-ga-view-item={JSON.stringify({ item_id: bundle.checkoutId, item_name: bundle.name, item_category: 'Bundle', price: bundle.price })}>{bundle.name}</h1>
   <p>
     <span class="strike">{formatUsd(bundle.separately)}</span>
     <span class="price"> {formatUsd(bundle.price)}</span>
@@ -55,7 +55,7 @@ const schema = {
       ))
     }
   </ul>
-  <BuyButton id={bundle.checkoutId} price={bundle.price} label={`Buy ${bundle.name}`} />
+  <BuyButton id={bundle.checkoutId} price={bundle.price} label={`Buy ${bundle.name}`} name={bundle.name} />
   <h2>Planned checkout add-ons</h2>
   <ul>
     <li>Add the AI Prompt Pack: +{formatUsd(pricing.bumps.aiPromptPack)} (estimate)</li>

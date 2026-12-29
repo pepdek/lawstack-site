@@ -1,18 +1,15 @@
 /**
- * Privacy-friendly analytics and Search Console placeholders.
+ * Analytics and verification IDs.
  *
- * Leave a value empty and the site loads nothing for that service.
- * Do not put secrets here. These values are public site IDs.
- *
- * After you fill GA4 or Cloudflare Web Analytics, also widen the
- * Content-Security-Policy in public/_headers. The README lists the exact hosts.
+ * Empty strings disable each integration so no third-party script or meta tag
+ * is emitted until you add a real ID.
  */
 export const analytics = {
-  /** Google Analytics 4 measurement ID, for example G-XXXXXXXX. Empty = off. */
-  ga4MeasurementId: '',
-  /** Cloudflare Web Analytics token. Empty = off. */
-  cloudflareWebAnalyticsToken: '',
-  /** Content value from the Google Search Console HTML tag. Empty = no meta tag. */
+  /** Google Analytics 4 measurement ID (LawStack.co). */
+  ga4MeasurementId: 'G-7684XHBVTX',
+  /** Cloudflare Web Analytics beacon token (lawstack.co). */
+  cloudflareWebAnalyticsToken: 'e9424b62cb994279947294017506ea63',
+  /** Google Search Console HTML meta tag content (domain property uses DNS TXT). */
   googleSiteVerification: '',
 } as const;
 

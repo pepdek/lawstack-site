@@ -6,14 +6,22 @@ interface Props {
   id: CheckoutId;
   price: number;
   label?: string;
+  name?: string;
 }
 
-const { id, price, label = 'Buy' } = Astro.props;
+const { id, price, label = 'Buy', name } = Astro.props;
 const live = isCheckoutLive(id);
 const href = checkoutHref(id);
 ---
 
-<a class="btn btn-primary" href={href} rel={live ? 'noopener noreferrer' : undefined}>
+<a
+  class="btn btn-primary"
+  href={href}
+  rel={live ? 'noopener noreferrer' : undefined}
+  data-ga-checkout-id={id}
+  data-ga-checkout-price={price}
+  data-ga-checkout-name={name ?? label}
+>
   {label} · {formatUsd(price)}
   {!live && <span class="visually-hidden"> (checkout placeholder)</span>}
 </a>

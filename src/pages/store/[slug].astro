@@ -27,7 +27,7 @@ const schema = {
     '@type': 'Offer',
     priceCurrency: 'USD',
     price: product.price,
-    availability: 'https://schema.org/PreOrder',
+    availability: 'https://schema.org/InStock',
     url: `${site.url}/store/${product.id}/`,
   },
 };
@@ -41,7 +41,7 @@ const schema = {
       <li>{product.name}</li>
     </ol>
   </nav>
-  <div class="product-hero">
+  <div class="product-hero" data-ga-view-item={JSON.stringify({ item_id: product.id, item_name: product.name, item_category: category?.name ?? product.category, price: product.price })}>
     <div>
       <p class="kicker">{category?.name} · Product {product.number}</p>
       <h1>{product.name}</h1>
@@ -64,7 +64,7 @@ const schema = {
     <aside class="buy-box">
       <p class="price" style="font-size:1.8rem;">{formatUsd(product.price)}</p>
       <p class="small">One-time download. Digital product for law firm operations.</p>
-      <BuyButton id={product.id} price={product.price} />
+      <BuyButton id={product.id} price={product.price} name={product.name} />
       {
         bundle && (
           <p>

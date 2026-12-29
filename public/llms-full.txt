@@ -8,7 +8,7 @@ LawStack is a faceless brand. It does not publish founder photos, invented testi
 
 Not legal advice. No attorney-client relationship. Rules vary by state, including IOLTA, advertising, entity, and fee rules. AI pages point readers to ABA Formal Opinion 512 and their own state guidance.
 
-Checkout is not live. Planned merchant of record: Polar (https://polar.sh). Buy buttons currently open a placeholder page. Affiliate programs are not approved yet; vendor links go to official sites.
+Checkout is live via Stripe Payment Links (https://stripe.com). Contact: team@lawstack.co. Affiliate programs are not approved yet; vendor links go to official sites.
 
 ## Main pages
 

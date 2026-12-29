@@ -10,37 +10,21 @@ import { newsletter } from '../config/newsletter';
   <p>
     This site is a static publication. It does not run its own user accounts or comments.
   </p>
-  <h2>What this site collects today</h2>
+  <h2>What this site collects</h2>
   <ul>
-    <li>The host may keep standard server logs, such as IP address, browser type, and requested URL.</li>
+    <li>The host (Cloudflare Pages) may keep standard server logs, such as IP address, browser type, and requested URL.</li>
     <li>
-      The newsletter form is a placeholder. It does not send or store email addresses until a
-      provider is connected.
+      <strong>Analytics:</strong> This site uses Google Analytics 4 ({analytics.ga4MeasurementId}) with IP anonymization enabled and privacy-first Cloudflare Web Analytics to understand which guides and tools are helpful.
     </li>
-    <li>Buy buttons currently open a placeholder page on this site. No payment data is collected here.</li>
     <li>
-      Analytics IDs are empty
-      {analytics.ga4MeasurementId || analytics.cloudflareWebAnalyticsToken
-        ? ', except a configured analytics service listed below'
-        : ''}
-      . When both the GA4 measurement ID and the Cloudflare Web Analytics token are empty, those
-      scripts do not load.
+      <strong>Checkout:</strong> Payments are processed by Stripe (<a href="https://stripe.com/privacy" rel="noopener noreferrer" target="_blank">Stripe Privacy Policy</a>). Stripe collects the email address and payment details needed to complete your order and issue a receipt. LawStack never sees or stores your card number.
+    </li>
+    <li>
+      <strong>Newsletter:</strong> {!newsletter.live
+        ? 'The newsletter form is currently a placeholder and does not send or store email addresses until a provider is connected.'
+        : 'When you subscribe, your email address is handled by our newsletter provider.'}
     </li>
   </ul>
-  <h2>Analytics placeholders</h2>
-  <p>
-    Google Analytics 4 and Cloudflare Web Analytics are off until the site owner turns them on.
-    {' '}Google Search Console verification is also unset. Until those values are filled, this site
-    does not load Google Analytics or Cloudflare Web Analytics.
-  </p>
-  <h2>What will change when checkout and the newsletter go live</h2>
-  <p>
-    Polar, as merchant of record, will collect the information needed to take payment, calculate
-    tax, and deliver files. A newsletter provider will collect the email address you submit. Those
-    services have their own privacy policies. This page will be updated with the provider names
-    before those forms go live.
-    {!newsletter.live && ' Newsletter signup is not connected yet.'}
-  </p>
   <h2>Forms and Turnstile</h2>
   <p>
     Future forms are set up to use Cloudflare Turnstile. Turnstile is off by default. When it is
@@ -48,12 +32,12 @@ import { newsletter } from '../config/newsletter';
   </p>
   <h2>Affiliate links</h2>
   <p>
-    When affiliate links are approved, clicking one may take you to a vendor site that uses its own
+    When affiliate links are used, clicking one may take you to a vendor site that uses its own
     cookies. LawStack does not control those sites.
   </p>
   <h2>Contact</h2>
   <p>
-    A public contact address will be added when the owner publishes one. Placeholder:
-    PLACEHOLDER@lawstack.co.
+    For privacy questions or data requests, email{' '}
+    <a href="mailto:team@lawstack.co">team@lawstack.co</a>.
   </p>
 </Base>

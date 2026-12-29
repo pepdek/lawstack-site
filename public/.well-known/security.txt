@@ -1,4 +1,4 @@
-Contact: mailto:PLACEHOLDER@lawstack.co
+Contact: mailto:team@lawstack.co
 Expires: 2027-12-29T23:59:59.000Z
 Preferred-Languages: en
 Canonical: https://lawstack.co/.well-known/security.txt

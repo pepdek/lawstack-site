@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import { products } from '../data/products';
+import { bundles } from '../data/bundles';
+import { pricing } from '../config/pricing';
+
+const catalog: Record<string, { name: string; price: number }> = {};
+for (const p of products) {
+  catalog[p.id] = { name: p.name, price: p.price };
+}
+for (const b of bundles) {
+  catalog[b.checkoutId] = { name: b.name, price: b.price };
+}
+catalog['full-stack-current-files'] = {
+  name: 'LawStack Full Stack (Current Files Only)',
+  price: pricing.fullStack.currentFilesOnly,
+};
+catalog['full-stack-lifetime'] = {
+  name: 'LawStack Full Stack + Lifetime Updates',
+  price: pricing.fullStack.lifetimeUpdates,
+};
+---
+
+<Base
+  title="Thank you for your order"
+  description="Your LawStack order is confirmed. We'll email your files within 24 hours."
+  noindex={true}
+>
+  <div data-ga-purchase-catalog={JSON.stringify(catalog)}>
+    <p class="kicker">Order confirmed</p>
+    <h1>Thank you for your order.</h1>
+    <p class="lede">
+      Your payment for <strong data-purchased-item>your LawStack kit</strong> was received through Stripe.
+    </p>
+    <div class="callout">
+      <h2>How you will get your files</h2>
+      <p>
+        <strong>We'll email your files within 24 hours</strong> to the email address you entered at checkout,
+        along with your Stripe receipt.
+      </p>
+      <p>
+        Need a receipt copy or have a question about your order? Email{' '}
+        <a href="mailto:team@lawstack.co">team@lawstack.co</a>.
+      </p>
+    </div>
+    <p>
+      <a class="btn btn-secondary" href="/store/">Back to the store</a>{' '}
+      <a class="btn btn-secondary" href="/guides/">Read the free guides</a>
+    </p>
+  </div>
+  <script is:inline src="/thank-you.js" defer></script>
+</Base>
