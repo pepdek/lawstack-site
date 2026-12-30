@@ -39,4 +39,6 @@ Smokeball’s public page is quote-only. Lawmatics, if you add a separate CRM, i
 
 See [practice management](/stacks/practice-management/) for the dated table and [Best Practice Management Software for Solo Lawyers](/guides/best-practice-management-software-solo-lawyers/) if you are still a one-person firm.
 
+The paid worksheet for mapping tools and monthly cost is the [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/). If you want written procedures after the software is chosen, see the [Core Firm SOP Pack](/store/core-firm-sop-pack/).
+
 Rules for supervision, confidentiality, and trust accounts still come from your state. Software settings are not a compliance opinion.

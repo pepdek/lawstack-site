@@ -17,7 +17,7 @@ A CRM tracks people who are not yet clients. For a new solo, the first CRM can b
 
 ## Named options
 
-- **Lawmatics:** custom quote on the public pricing page as of December 29, 2026. Affiliate program exists; not approved for this site yet.
+- **Lawmatics:** custom quote on the public pricing page as of December 29, 2026.
 - **MyCase Pro:** intake forms and legal CRM included at the dated MyCase prices.
 - **Clio Grow:** bundled in Clio Elite; Elite dollar price was not on the public Clio page that day.
 

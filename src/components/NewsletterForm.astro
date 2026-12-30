@@ -1,41 +1,15 @@
 ---
 import { newsletter } from '../config/newsletter';
-import { turnstile, turnstileReady } from '../config/turnstile';
 ---
 
-<form
-  class="form"
-  method={newsletter.live ? newsletter.method : 'get'}
-  action={newsletter.live ? newsletter.action : '/newsletter/'}
-  data-newsletter-live={newsletter.live ? 'true' : 'false'}
->
-  <label for="newsletter-email">Email</label>
-  <input
-    id="newsletter-email"
-    type="email"
-    name={newsletter.emailField}
-    autocomplete="email"
-    required
-    placeholder="you@firm.com"
-  />
-  {turnstileReady() && <div class="cf-turnstile" data-sitekey={turnstile.siteKey}></div>}
-  {!turnstile.enabled && (
-    <input type="hidden" name="turnstile" value="off" data-turnstile-placeholder={turnstile.siteKey} />
-  )}
-  <button class="btn btn-primary" type="submit">Get {newsletter.name}</button>
-  <p class="form-status small" data-newsletter-status role="status"></p>
-  {
-    !newsletter.live && (
-      <p class="small muted">
-        Placeholder form. {newsletter.placeholderNote}
-      </p>
-    )
-  }
-</form>
-
-<script is:inline src="/newsletter.js" defer></script>
-{
-  turnstileReady() && (
-    <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-  )
-}
+<div class="callout">
+  <p>
+    There is no mailing list yet. If you want a note when a tool price or download changes, email{' '}
+    <a href={`mailto:${newsletter.contactEmail}`}>{newsletter.contactEmail}</a>.
+  </p>
+  <p>
+    <a class="btn btn-primary" href={`mailto:${newsletter.contactEmail}?subject=${encodeURIComponent('LawStack updates')}`}>
+      Email {newsletter.contactEmail}
+    </a>
+  </p>
+</div>

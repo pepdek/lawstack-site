@@ -1,6 +1,5 @@
 /**
- * All LawStack store prices live here so they can be changed for testing.
- * Bundle prices are planning estimates from the v1 plan, not market research.
+ * All LawStack store prices live here.
  */
 export const pricing = {
   currency: 'USD',

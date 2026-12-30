@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
-import DecoyPricing from '../../components/DecoyPricing.astro';
+import FullStackPricing from '../../components/FullStackPricing.astro';
 import { products } from '../../data/products';
 import { formatUsd, pricing } from '../../config/pricing';
 import { site } from '../../config/site';
@@ -34,7 +34,7 @@ const schema = {
     Full Stack + lifetime updates: {formatUsd(pricing.fullStack.lifetimeUpdates)}.
   </p>
   <Disclaimer />
-  <DecoyPricing />
+  <FullStackPricing />
   <h2>What's in the set</h2>
   <ol>
     {products.map((product) => (

@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
-import DecoyPricing from '../components/DecoyPricing.astro';
+import FullStackPricing from '../components/FullStackPricing.astro';
 import { site, lawyeristLab } from '../config/site';
 import { pricing, formatUsd } from '../config/pricing';
 import { stages, stackCategories } from '../data/nav';
@@ -17,12 +17,21 @@ const featured = products.filter((product) =>
 <Base title={site.name} description={site.description}>
   <section class="hero">
     <p class="kicker">For solos and firms of up to 5 attorneys</p>
-    <h1>{site.tagline}</h1>
-    <p class="lede">{site.description}</p>
+    <h1>Editable templates and checklists to launch and run your solo law firm. Pay once.</h1>
+    <p class="lede">
+      Templates, checklists, SOPs, and spreadsheets for firm operations, from opening the practice
+      to billing and books. Product pages list formats such as Notion, PDF, and Sheets. Instant
+      download after checkout. Licensed for use in your own firm. No coaching contract. No monthly
+      fee.
+    </p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/store/full-stack/">See Full Stack · {formatUsd(pricing.fullStack.lifetimeUpdates)}</a>
-      <a class="btn btn-secondary" href="/stages/3l-bar-prep/">Pick your stage</a>
+      <a class="btn btn-secondary" href="/store/">Browse the store</a>
     </div>
+    <p class="small muted">
+      7-day money-back guarantee. Email <a href="mailto:team@lawstack.co">team@lawstack.co</a> within
+      7 days of purchase for a full refund.
+    </p>
   </section>
 
   <section class="section">
@@ -115,11 +124,11 @@ const featured = products.filter((product) =>
     <p><a href="/store/">All 15 products</a> · <a href="/store/bundles/">Bundles</a></p>
   </section>
 
-  <DecoyPricing />
+  <FullStackPricing />
 
   <section class="section">
-    <h2>The Weekly Stack</h2>
-    <p>One email on tools, prices, and the next step for a new firm. No coaching pitch.</p>
+    <h2>Updates</h2>
+    <p>Questions about a download, a price, or a guide? Email the team.</p>
     <NewsletterForm />
   </section>
 </Base>

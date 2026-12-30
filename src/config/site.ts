@@ -2,9 +2,9 @@ export const site = {
   name: 'LawStack',
   domain: 'lawstack.co',
   url: 'https://lawstack.co',
-  tagline: 'The Whole Stack for Your Law Firm. Buy It Once.',
+  tagline: 'Editable templates and checklists to launch and run your solo law firm. Pay once.',
   description:
-    'Tools, prices, templates and AI workflows for solos and firms of up to 5 attorneys, from your last year of law school to your first $1M year. No coaching contract. No monthly fee.',
+    'Editable templates, checklists, and spreadsheets for solos and firms of up to 5 attorneys. Instant download. Licensed for use in your own firm. Pay once. No coaching contract. No monthly fee.',
   positioning:
     'LawStack is the do-it-yourself operating system for new solo and small-firm lawyers: the exact tools, prices, templates and AI workflows to go from 3L to a $1M practice, bought once, with no coach and no monthly fee.',
   audience: 'Solos and firms of up to 5 attorneys, from 3L through a $1M/year practice.',

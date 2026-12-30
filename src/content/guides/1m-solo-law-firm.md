@@ -4,7 +4,7 @@ description: "Planning questions for a $1M collections goal. No claim that a typ
 updated: "2026-12-29"
 ---
 
-A $1 million collections year means about $83,333 collected per month. That is arithmetic, not a forecast. This page does not say how many solos reach that number. Search volumes and industry averages were not checked for v1.
+A $1 million collections year means about $83,333 collected per month. That is arithmetic, not a forecast. This page does not say how many solos reach that number, and it does not invent industry averages.
 
 ## Work backward
 
