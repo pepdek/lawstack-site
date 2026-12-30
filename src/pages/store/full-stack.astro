@@ -2,9 +2,12 @@
 import Base from '../../layouts/Base.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import FullStackPricing from '../../components/FullStackPricing.astro';
+import Faq from '../../components/Faq.astro';
+import StickyBuy from '../../components/StickyBuy.astro';
 import { products } from '../../data/products';
 import { formatUsd, pricing } from '../../config/pricing';
 import { site } from '../../config/site';
+import { storeFaq } from '../../data/faq';
 
 const schema = {
   '@context': 'https://schema.org',
@@ -26,7 +29,18 @@ const schema = {
 <Base
   title="Full Stack"
   description="All 15 LawStack products for $149 with lifetime updates, versus $515 bought separately."
-  schema={schema}
+  schema={[
+    schema,
+    {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: storeFaq.map((item) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: { '@type': 'Answer', text: item.answer },
+      })),
+    },
+  ]}
 >
   <h1 data-ga-view-item={JSON.stringify({ item_id: 'full-stack-lifetime', item_name: 'LawStack Full Stack + Lifetime Updates', item_category: 'Full Stack', price: pricing.fullStack.lifetimeUpdates })}>Full Stack</h1>
   <p class="lede">
@@ -43,4 +57,11 @@ const schema = {
       </li>
     ))}
   </ol>
+  <Faq />
+  <StickyBuy
+    id="full-stack-lifetime"
+    price={pricing.fullStack.lifetimeUpdates}
+    label="Buy Full Stack"
+    name="LawStack Full Stack + Lifetime Updates"
+  />
 </Base>

@@ -87,6 +87,11 @@ for (const file of htmlFiles) {
     });
     return updated;
   });
+  next = next.replace(/(<table\b[\s\S]*?<\/table>)/g, (table, _full, offset) => {
+    const before = next.slice(Math.max(0, offset - 80), offset);
+    if (before.includes('table-wrap')) return table;
+    return `<div class="table-wrap">${table}</div>`;
+  });
   if (next !== html) await writeFile(file, next);
 }
 

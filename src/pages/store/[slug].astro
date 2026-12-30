@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import BuyButton from '../../components/BuyButton.astro';
+import StickyBuy from '../../components/StickyBuy.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { products, categoryById } from '../../data/products';
 import { bundles } from '../../data/bundles';
@@ -74,4 +75,5 @@ const schema = {
       }
     </aside>
   </div>
+  <StickyBuy id={product.id} price={product.price} label="Buy" name={product.name} />
 </Base>

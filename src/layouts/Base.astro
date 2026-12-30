@@ -35,6 +35,8 @@ const hubLabels: Record<string, string> = {
   store: 'Store',
   bundles: 'Bundles',
   newsletter: 'Updates',
+  tools: 'Tools',
+  'stack-cost': 'Stack cost estimator',
   about: 'About',
   'affiliate-disclosure': 'Affiliate disclosure',
   disclaimer: 'Disclaimer',
@@ -111,7 +113,8 @@ const schemas = [
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="alternate" type="application/rss+xml" title="LawStack guides" href="/guides/rss.xml" />
-    <meta name="theme-color" content="#1d4a38" />
+    <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <meta name="theme-color" content="#f5f4ed" />
     {
       analytics.googleSiteVerification && (
         <meta name="google-site-verification" content={analytics.googleSiteVerification} />
@@ -157,5 +160,7 @@ const schemas = [
       <slot />
     </main>
     <Footer />
+    <script is:inline src="/tables.js" defer></script>
+    <script is:inline src="/sticky-buy.js" defer></script>
   </body>
 </html>

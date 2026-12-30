@@ -17,6 +17,7 @@ Canonical site: https://lawstack.co
 - [Guides RSS](https://lawstack.co/guides/rss.xml): guide feed
 - [Store](https://lawstack.co/store/): 15 one-time downloads
 - [Full Stack](https://lawstack.co/store/full-stack/): all 15 products with lifetime updates, $149
+- [Stack cost estimator](https://lawstack.co/tools/stack-cost/): free tool that adds published monthly software fees
 - [Updates](https://lawstack.co/newsletter/): email team@lawstack.co
 - [About and disclosures](https://lawstack.co/about/)
 - [Affiliate disclosure](https://lawstack.co/affiliate-disclosure/)

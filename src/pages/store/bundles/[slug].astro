@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import BuyButton from '../../../components/BuyButton.astro';
+import StickyBuy from '../../../components/StickyBuy.astro';
 import Disclaimer from '../../../components/Disclaimer.astro';
 import { bundles } from '../../../data/bundles';
 import { getProduct } from '../../../data/products';
@@ -60,4 +61,5 @@ const schema = {
   <p>
     Want every product, plus future updates? <a href="/store/full-stack/">See Full Stack + lifetime updates</a>.
   </p>
+  <StickyBuy id={bundle.checkoutId} price={bundle.price} label={`Buy ${bundle.name}`} name={bundle.name} />
 </Base>

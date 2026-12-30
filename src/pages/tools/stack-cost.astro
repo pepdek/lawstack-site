@@ -1,0 +1,148 @@
+---
+import Base from '../../layouts/Base.astro';
+import Disclaimer from '../../components/Disclaimer.astro';
+import { site } from '../../config/site';
+---
+
+<Base
+  title="Solo stack monthly cost estimator"
+  description="Add published monthly software fees for a new solo law firm. Quote-only tools stay out of the total."
+>
+  <nav class="breadcrumbs" aria-label="Breadcrumb">
+    <ol>
+      <li><a href="/">Home</a></li>
+      <li>Stack cost estimator</li>
+    </ol>
+  </nav>
+  <p class="kicker">Free tool</p>
+  <h1>Solo stack monthly cost estimator</h1>
+  <p class="lede">
+    Pick the published fees you would actually start with. The total uses prices checked on vendor
+    pages on {site.pricesChecked}. Quote-only tools are listed and left out of the math.
+  </p>
+  <Disclaimer />
+
+  <form class="form" data-stack-cost>
+    <fieldset>
+      <legend>Practice management</legend>
+      <ul class="choice-list">
+        <li>
+          <label>
+            <input type="radio" name="practice" value="none" data-amount="0" data-label="No practice-management seat" checked />
+            <span>No seat yet · $0</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="radio" name="practice" value="clio" data-amount="49" data-label="Clio Manage starting price" />
+            <span>Clio Manage starting price · $49 per user/month</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="radio" name="practice" value="mycase" data-amount="50" data-label="MyCase Basic, billed annually" />
+            <span>MyCase Basic, billed annually · $50 per user/month</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="radio" name="practice" value="practicepanther" data-amount="49" data-label="PracticePanther Solo, billed annually" />
+            <span>PracticePanther Solo, billed annually · $49 per user/month</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="radio" name="practice" value="smokeball" data-amount="0" data-quote="true" data-label="Smokeball" />
+            <span>Smokeball · quote only, left out of the total</span>
+          </label>
+        </li>
+      </ul>
+    </fieldset>
+
+    <fieldset>
+      <legend>Payments</legend>
+      <ul class="choice-list">
+        <li>
+          <label>
+            <input type="radio" name="payments" value="included" data-amount="0" data-label="Processor inside the practice platform" checked />
+            <span>Use the processor in the practice platform · $0 extra listed here</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="radio" name="payments" value="lawpay" data-amount="19" data-label="LawPay monthly fee" />
+            <span>LawPay · $19/month plus processing</span>
+          </label>
+        </li>
+      </ul>
+    </fieldset>
+
+    <fieldset>
+      <legend>Phones</legend>
+      <ul class="choice-list">
+        <li>
+          <label>
+            <input type="radio" name="reception" value="none" data-amount="0" data-label="No receptionist" checked />
+            <span>Answer the phone yourself · $0</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="radio" name="reception" value="smith" data-amount="300" data-label="Smith.ai Starter" />
+            <span>Smith.ai Starter · $300/month for 30 calls</span>
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="radio" name="reception" value="lawmatics" data-amount="0" data-quote="true" data-label="Lawmatics" />
+            <span>Lawmatics intake · custom quote, left out of the total</span>
+          </label>
+        </li>
+      </ul>
+    </fieldset>
+
+    <p class="small muted">Published monthly software fees selected</p>
+    <p class="tool-total" data-stack-total>$0/month</p>
+    <p class="small muted" data-stack-note>
+      This total uses published starting or listed monthly fees checked on December 29, 2026.
+      Processing percentages, higher tiers, and insurance quotes are not included.
+    </p>
+  </form>
+
+  <noscript>
+    <p>The running total needs JavaScript. The dated figures above are the same numbers used on the stack pages.</p>
+  </noscript>
+
+  <h2>What this estimator leaves out</h2>
+  <ul>
+    <li>Card and eCheck processing rates, which depend on collections.</li>
+    <li>Higher practice-management tiers, extra seats, and quote-only products.</li>
+    <li>Malpractice premiums, website builders, and other lines with no checked public price.</li>
+  </ul>
+  <p>
+    Sources: <a href="https://www.clio.com/pricing/">Clio pricing</a>,
+    <a href="https://www.mycase.com/pricing/">MyCase pricing</a>,
+    <a href="https://www.practicepanther.com/pricing/">PracticePanther pricing</a>,
+    <a href="https://www.lawpay.com/pricing/">LawPay pricing</a>,
+    <a href="https://smith.ai/pricing">Smith.ai pricing</a>.
+    See the <a href="/guides/solo-law-firm-tech-stack/">solo tech stack guide</a> for the longer list.
+  </p>
+  <script is:inline src="/stack-cost.js" defer></script>
+</Base>
+
+<style>
+  fieldset {
+    border: 0;
+    margin: 0 0 1.2rem;
+    padding: 0;
+  }
+
+  legend {
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+  }
+
+  .form {
+    max-width: 40rem;
+  }
+</style>
