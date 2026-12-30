@@ -1,3 +1,7 @@
+## Design
+
+LawStack uses the kami design system. Read `DESIGN.md` and `src/styles/tokens.css` before changing colors, type, or components.
+
 ## Development
 
 When starting the dev server, use background mode:

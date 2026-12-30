@@ -1,0 +1,23 @@
+---
+import { storeFaq } from '../data/faq';
+
+interface Props {
+  heading?: string;
+}
+
+const { heading = 'Questions buyers ask' } = Astro.props;
+---
+
+<section class="section" aria-labelledby="faq-heading">
+  <h2 id="faq-heading">{heading}</h2>
+  <div class="faq">
+    {
+      storeFaq.map((item) => (
+        <details>
+          <summary>{item.question}</summary>
+          <p>{item.answer}</p>
+        </details>
+      ))
+    }
+  </div>
+</section>

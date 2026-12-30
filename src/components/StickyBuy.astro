@@ -1,0 +1,43 @@
+---
+import { checkoutHref, isCheckoutLive, type CheckoutId } from '../config/checkout';
+import { formatUsd } from '../config/pricing';
+
+interface Props {
+  href?: string;
+  id?: CheckoutId;
+  price: number;
+  label: string;
+  name?: string;
+  observe?: string;
+}
+
+const {
+  href,
+  id,
+  price,
+  label,
+  name,
+  observe = '[data-buy-target]',
+} = Astro.props;
+
+const live = id ? isCheckoutLive(id) : true;
+const target = href ?? (id ? checkoutHref(id) : '/store/full-stack/');
+---
+
+<div
+  class="sticky-buy"
+  data-sticky-buy
+  data-observe={observe}
+  hidden
+>
+  <a
+    class="btn btn-primary"
+    href={target}
+    rel={live && target.startsWith('http') ? 'noopener noreferrer' : undefined}
+    data-ga-checkout-id={id}
+    data-ga-checkout-price={id ? price : undefined}
+    data-ga-checkout-name={id ? (name ?? label) : undefined}
+  >
+    {label} · {formatUsd(price)}
+  </a>
+</div>

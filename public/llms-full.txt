@@ -19,6 +19,7 @@ Payments are processed by Stripe. After purchase, the buyer gets an instant down
 - Store: https://lawstack.co/store/
 - Bundles: https://lawstack.co/store/bundles/
 - Full Stack: https://lawstack.co/store/full-stack/
+- Stack cost estimator: https://lawstack.co/tools/stack-cost/
 - Updates: https://lawstack.co/newsletter/
 - About: https://lawstack.co/about/
 - Affiliate disclosure: https://lawstack.co/affiliate-disclosure/

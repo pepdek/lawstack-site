@@ -6,6 +6,8 @@ LawStack is the do-it-yourself operating system for solos and firms of up to 5 a
 
 This repository replaced an earlier site on `main` with one normal commit. The old files are still in git history if you need to roll back.
 
+Design system: kami (printed paper, serif, ink blue). See `DESIGN.md` and `src/styles/tokens.css`.
+
 ## Deploy for free on Cloudflare Pages
 
 1. Open [Cloudflare Pages](https://pages.cloudflare.com/) and create a project from this GitHub repository.
@@ -71,6 +73,22 @@ If you leave the policy unchanged, the browser will block those scripts.
 - [ ] Turn on Turnstile only after a form backend or provider can verify it
 - [ ] Update `_headers` if you enable any third-party script or form host
 - [ ] Read the disclaimer, privacy, terms, refunds, and affiliate pages once more before launch
+- [ ] Choose a newsletter provider before collecting emails (the site still asks visitors to email the team)
+
+## UTM naming convention
+
+Use lowercase UTM values. Do not put spaces in a UTM value.
+
+| Parameter | Use | Examples |
+| --- | --- | --- |
+| `utm_source` | Where the click came from | `x`, `google`, `newsletter`, `linkedin` |
+| `utm_medium` | The channel type | `social`, `cpc`, `email`, `organic` |
+| `utm_campaign` | The campaign or launch | `full-stack-launch`, `90-day-checklist` |
+| `utm_content` | Optional creative or placement | `hero-cta`, `faq` |
+
+Example: `https://lawstack.co/store/full-stack/?utm_source=x&utm_medium=social&utm_campaign=full-stack-launch`
+
+Keep a note of each campaign name so later reports can be compared.
 
 ## What this site already includes
 

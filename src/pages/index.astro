@@ -2,10 +2,13 @@
 import Base from '../layouts/Base.astro';
 import NewsletterForm from '../components/NewsletterForm.astro';
 import FullStackPricing from '../components/FullStackPricing.astro';
+import Faq from '../components/Faq.astro';
+import StickyBuy from '../components/StickyBuy.astro';
 import { site, lawyeristLab } from '../config/site';
 import { pricing, formatUsd } from '../config/pricing';
 import { stages, stackCategories } from '../data/nav';
 import { products } from '../data/products';
+import { storeFaq } from '../data/faq';
 
 const featured = products.filter((product) =>
   ['90-day-firm-launch-checklist', 'solo-tech-stack-blueprint', 'ai-prompt-pack-for-solo-lawyers'].includes(
@@ -14,10 +17,22 @@ const featured = products.filter((product) =>
 );
 ---
 
-<Base title={site.name} description={site.description}>
+<Base
+  title={site.name}
+  description={site.description}
+  schema={{
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: storeFaq.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  }}
+>
   <section class="hero">
     <p class="kicker">For solos and firms of up to 5 attorneys</p>
-    <h1>Editable templates and checklists to launch and run your solo law firm. Pay once.</h1>
+    <h1>Law firm templates and checklists to launch and run your solo practice. Pay once.</h1>
     <p class="lede">
       Templates, checklists, SOPs, and spreadsheets for firm operations, from opening the practice
       to billing and books. Product pages list formats such as Notion, PDF, and Sheets. Instant
@@ -25,7 +40,7 @@ const featured = products.filter((product) =>
       fee.
     </p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="/store/full-stack/">See Full Stack · {formatUsd(pricing.fullStack.lifetimeUpdates)}</a>
+      <a class="btn btn-primary" data-buy-target href="/store/full-stack/">See Full Stack · {formatUsd(pricing.fullStack.lifetimeUpdates)}</a>
       <a class="btn btn-secondary" href="/store/">Browse the store</a>
     </div>
     <p class="small muted">
@@ -35,6 +50,22 @@ const featured = products.filter((product) =>
   </section>
 
   <section class="section">
+    <p class="section-num">01</p>
+    <h2>A launch checklist, as a working paper</h2>
+    <div class="doc-preview">
+      <p class="small muted">90-Day Firm Launch Checklist · Notion and PDF · {formatUsd(products.find((product) => product.id === '90-day-firm-launch-checklist')?.price ?? 29)}</p>
+      <h3>Open the firm in order</h3>
+      <ol>
+        <li>Entity, EIN, and bank accounts</li>
+        <li>Insurance and bar registration</li>
+        <li>Software, website, and the first 90 days</li>
+      </ol>
+      <p><a href="/store/90-day-firm-launch-checklist/">See the product page</a></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="section-num">02</p>
     <h2>Where are you now?</h2>
     <div class="grid-5">
       {
@@ -50,6 +81,7 @@ const featured = products.filter((product) =>
   </section>
 
   <section class="section">
+    <p class="section-num">03</p>
     <h2>The opposite of a coaching contract</h2>
     <p>
       Lawyerist Lab memberships start at {formatUsd(lawyeristLab.monthlyFrom)} per month, with a
@@ -57,6 +89,7 @@ const featured = products.filter((product) =>
       <a href={lawyeristLab.source}>Lawyerist's Lab page</a> as checked on {lawyeristLab.checked}.
       LawStack sells one-time downloads.
     </p>
+    <p class="table-hint">Each comparison row stacks on a phone so the LawStack column stays readable.</p>
     <div class="table-wrap">
       <table>
         <thead>
@@ -92,8 +125,9 @@ const featured = products.filter((product) =>
   </section>
 
   <section class="section">
+    <p class="section-num">04</p>
     <h2>Named stacks, dated prices</h2>
-    <p>Comparison pages list tools by job, with prices checked on the vendor site or marked unverified.</p>
+    <p>Comparison pages list tools by job, with prices checked on the vendor site or marked unverified. Use the <a href="/tools/stack-cost/">free monthly cost estimator</a> to add published starting fees.</p>
     <div class="card-grid three">
       {
         stackCategories.map((stack) => (
@@ -126,9 +160,17 @@ const featured = products.filter((product) =>
 
   <FullStackPricing />
 
+  <Faq />
+
   <section class="section">
     <h2>Updates</h2>
     <p>Questions about a download, a price, or a guide? Email the team.</p>
     <NewsletterForm />
   </section>
+  <StickyBuy
+    href="/store/full-stack/"
+    price={pricing.fullStack.lifetimeUpdates}
+    label="See Full Stack"
+    observe="[data-buy-target]"
+  />
 </Base>
