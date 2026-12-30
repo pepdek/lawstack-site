@@ -50,5 +50,8 @@
     window.addEventListener('resize', markScroll);
   }
 
-  document.querySelectorAll('table').forEach(enhance);
+  document.querySelectorAll('table').forEach(function (table) {
+    if (table.closest('.template-sheet')) return;
+    enhance(table);
+  });
 })();

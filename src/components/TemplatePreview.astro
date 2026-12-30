@@ -1,0 +1,82 @@
+---
+import { formatUsd } from '../config/pricing';
+
+interface Props {
+  price: number;
+}
+
+const { price } = Astro.props;
+---
+
+<figure class="template-preview">
+  <a class="template-sheet-link" href="/store/90-day-firm-launch-checklist/">
+    <article class="template-sheet">
+      <header class="sheet-running">
+        <span>LAWSTACK</span>
+        <span>90-Day Firm Launch Checklist</span>
+      </header>
+      <p class="sheet-kicker">Page 2 of 5 · PDF preview</p>
+      <h2 id="template-preview-title">How to Use This Document</h2>
+      <div class="sheet-callout">
+        <p class="sheet-meta">
+          Owner: Solo founder or founding partners | Estimated Time: 12 weeks (approx. 3–5 hours/week)
+        </p>
+        <ol>
+          <li>Work sequentially: Weeks 1–4 cover permission &amp; structure; Weeks 5–8 cover money &amp; trust; Weeks 9–12 cover systems &amp; clients.</li>
+          <li>Do not skip the Month 1 and Month 2 Gate Checks—opening bank accounts before your EIN or taking client retainers before your trust account is certified creates expensive cleanup work.</li>
+          <li>If you prefer tracking digitally, import 02-90-Day-Firm-Launch-Checklist-Notion-Import.md directly into Notion.</li>
+          <li>Record your confirmation numbers, filing dates, and state-bar URLs in a dedicated 'Firm Formation' folder as you check each box.</li>
+        </ol>
+      </div>
+
+      <h3>Launch Overview: Three 30-Day Phases</h3>
+      <div class="sheet-phases" role="table" aria-label="Launch Overview: Three 30-Day Phases">
+        <div class="sheet-phases-head" role="row">
+          <span role="columnheader">Phase</span>
+          <span role="columnheader">Weeks</span>
+          <span role="columnheader">Primary Goal</span>
+          <span role="columnheader">Gate Check to Pass</span>
+        </div>
+        <div class="sheet-phases-row" role="row">
+          <span role="cell">Phase 1: Permission &amp; Structure</span>
+          <span role="cell">Weeks 1–4</span>
+          <span role="cell">Confirm admission, form entity, obtain EIN, bind malpractice insurance.</span>
+          <span role="cell">Entity filed + EIN issued + LPL binder active.</span>
+        </div>
+        <div class="sheet-phases-row" role="row">
+          <span role="cell">Phase 2: Money &amp; Trust</span>
+          <span role="cell">Weeks 5–8</span>
+          <span role="cell">Open operating &amp; IOLTA accounts, set up legal payments &amp; bookkeeping, certify with bar.</span>
+          <span role="cell">Accounts open + payment routing verified + bar trust certification filed.</span>
+        </div>
+        <div class="sheet-phases-row" role="row">
+          <span role="cell">Phase 3: Work &amp; Clients</span>
+          <span role="cell">Weeks 9–12</span>
+          <span role="cell">Deploy core tech stack, SOPs, intake, website, GBP, and compliant launch outreach.</span>
+          <span role="cell">First matter opened cleanly using full SOP.</span>
+        </div>
+      </div>
+
+      <h3>Week 1: Admission, Practice Scope &amp; Runway (Days 1–7)</h3>
+      <ul class="sheet-checks">
+        <li>Confirm active bar admission status, bar number, and any mandatory new-lawyer CLE or mentorship requirements.</li>
+        <li>Finalize your 1–2 launch practice areas and write down what matters you will decline or refer out.</li>
+        <li>Lock in your 12-month personal + firm cash runway and set a hard monthly overhead cap.</li>
+        <li>Verify whether your state allows a home/virtual office address for bar registration and lawyer advertising.</li>
+      </ul>
+
+      <h3>Week 2: Entity Structure &amp; Firm Name (Days 8–14)</h3>
+      <ul class="sheet-checks">
+        <li>Read your state's rules on permitted law-firm entity types (Sole Proprietorship, PLLC, PC/PA, LLP, or LLC where allowed).</li>
+      </ul>
+
+      <footer class="sheet-footer">
+        LawStack.co • v1.0 (Dec 2026) • Not legal, tax or financial advice. No attorney-client relationship. Verify against your jurisdiction's rules. | Page 2 of 5
+      </footer>
+    </article>
+  </a>
+  <figcaption>
+    90-Day Firm Launch Checklist · Notion and PDF · {formatUsd(price)}.{" "}
+    <a href="/store/90-day-firm-launch-checklist/">See the product page</a>
+  </figcaption>
+</figure>
