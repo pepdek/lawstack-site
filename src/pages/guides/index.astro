@@ -7,13 +7,15 @@ import { guides } from '../../data/nav';
   title="Guides"
   description="Buying-intent guides for new solo and small-firm lawyers: software, launch, trust accounts, AI, and marketing."
 >
-  <h1>Guides</h1>
-  <p class="lede">
-    Practical buying guides for new solo and small-firm lawyers. Vendor prices are dated or marked
-    unverified.
-  </p>
-  <p class="small"><a href="/guides/rss.xml">RSS feed for guides</a></p>
-  <ol>
+  <div class="page-intro">
+    <h1>Guides</h1>
+    <p class="lede">
+      Practical buying guides for new solo and small-firm lawyers. Vendor prices are dated or marked
+      unverified.
+    </p>
+    <p class="small"><a href="/guides/rss.xml">RSS feed for guides</a></p>
+  </div>
+  <ol class="guide-index">
     {
       guides.map((guide) => (
         <li>

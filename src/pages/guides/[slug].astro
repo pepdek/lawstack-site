@@ -44,9 +44,11 @@ const schema = {
       <li>{frontmatter.title}</li>
     </ol>
   </nav>
-  <h1>{frontmatter.title}</h1>
-  <p class="lede">{frontmatter.description}</p>
-  <p class="meta">Updated {frontmatter.updated}</p>
+  <header class="article-header">
+    <h1>{frontmatter.title}</h1>
+    <p class="lede">{frontmatter.description}</p>
+    <p class="meta">Updated {frontmatter.updated}</p>
+  </header>
   {frontmatter.affiliates && <AffiliateNote />}
   <Disclaimer />
   <article class="prose">

@@ -39,10 +39,12 @@ const schema = {
       <li>Stage {stage.number}</li>
     </ol>
   </nav>
-  <p class="kicker">Stage {stage.number}</p>
-  <h1>{frontmatter.title}</h1>
-  <p class="lede">{frontmatter.description}</p>
-  <p class="meta">Updated {frontmatter.updated}</p>
+  <header class="article-header">
+    <p class="kicker">Stage {stage.number}</p>
+    <h1>{frontmatter.title}</h1>
+    <p class="lede">{frontmatter.description}</p>
+    <p class="meta">Updated {frontmatter.updated}</p>
+  </header>
   <Disclaimer />
   <article class="prose">
     <Content />

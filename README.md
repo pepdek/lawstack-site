@@ -2,6 +2,8 @@
 
 Static site and digital-product store for new solo and small-firm lawyers.
 
+Visual system: see [DESIGN.md](DESIGN.md). Design guidance is adapted from OpenDesign’s Editorial package (Apache-2.0); see [NOTICE](NOTICE).
+
 LawStack is the do-it-yourself operating system for solos and firms of up to 5 attorneys, from 3L to a $1M practice. One-time downloads. No coaching contract. No monthly fee.
 
 This repository replaced an earlier site on `main` with one normal commit. The old files are still in git history if you need to roll back.
