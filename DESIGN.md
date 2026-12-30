@@ -24,7 +24,7 @@ kami is print-first. These changes keep the look and make a store usable:
 
 ## Signature
 
-The homepage shows a short paper-like preview of a real store product (the 90-day launch checklist), with format and price, instead of a decorative illustration.
+The homepage hero shows page 2 of the real 90-Day Firm Launch Checklist PDF (how-to notes, the three 30-day phases, and the Week 1–2 checks), with format and price, instead of a decorative illustration.
 
 ## License
 
