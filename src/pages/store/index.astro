@@ -10,12 +10,15 @@ import { bundles } from '../../data/bundles';
   title="Store"
   description="15 one-time downloads for new solo and small-firm lawyers, from $19 to $49, plus bundles and Full Stack."
 >
-  <h1>Store</h1>
-  <p class="lede">
-    One-time downloads. Instant download after checkout. Licensed for use in your own firm. No coaching contract. No monthly fee. All 15 separately:
-    <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
-    Full Stack + lifetime updates: {formatUsd(pricing.fullStack.lifetimeUpdates)}.
-  </p>
+  <div class="page-intro">
+    <h1>Store</h1>
+    <p class="lede">
+      One-time downloads for a solo or small firm. Instant download after checkout. Licensed for use
+      in your own firm. No coaching contract. No monthly fee. All 15 separately:
+      <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
+      Full Stack + lifetime updates: {formatUsd(pricing.fullStack.lifetimeUpdates)}.
+    </p>
+  </div>
   <Disclaimer />
   <p>
     <a href="/store/bundles/">Category bundles</a> ·

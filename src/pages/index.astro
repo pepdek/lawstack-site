@@ -19,10 +19,9 @@ const featured = products.filter((product) =>
     <p class="kicker">For solos and firms of up to 5 attorneys</p>
     <h1>Editable templates and checklists to launch and run your solo law firm. Pay once.</h1>
     <p class="lede">
-      Templates, checklists, SOPs, and spreadsheets for firm operations, from opening the practice
-      to billing and books. Product pages list formats such as Notion, PDF, and Sheets. Instant
-      download after checkout. Licensed for use in your own firm. No coaching contract. No monthly
-      fee.
+      Working files for firm operations, from opening the practice through billing and books.
+      Product pages list the formats, such as Notion, PDF, and Sheets. You download after checkout.
+      Licensed for use in your own firm. No coaching contract. No monthly fee.
     </p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="/store/full-stack/">See Full Stack · {formatUsd(pricing.fullStack.lifetimeUpdates)}</a>
@@ -34,23 +33,27 @@ const featured = products.filter((product) =>
     </p>
   </section>
 
-  <section class="section">
+  <section class="section section-tight">
     <h2>Where are you now?</h2>
-    <div class="grid-5">
+    <ol class="stage-index">
       {
         stages.map((stage) => (
-          <a class="card" href={stage.href} style="text-decoration:none;color:inherit;">
-            <div class="stage-num">Stage {stage.number}</div>
-            <h3>{stage.title}</h3>
-            <p class="small">{stage.short}</p>
-          </a>
+          <li>
+            <a href={stage.href}>
+              <span class="stage-num">{String(stage.number).padStart(2, '0')}</span>
+              <span>
+                <strong>{stage.title}</strong>
+                <span class="small">{stage.short}</span>
+              </span>
+            </a>
+          </li>
         ))
       }
-    </div>
+    </ol>
   </section>
 
-  <section class="section">
-    <h2>The opposite of a coaching contract</h2>
+  <section class="section section-open">
+    <h2>Pay once. No coaching contract.</h2>
     <p>
       Lawyerist Lab memberships start at {formatUsd(lawyeristLab.monthlyFrom)} per month, with a
       hands-on option at {formatUsd(lawyeristLab.monthlyHandsOn)} per month, according to{' '}
@@ -97,7 +100,7 @@ const featured = products.filter((product) =>
     <div class="card-grid three">
       {
         stackCategories.map((stack) => (
-          <a class="card" href={stack.href} style="text-decoration:none;color:inherit;">
+          <a class="card card-link" href={stack.href}>
             <h3>{stack.title}</h3>
             <p>{stack.summary}</p>
           </a>
@@ -108,12 +111,12 @@ const featured = products.filter((product) =>
   </section>
 
   <section class="section">
-    <h2>Store highlights</h2>
+    <h2>A few places to start</h2>
     <div class="card-grid three">
       {
         featured.map((product) => (
           <article class="card">
-            <p class="small muted">#{product.number}</p>
+            <p class="small muted">Product {product.number}</p>
             <h3><a href={`/store/${product.id}/`}>{product.name}</a></h3>
             <p>{product.promise}</p>
             <p class="price">{formatUsd(product.price)}</p>

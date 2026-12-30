@@ -8,16 +8,18 @@ import { stackCategories, practices } from '../../data/nav';
   title="Stacks"
   description="Named vendor stacks for new solo and small-firm lawyers, with dated prices or prices marked unverified."
 >
-  <h1>Stacks</h1>
-  <p class="lede">
-    Pick tools by job. Each category page compares named vendors. Prices are copied from the vendor
-    page on the check date, or marked unverified.
-  </p>
+  <div class="page-intro">
+    <h1>Stacks</h1>
+    <p class="lede">
+      Pick tools by job. Each category page compares named vendors. Prices are copied from the vendor
+      page on the check date, or marked unverified.
+    </p>
+  </div>
   <AffiliateNote />
   <div class="card-grid three">
     {
       stackCategories.map((stack) => (
-        <a class="card" href={stack.href} style="text-decoration:none;color:inherit;">
+        <a class="card card-link" href={stack.href}>
           <h2>{stack.title}</h2>
           <p>{stack.summary}</p>
         </a>

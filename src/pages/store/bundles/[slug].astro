@@ -39,14 +39,16 @@ const schema = {
       <li>{bundle.name}</li>
     </ol>
   </nav>
-  <h1 data-ga-view-item={JSON.stringify({ item_id: bundle.checkoutId, item_name: bundle.name, item_category: 'Bundle', price: bundle.price })}>{bundle.name}</h1>
-  <p>
-    <span class="strike">{formatUsd(bundle.separately)}</span>
-    <span class="price"> {formatUsd(bundle.price)}</span>
-    · save {formatUsd(bundle.savings)}
-  </p>
+  <div class="page-intro">
+    <h1 data-ga-view-item={JSON.stringify({ item_id: bundle.checkoutId, item_name: bundle.name, item_category: 'Bundle', price: bundle.price })}>{bundle.name}</h1>
+    <p>
+      <span class="strike">{formatUsd(bundle.separately)}</span>
+      <span class="price"> {formatUsd(bundle.price)}</span>
+      · save {formatUsd(bundle.savings)}
+    </p>
+  </div>
   <Disclaimer />
-  <ul>
+  <ul class="product-list">
     {
       items.map((product) => (
         <li>
@@ -55,7 +57,7 @@ const schema = {
       ))
     }
   </ul>
-  <p class="small">One-time download. Instant download after checkout. Licensed for use in your own firm.</p>
+  <p class="small">One-time purchase. Instant download after checkout. Licensed for use in your own firm.</p>
   <BuyButton id={bundle.checkoutId} price={bundle.price} label={`Buy ${bundle.name}`} name={bundle.name} />
   <p>
     Want every product, plus future updates? <a href="/store/full-stack/">See Full Stack + lifetime updates</a>.

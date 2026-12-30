@@ -62,8 +62,8 @@ const schema = {
       </ul>
     </div>
     <aside class="buy-box">
-      <p class="price" style="font-size:1.8rem;">{formatUsd(product.price)}</p>
-      <p class="small">One-time download. Instant download after checkout. Licensed for use in your own firm.</p>
+      <p class="price buy-price">{formatUsd(product.price)}</p>
+      <p class="small">One-time purchase. Instant download after checkout. Licensed for use in your own firm.</p>
       <BuyButton id={product.id} price={product.price} name={product.name} />
       {
         bundle && (
