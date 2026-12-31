@@ -4,7 +4,7 @@
   "description": "DIY tools, prices, and templates for new solo and small-firm lawyers.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f5f4ed",
+  "background_color": "#fbfaf6",
   "theme_color": "#ffcc29",
   "lang": "en",
   "icons": [

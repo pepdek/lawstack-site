@@ -30,6 +30,9 @@ The homepage shows a short paper-like preview of a real store product (the 90-da
 
 kami package files are Apache 2.0 from nexu-io/open-design. Source Serif 4 is under the SIL Open Font License; see `public/fonts/OFL.txt`.
 
-## Logo
+## Exhibit sticker layer (replaces the parchment and ink-blue colours above)
 
-Exhibit sticker (`public/logo.svg`): yellow `#ffcc29` and ink `#161513`, Besley Black outlined. These two colors belong to the logo and icons only; the site accent stays ink blue.
+- Page `#fbfaf6`, text and accent ink `#161513`, brand yellow `#ffcc29`.
+- Yellow is a fill, rule or frame. Never yellow text on a light ground.
+- Headings: self-hosted Besley (SIL OFL). Body: Source Serif 4.
+- Logo: `public/logo.svg`, Besley Black outlined.

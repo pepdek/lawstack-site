@@ -1,7 +1,15 @@
-/* kami tokens, adapted for the LawStack web store.
+/* LawStack exhibit-sticker colours over the kami tokens, adapted for the LawStack web store.
  * Source: Open Design kami package (Apache 2.0). See DESIGN.md.
  * Web-store changes: Source Serif 4 instead of Charter; 16px body;
  * 44px tap targets live in component CSS, not in these tokens. */
+
+@font-face {
+  font-family: "Besley";
+  src: url("/fonts/besley.ttf") format("truetype");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
 
 @font-face {
   font-family: "Source Serif 4";
@@ -12,29 +20,30 @@
 }
 
 :root {
-  --bg: #f5f4ed;
-  --surface: #faf9f5;
-  --surface-warm: #e8e6dc;
+  --bg: #fbfaf6;
+  --surface: #ffffff;
+  --surface-warm: #f1efe8;
 
-  --fg: #141413;
-  --fg-2: #3d3d3a;
-  --muted: #504e49;
-  --meta: #6b6a64;
+  --fg: #161513;
+  --fg-2: #33312d;
+  --muted: #4a4843;
+  --meta: #66635c;
 
-  --border: #e8e6dc;
-  --border-soft: #e5e3d8;
+  --border: #e6e2d6;
+  --border-soft: #ebe8de;
 
-  --accent: #1b365d;
-  --accent-on: #faf9f5;
-  --accent-light: #2d5a8a;
+  --accent: #161513;
+  --accent-on: #ffffff;
+  --accent-light: #4a4843;
   --accent-hover: var(--accent);
-  --accent-active: #142a48;
+  --accent-active: #000000;
 
   --success: #4a6b3a;
   --warn: #8a6b1f;
   --danger: #8a3a30;
 
-  --font-display: "Source Serif 4", Charter, Georgia, Palatino, "Times New Roman", serif;
+  --font-display: "Besley", "Source Serif 4", Georgia, serif;
+  --brand-yellow: #ffcc29;
   --font-body: "Source Serif 4", Charter, Georgia, Palatino, "Times New Roman", serif;
   --font-mono: "JetBrains Mono", "SF Mono", "Fira Code", Consolas, Monaco, monospace;
 
@@ -95,10 +104,10 @@
   --container-gutter-tablet: 32px;
   --container-gutter-phone: 16px;
 
-  --tag-bg-faint: #eef2f7;
-  --tag-bg-soft: #e4ecf5;
-  --tag-bg-base: #d6e1ee;
-  --tag-bg-strong: #d0dce9;
+  --tag-bg-faint: #fff8e0;
+  --tag-bg-soft: #fff0bf;
+  --tag-bg-base: #ffe58a;
+  --tag-bg-strong: #ffcc29;
 
   --measure: 65ch;
   --header-h: 4rem;
