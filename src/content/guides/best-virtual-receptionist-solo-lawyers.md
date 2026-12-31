@@ -1,11 +1,11 @@
 ---
 title: "Best Virtual Receptionist and Answering Service for Solo Lawyers"
-description: "When a solo should pay for live answering, using Smith.ai prices checked on December 29, 2026."
-updated: "2026-12-29"
+description: "When a solo lawyer should pay for a virtual receptionist, with Smith.ai prices checked on December 29, 2026."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-A receptionist is worth the monthly fee when missed calls are already costing consults. It is not a required launch purchase.
+You can't answer the phone from a hearing. Whether you should pay $300 a month to have it answered depends on who's calling and how many hang up. If missed calls are already costing you consults, a receptionist can earn the fee. If they aren't, wait.
 
 ## Smith.ai, checked December 29, 2026
 
@@ -29,4 +29,4 @@ Other answering services exist. Their prices were not verified and are not liste
 
 The link above is Smith.ai’s official pricing page.
 
-See [intake stack](/stacks/intake-reception/). The [Intake & Speed-to-Lead SOP](/store/intake-speed-to-lead-sop/) is the intake script, callback workflow, follow-up messages, form, and lead tracker a receptionist or a solo can follow.
+Whoever answers needs a script, and that includes you. The [Intake & Speed-to-Lead SOP](/store/intake-speed-to-lead-sop/) has one written so a receptionist knows where to stop, along with the callback routine, follow-up messages, form, and lead tracker. Other tools are on the [intake stack](/stacks/intake-reception/).

@@ -1,10 +1,10 @@
 ---
 title: "Stage 2: Launch"
-description: "Entity, insurance, bank accounts, trust account, and the first 90 days of a new firm."
-updated: "2026-12-29"
+description: "Entity, accounts, insurance, and software for a new law firm, in the order that keeps you from doing it twice."
+updated: "2026-12-31"
 ---
 
-Launch is a sequence. Doing the steps out of order creates bank, tax, and trust-account problems that are harder to unwind than they are to avoid.
+Opening a firm is mostly a matter of order. The bank wants paperwork from the state. The trust account waits on your bar's rules. Do a step early and you'll do it again. Do it late and you hold up everything behind it.
 
 ## A 90-day order of operations
 
@@ -21,7 +21,7 @@ A practical sequence for many new solos looks like this. Your state may require 
 9. Put up a simple website and a Google Business Profile.
 10. Write the engagement letter starting point and have it reviewed.
 
-The [90-Day Firm Launch Checklist](/store/90-day-firm-launch-checklist/) is the week-by-week version. The [Entity, Bank & Trust Account Setup Workbook](/store/entity-bank-trust-account-setup-workbook/) covers setup order, a trust-versus-operating tracker, a three-way reconciliation sheet, and a state-verification checklist.
+That is the outline. The [90-Day Firm Launch Checklist](/store/90-day-firm-launch-checklist/) breaks it into 48 tasks over 12 weeks, with gate checks so you don't move on with something missing. The [Entity, Bank & Trust Account Setup Workbook](/store/entity-bank-trust-account-setup-workbook/) covers the accounts: the setup order, a trust-versus-operating tracker, a three-way reconciliation sheet, and the questions to ask your state. Both are in the [Launch Bundle](/store/bundles/launch/).
 
 ## Trust accounts
 
@@ -33,13 +33,13 @@ At launch, price malpractice coverage, and look at disability, health, and a bas
 
 ## Software minimum
 
-You can open with fewer tools than a “full stack” article suggests. A new solo usually needs:
+You can open with less than the software companies would like. A new solo usually needs:
 
 - A place to list matters and deadlines
 - A way to invoice and take payment
 - Email and calendar
 - A folder system for each matter
 
-The [practice management comparison](/stacks/practice-management/) lists dated starting prices where vendors publish them. The [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/) is the paid map if you want lean, standard, and growth versions with a monthly-cost calculator.
+Start with the [practice management comparison](/stacks/practice-management/), which lists dated starting prices where vendors publish them. If you want to choose everything in one sitting, the [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/) has lean, standard, and growth versions and adds up the monthly cost for you.
 
-Next: [Stage 3: Run](/stages/run/). Longer checklist: [How to Open a Law Firm: The 90-Day Checklist](/guides/how-to-open-a-law-firm-90-day-checklist/).
+Doors open? Go to [Stage 3: Run](/stages/run/). For the longer version of this page, read [How to Open a Law Firm: The 90-Day Checklist](/guides/how-to-open-a-law-firm-90-day-checklist/).

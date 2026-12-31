@@ -1,10 +1,10 @@
 ---
 title: "Law Firm Website Checklist for New Solos"
-description: "The pages and checks a new solo site needs before ads or a redesign."
-updated: "2026-12-29"
+description: "What a new solo law firm's website needs before you spend money on ads or a redesign."
+updated: "2026-12-31"
 ---
 
-A new solo site has one job: help a person understand what you do and contact you. It does not need a blog on day one.
+Someone with a legal problem will give your website a few seconds. They want to know if you handle their kind of case, if you're nearby, and how to reach you. Answer those three and you have a working site. The blog can wait.
 
 ## Pages
 
@@ -23,6 +23,6 @@ A new solo site has one job: help a person understand what you do and contact yo
 - Advertising rules for your state have been read
 - Google Business Profile matches the site name and phone
 
-The [New Firm Marketing Swipe File](/store/new-firm-marketing-swipe-file/) has outlines and an advertising-rules reminder. Website-builder prices were not verified. Check the vendor before you subscribe.
+If you're stuck on the words, the [New Firm Marketing Swipe File](/store/new-firm-marketing-swipe-file/) has the homepage and practice pages outlined section by section, plus an advertising-rules check to run before you publish. We did not verify website-builder prices, so check the vendor before you subscribe.
 
-See [Stage 4](/stages/grow-clients/).
+For what comes after the website, see [Stage 4: Grow clients](/stages/grow-clients/).

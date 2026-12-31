@@ -1,10 +1,10 @@
 ---
 title: "The $1M Solo Law Firm: Numbers, Pricing and Hiring Plan"
-description: "Planning questions for a $1M collections goal. No claim that a typical solo reaches it, and no invented industry averages."
-updated: "2026-12-29"
+description: "The arithmetic behind a $1M solo law firm: matters, fees, collections, and when to hire. No invented industry averages."
+updated: "2026-12-31"
 ---
 
-A $1 million collections year means about $83,333 collected per month. That is arithmetic, not a forecast. This page does not say how many solos reach that number, and it does not invent industry averages.
+Collecting $1 million in a year means collecting about $83,333 every month. That is arithmetic, and it's the only promise on this page. We don't know how many solos get there, so we won't make up a number. We can help you find out what it would take at your firm.
 
 ## Work backward
 
@@ -26,4 +26,4 @@ Hire against a named bottleneck. Write the SOP first. Classification and payroll
 
 ## Owner pay
 
-Pay yourself on a schedule. Keep tax set-aside and profit separate from operating cash. Use the [Owner Pay spreadsheet](/store/owner-pay-profit-allocation-spreadsheet/) and [Stage 5](/stages/scale-to-1m/).
+Pay yourself on a schedule. Keep tax money and profit away from operating cash. The [Owner Pay & Profit Allocation Spreadsheet](/store/owner-pay-profit-allocation-spreadsheet/) turns each month's earned revenue into four transfers, so you know whether growth is reaching you. [Stage 5](/stages/scale-to-1m/) has the full list of numbers to track.

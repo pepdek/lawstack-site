@@ -1,18 +1,18 @@
 ---
 title: "Stage 1: 3L and bar prep"
-description: "Loans, a first-year budget, and the job-versus-firm decision before you hang a shingle."
-updated: "2026-12-29"
+description: "Before you pick a firm name, find out if you can afford to open. Loans, a real budget, and the job-or-firm decision."
+updated: "2026-12-31"
 ---
 
-This stage is about money and a decision, not a logo. If you are a 3L or sitting for the bar, you do not need a full tech stack yet. You need a runway number, a loan picture, and a written reason for starting a firm or taking a job.
+You don't need a logo yet. You need three things: a number for how long your money lasts, the truth about your loans, and a written reason for opening a firm or taking a job. Get those and the rest of the decision gets a lot quieter.
 
 ## The decision
 
 Write down three options: join a firm, take a government or public-interest job, or open a practice. For each one, list the monthly cash you need for 12 months, the health insurance source, and the date you could start earning.
 
-A firm is a business. It needs clients, a way to get paid, and enough cash to cover bar dues, insurance, software, and your own living costs before collections arrive. If you cannot fund that gap, the job may be the better first step. That is a planning conclusion, not a moral one.
+A firm is a business. It needs clients, a way to get paid, and enough cash to cover bar dues, insurance, software, and your own rent before anyone pays an invoice. If you can't fund that gap yet, take the job and open later. You haven't given anything up. You've picked a start date.
 
-The [3L-to-Solo Decision Kit](/store/3l-to-solo-decision-kit/) is the worksheet version of this exercise: a decision sheet, a 12-month runway calculator, a student-loan questions list, and a bar-to-launch timeline.
+The [3L-to-Solo Decision Kit](/store/3l-to-solo-decision-kit/) does this on paper: a go/no-go scorecard, a 12-month runway calculator, questions for your loan servicer, and a timeline from the bar exam to your first 90 days. It costs $19, which is less than one afternoon of guessing.
 
 ## Loans
 
@@ -30,10 +30,10 @@ This site does not calculate your payment and does not tell you which plan to pi
 
 Build a 12-month personal budget before you price a website. Include rent, food, insurance, loan payments, bar fees, and a tax set-aside if you expect 1099 or firm income. Leave a line for months with no collections.
 
-The [Lawyer Personal Finance Starter](/store/lawyer-personal-finance-starter/) covers a personal budget, tax set-aside tracker, emergency-fund plan, and an insurance checklist. Use it after you have the loan numbers, not before.
+Once you have the loan numbers, the [Lawyer Personal Finance Starter](/store/lawyer-personal-finance-starter/) turns them into a household plan: a bare-bones budget, a tax set-aside tracker, an emergency fund, and the insurance questions to ask.
 
 ## What not to buy yet
 
 Skip a full practice-management subscription until you know you are opening. Skip ads. Skip a receptionist. A notebook, a spreadsheet, and your bar-prep calendar are enough for this stage.
 
-If you do open, the next page is [Stage 2: Launch](/stages/launch/). The longer walkthrough is [How to Start a Solo Practice Right After the Bar](/guides/start-solo-practice-after-the-bar/).
+Decided to open? Go to [Stage 2: Launch](/stages/launch/). For the longer walkthrough, read [How to Start a Solo Practice Right After the Bar](/guides/start-solo-practice-after-the-bar/).

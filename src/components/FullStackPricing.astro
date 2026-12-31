@@ -1,28 +1,41 @@
 ---
 import { pricing, formatUsd } from '../config/pricing';
 import BuyButton from './BuyButton.astro';
+
+const checklist = pricing.products['90-day-firm-launch-checklist'];
 ---
 
-<section class="section" aria-labelledby="full-stack-pricing-heading">
-  <p class="kicker">Full Stack pricing</p>
-  <h2 id="full-stack-pricing-heading">All 15 products, with lifetime updates.</h2>
-  <p>
-    Bought separately, the 15 products cost <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
-    Full Stack + lifetime updates is {formatUsd(pricing.fullStack.lifetimeUpdates)}.
-  </p>
-  <div class="pricing-cards pricing-cards-single">
+<section class="section" id="pricing" aria-labelledby="full-stack-pricing-heading">
+  <p class="kicker">Pricing</p>
+  <h2 id="full-stack-pricing-heading">Pay once. Own it.</h2>
+  <div class="pricing-cards">
+    <article class="price-card">
+      <h3>90-Day Checklist</h3>
+      <p><span class="price">{formatUsd(checklist)}</span></p>
+      <p>You're opening a firm and want the steps in order. 48 tasks, 12 weeks.</p>
+      <BuyButton id="90-day-firm-launch-checklist" price={checklist} label="Get the checklist" name="90-Day Firm Launch Checklist" />
+    </article>
+    <article class="price-card">
+      <h3>Launch Bundle</h3>
+      <p>
+        <span class="strike">{formatUsd(pricing.bundles.launch.separately)}</span>
+        <span class="price"> {formatUsd(pricing.bundles.launch.price)}</span>
+      </p>
+      <p>The checklist, plus the runway calculator that tells you if you can afford to open, and the bank and trust account workbook.</p>
+      <BuyButton id="bundle-launch" price={pricing.bundles.launch.price} label="Get the bundle" name="Launch Bundle" />
+    </article>
     <article class="price-card target">
       <span class="badge">Best value</span>
-      <h3>Full Stack + lifetime updates</h3>
+      <h3>Full Stack</h3>
       <p>
         <span class="strike">{formatUsd(pricing.allSeparately)}</span>
         <span class="price"> {formatUsd(pricing.fullStack.lifetimeUpdates)}</span>
       </p>
-      <p>All 15 products, plus every future update and new product added to the Full Stack. Instant download after checkout. Licensed for use in your own firm.</p>
-      <BuyButton id="full-stack-lifetime" price={pricing.fullStack.lifetimeUpdates} label="Buy Full Stack" name="LawStack Full Stack + Lifetime Updates" />
+      <p>All 15 kits: launch, software, clients, billing, and money. Every future update and every new kit is included.</p>
+      <BuyButton id="full-stack-lifetime" price={pricing.fullStack.lifetimeUpdates} label="Get all 15 kits" name="LawStack Full Stack + Lifetime Updates" />
     </article>
   </div>
   <p class="small muted">
-    Prefer a smaller set? <a href="/store/bundles/">Category bundles</a> start at {formatUsd(59)}.
+    Need one specific thing? <a href="/store/">Every kit is sold on its own</a>, from {formatUsd(19)}.
   </p>
 </section>

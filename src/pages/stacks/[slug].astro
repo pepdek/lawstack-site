@@ -4,6 +4,8 @@ import AffiliateNote from '../../components/AffiliateNote.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import VendorLink from '../../components/VendorLink.astro';
 import { stackCategories } from '../../data/nav';
+import { getProduct } from '../../data/products';
+import { formatUsd } from '../../config/pricing';
 import { vendors, priceCheckNote, type Vendor } from '../../data/vendors';
 import type { AffiliateId } from '../../config/affiliates';
 
@@ -13,7 +15,7 @@ const copy: Record<
 > = {
   'practice-management': {
     intro:
-      'Practice management is the system of record for matters, contacts, time, bills, and usually trust accounting. For a new solo, the useful question is which plan includes trust accounting and payments without a second tool.',
+      "This is where your matters, contacts, time, and bills live, so you'll have it open all day. Before you compare features, find out which plan includes trust accounting and payments. The cheapest plan often leaves one out.",
     vendorIds: ['clio', 'mycase', 'practicepanther', 'smokeball'],
     notes: [
       'Confirm that the plan you pick can keep trust and operating funds separate, and that it can produce the reports your state bar or IOLTA program expects.',
@@ -23,7 +25,7 @@ const copy: Record<
   },
   'billing-payments': {
     intro:
-      'Clients pay faster when the invoice has a card or eCheck link. Legal processors also need to keep earned fees and trust deposits apart. Confirm that with the processor and your bank.',
+      "Put a payment link on the invoice and you give clients one less reason to wait. A law firm's processor also has to keep earned fees and trust deposits apart. Confirm that with the processor and your bank before you take a card.",
     vendorIds: ['lawpay', 'clio', 'mycase', 'practicepanther'],
     notes: [
       'Processing rates matter more than the monthly fee once collections grow. Read the current rate card, including card-brand pass-through fees.',
@@ -33,7 +35,7 @@ const copy: Record<
   },
   'intake-reception': {
     intro:
-      'A new firm loses work when the phone rings during a hearing or a web form sits overnight. Intake software and a receptionist solve different parts of that problem.',
+      "The phone rings while you're in a hearing. A web form sits overnight. Those people hire someone else. A receptionist fixes the first problem, intake software helps with the second, and you may not need either one yet.",
     vendorIds: ['lawmatics', 'smithai', 'mycase', 'clio'],
     notes: [
       'Write the intake questions before you buy software. The tool should store answers, assign a follow-up, and keep a conflict-check step in the workflow.',
@@ -43,7 +45,7 @@ const copy: Record<
   },
   'ai-tools': {
     intro:
-      'Use AI for firm operations first: intake summaries with client identifiers removed, SOP drafts, marketing outlines, and research prep. Do not paste confidential client facts into a tool until you have checked confidentiality, competence, and supervision duties.',
+      "Start AI on the back office: procedures, marketing outlines, research plans, and intake summaries with client identifiers removed. Do not paste confidential client facts into a tool until you have checked your confidentiality, competence, and supervision duties.",
     vendorIds: ['clio', 'mycase'],
     notes: [
       'ABA Formal Opinion 512 applies existing Model Rules to generative AI. It is not a safe harbor. Read your own state guidance as well.',
@@ -54,7 +56,7 @@ const copy: Record<
   },
   marketing: {
     intro:
-      'A new solo needs a clear website, a Google Business Profile, and a way to ask for reviews. Ads come after the site can convert a visitor into a consult.',
+      "You need a website that says what you do, a Google Business Profile, and a habit of asking for reviews. Ads come later, once the site turns visitors into consults and somebody answers the phone.",
     vendorIds: [],
     notes: [
       'Website builders, SEO tools, and ad platforms change prices often. This page does not list unverified monthly costs. Check the vendor before you subscribe.',
@@ -65,7 +67,7 @@ const copy: Record<
   },
   'formation-insurance': {
     intro:
-      'Formation, a registered agent, malpractice coverage, and a business bank account have to happen in an order your state allows. Entity type for a law practice is a state question.',
+      "An entity, a registered agent, malpractice coverage, and a bank account all come before your first client, in an order your state allows. Which entity a law practice can use is also up to your state.",
     vendorIds: ['nextinsurance', 'northwestregisteredagent', 'rocketlawyer'],
     notes: [
       'Ask your state bar whether a PLLC, PC, LLC, or another form is required or allowed for lawyers.',
@@ -80,7 +82,18 @@ export function getStaticPaths() {
   return stackCategories.map((stack) => ({ params: { slug: stack.slug }, props: { stack } }));
 }
 
+const offers: Record<string, { id: string; pitch: string }> = {
+  'practice-management': { id: 'solo-tech-stack-blueprint', pitch: 'Score the vendors side by side and see the full monthly cost, including seats and card fees, before you subscribe.' },
+  'billing-payments': { id: 'billing-collections-sop', pitch: 'A payment link only works if the invoice goes out. This gives you the billing calendar, the reminder emails, and a tracker for who owes you.' },
+  'intake-reception': { id: 'intake-speed-to-lead-sop', pitch: 'Write the script before you pay someone to read it. This has the call script, the five-minute response routine, and the follow-up messages.' },
+  'ai-tools': { id: 'ai-prompt-pack-for-solo-lawyers', pitch: '65 prompts for the business side of the firm, with a checklist for what may go into a tool and how to review what comes out.' },
+  marketing: { id: 'new-firm-marketing-swipe-file', pitch: 'Page outlines, ad starters, and a Google Business Profile checklist, with an advertising-rules check before you publish.' },
+  'formation-insurance': { id: 'entity-bank-trust-account-setup-workbook', pitch: 'The setup steps in order, plus the trust-account sheets and the 12 questions to take to your state bar.' },
+};
+
 const { stack } = Astro.props;
+const offer = offers[stack.slug];
+const offerProduct = getProduct(offer.id)!;
 const page = copy[stack.slug];
 const listed: Vendor[] = page.vendorIds
   .map((id) => vendors.find((vendor) => vendor.id === id))
@@ -153,10 +166,11 @@ const listed: Vendor[] = page.vendorIds
   </ul>
   {page.guide && (
     <p>
-      Related guide: <a href={page.guide}>read the longer comparison</a>
+      Want the details? <a href={page.guide}>Read the full guide</a>.
     </p>
   )}
+  <h2>Do the job yourself</h2>
   <p>
-    The <a href="/store/solo-tech-stack-blueprint/">Solo Tech Stack Blueprint</a> is the paid worksheet if you want the maps and monthly-cost calculator in one file.
+    {offer.pitch} <a href={`/store/${offerProduct.id}/`}>{offerProduct.name}</a>, {formatUsd(offerProduct.price)}, paid once.
   </p>
 </Base>

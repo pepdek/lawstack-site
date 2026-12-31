@@ -1,10 +1,10 @@
 ---
 title: "How to Start a Solo Practice Right After the Bar"
-description: "A plain sequence from bar results to a first matter: runway, entity, accounts, insurance, and a minimum stack."
-updated: "2026-12-29"
+description: "How to go from bar results to your first client: money, entity, accounts, insurance, and the few tools you need."
+updated: "2026-12-31"
 ---
 
-Starting a solo practice right after the bar is possible. It is also a cash-flow problem. You can be admitted and still be unable to cover three months of living costs while the first invoices age.
+People will tell you to get a few years of experience first. Sometimes they're right. Starting right after the bar is possible, and the hard part is usually cash. You can be admitted and still run out of money while your first invoices wait to be paid. Plan for that and you've handled the biggest risk.
 
 ## Before results
 
@@ -40,6 +40,6 @@ Engagement and fee templates are starting points. Have yours reviewed. Rules var
 
 ## Money in month one
 
-Assume collections lag. Keep personal and firm money separate. Set aside taxes from the first deposit. The [Launch Bundle](/store/bundles/launch/) and [Money Bundle](/store/bundles/money/) are the paid kits if you want the worksheets in one download.
+Assume clients pay late. Keep personal and firm money separate, and set aside taxes from the first deposit. If you're still deciding, start with the [3L-to-Solo Decision Kit](/store/3l-to-solo-decision-kit/). If you're opening, the [Launch Bundle](/store/bundles/launch/) has the checklist and the account workbook, and the [Money Bundle](/store/bundles/money/) covers your pay, your taxes, and the books.
 
 This guide is operations planning. It is not legal, tax, or ethics advice.

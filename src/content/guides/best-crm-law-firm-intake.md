@@ -1,11 +1,11 @@
 ---
 title: "Best CRM for Law Firm Intake and Follow-Up"
-description: "A CRM is useful when follow-up is slipping. Lawmatics is quote-only on its public pricing page."
-updated: "2026-12-29"
+description: "When a small law firm needs a CRM, what it has to do, and what Lawmatics, MyCase, and Clio publish about price."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-A CRM tracks people who are not yet clients. For a new solo, the first CRM can be a spreadsheet with a next-action date. Buy software when follow-up is slipping.
+A CRM keeps track of people who might hire you. When you have six of them, a spreadsheet with a next-action date does the same job for free. Buy one when leads start slipping through, and not because a demo made you feel behind.
 
 ## What the CRM must do
 
@@ -21,4 +21,4 @@ A CRM tracks people who are not yet clients. For a new solo, the first CRM can b
 - **MyCase Pro:** intake forms and legal CRM included at the dated MyCase prices.
 - **Clio Grow:** bundled in Clio Elite; Elite dollar price was not on the public Clio page that day.
 
-See [intake software](/guides/best-client-intake-software/) and the [Intake SOP](/store/intake-speed-to-lead-sop/).
+If a spreadsheet will do for now, the [Intake & Speed-to-Lead SOP](/store/intake-speed-to-lead-sop/) includes one that tracks response time, consults, and hires by source. For more tools, see [intake software](/guides/best-client-intake-software/).

@@ -1,10 +1,10 @@
 ---
 title: "Flat Fee vs. Hourly Billing: A Pricing Calculator for Small Firms"
-description: "How to compare flat and hourly fees using your own time and cost, not a competitor’s menu."
-updated: "2026-12-29"
+description: "When a law firm should charge a flat fee, when to bill hourly, and how to work out what you earn either way."
+updated: "2026-12-31"
 ---
 
-Hourly billing charges for time recorded. A flat fee charges a set price for a defined scope. Many small firms use both, by matter type.
+Hourly billing charges for the time you record. A flat fee charges one price for a defined job. Most arguments about which is better skip the useful question: what did you earn per hour once the work was done? Plenty of small firms use both, by matter type.
 
 ## When hourly is simpler
 
@@ -30,6 +30,6 @@ For a flat fee, estimate:
 
 If the effective rate collapses when the matter runs long, the scope is too loose or the price is too low.
 
-The [Flat-Fee Pricing Calculator](/store/flat-fee-pricing-calculator/) is a Sheets calculator for time, cost, margin, and effective hourly rate, plus a pricing-menu template. Fee agreements still have to follow your state’s rules. The template is a starting point.
+The [Flat-Fee Pricing Calculator](/store/flat-fee-pricing-calculator/) runs those numbers for every service you offer, then tests each fee against a matter that takes 35 percent more hours than you planned. It comes with a fee-menu template. Fee agreements still have to follow your state's rules.
 
-See [Billing & Collections SOP](/store/billing-collections-sop/) for getting the invoice paid after the price is set.
+Once the price is right, collect it. The [Billing & Collections SOP](/store/billing-collections-sop/) covers that part.

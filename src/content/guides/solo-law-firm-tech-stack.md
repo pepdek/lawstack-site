@@ -1,11 +1,11 @@
 ---
 title: "The Solo Law Firm Tech Stack: Every Tool You Need and What It Costs per Month"
-description: "A lean, standard, and growth stack for a new solo, with dated prices where vendors publish them and unverified rows where they do not."
-updated: "2026-12-29"
+description: "Every tool a solo law firm needs, what can wait, and what it costs per month, using dated vendor prices."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-A solo stack is a list of jobs and a monthly total. If a line has no checked price, leave it blank until you have a quote. Do not fill the gap with a guessed number.
+You need fewer tools than the software companies think you do. Make a list of jobs, put one tool next to each, and add up the month. If a line has no checked price, leave it blank until you have a quote. A guess will only make the total look finished.
 
 ## The jobs
 
@@ -48,6 +48,6 @@ A receptionist at $300 a month is a different decision from a $49 software seat.
 
 Write each line. Use the tier you would actually buy, not the starting price. Add payment processing as a percent of expected collections, not as a flat fee. Leave insurance as a quote line.
 
-The [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/) includes lean, standard, and growth maps, category comparison sheets, and a monthly cost calculator. Category comparisons live under [Stacks](/stacks/).
+The [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/) does this in one sitting: maps for lean, standard, and growth budgets, comparison sheets you can score, and a calculator that includes seats and card fees. For a quick total right now, use the free [stack cost estimator](/tools/stack-cost/). Category comparisons are under [Stacks](/stacks/).
 
 Prices change. Recheck the vendor page before you subscribe.

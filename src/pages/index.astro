@@ -1,17 +1,38 @@
 ---
 import Base from '../layouts/Base.astro';
-import NewsletterForm from '../components/NewsletterForm.astro';
+import BuyButton from '../components/BuyButton.astro';
+import NotFor from '../components/NotFor.astro';
 import FullStackPricing from '../components/FullStackPricing.astro';
 import Faq from '../components/Faq.astro';
 import StickyBuy from '../components/StickyBuy.astro';
 import { site, lawyeristLab } from '../config/site';
 import { pricing, formatUsd } from '../config/pricing';
-import { stages, stackCategories } from '../data/nav';
-import { products } from '../data/products';
+import { products, getProduct } from '../data/products';
 import { storeFaq } from '../data/faq';
 
+const checklist = getProduct('90-day-firm-launch-checklist')!;
+
+const rules = [
+  { title: 'Nobody has to pick you.', text: 'You passed the bar. That was the permission.', href: '/store/bundles/launch/' },
+  { title: 'Know the price before you sign.', text: "If they won't tell you the cost, that's your answer.", href: '/store/bundles/tech-stack/' },
+  { title: 'Call them back.', text: 'The best lawyer in town loses to the one who answered.', href: '/store/bundles/clients-marketing/' },
+  { title: 'Write it down once.', text: "A firm that lives in your head can't take a day off.", href: '/store/bundles/operations-billing/' },
+  { title: 'Pay the owner.', text: "You're on the payroll too.", href: '/store/bundles/money/' },
+];
+
+const labYear = lawyeristLab.monthlyFrom * 12;
+const labContract = lawyeristLab.monthlyFrom * lawyeristLab.contractMonths;
+const labRevenueNeeded = Math.round(labYear / lawyeristLab.maxRevenueShare / 1000) * 1000;
+const dollars = (amount: number) => `$${amount.toLocaleString('en-US')}`;
+
+const jobs: Record<string, string> = {
+  'intake-speed-to-lead-sop': 'Receptionist',
+  'billing-collections-sop': 'Billing department',
+  'ai-prompt-pack-for-solo-lawyers': 'Assistant',
+};
+
 const featured = products.filter((product) =>
-  ['90-day-firm-launch-checklist', 'solo-tech-stack-blueprint', 'ai-prompt-pack-for-solo-lawyers'].includes(
+  ['intake-speed-to-lead-sop', 'billing-collections-sop', 'ai-prompt-pack-for-solo-lawyers'].includes(
     product.id,
   ),
 );
@@ -31,49 +52,44 @@ const featured = products.filter((product) =>
   }}
 >
   <section class="hero">
-    <p class="kicker">For solos and firms of up to 5 attorneys</p>
-    <h1>Law firm templates and checklists to launch and run your solo practice. Pay once.</h1>
+    <p class="kicker">15 kits to open and run your own law firm</p>
+    <h1>They'll ask which firm hired you. Say your own name.</h1>
     <p class="lede">
-      Templates, checklists, SOPs, and spreadsheets for firm operations, from opening the practice
-      to billing and books. Product pages list formats such as Notion, PDF, and Sheets. Instant
-      download after checkout. Licensed for use in your own firm. No coaching contract. No monthly
-      fee.
+      Law firm templates and checklists to launch and run your solo practice, from the first bank
+      account to the first tax return. Pay once. Start tonight.
     </p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" data-buy-target href="/store/full-stack/">See Full Stack · {formatUsd(pricing.fullStack.lifetimeUpdates)}</a>
-      <a class="btn btn-secondary" href="/store/">Browse the store</a>
-    </div>
-    <p class="small muted">
-      7-day money-back guarantee. Email <a href="mailto:team@lawstack.co">team@lawstack.co</a> within
-      7 days of purchase for a full refund.
-    </p>
+    <BuyButton id="full-stack-lifetime" price={pricing.fullStack.lifetimeUpdates} label="Get all 15 kits" name="LawStack Full Stack + Lifetime Updates" />
   </section>
 
   <section class="section">
     <p class="section-num">01</p>
-    <h2>A launch checklist, as a working paper</h2>
+    <h2>Here's your first week</h2>
+    <p>Four of the 48 tasks in the 90-day checklist, copied straight from the file.</p>
     <div class="doc-preview">
-      <p class="small muted">90-Day Firm Launch Checklist · Notion and PDF · {formatUsd(products.find((product) => product.id === '90-day-firm-launch-checklist')?.price ?? 29)}</p>
-      <h3>Open the firm in order</h3>
+      <p class="small muted">{checklist.name} · Word, PDF, and Notion import</p>
+      <h3>{checklist.preview.heading}</h3>
       <ol>
-        <li>Entity, EIN, and bank accounts</li>
-        <li>Insurance and bar registration</li>
-        <li>Software, website, and the first 90 days</li>
+        {checklist.preview.lines.map((line) => <li>{line}</li>)}
       </ol>
-      <p><a href="/store/90-day-firm-launch-checklist/">See the product page</a></p>
     </div>
   </section>
 
   <section class="section">
     <p class="section-num">02</p>
-    <h2>Where are you now?</h2>
+    <h2>I'd rather own a small firm than a small piece of a big one.</h2>
+    <p>
+      You know the tone. "Oh. You went solo." As if a firm of your own is what happens when nobody
+      calls you back. Look at the name on any old firm. It belongs to somebody who opened a door
+      before anyone told them it was a good idea.
+    </p>
+    <p>Solo is the plan. These are the rules, and there's a set of kits behind each one.</p>
     <div class="grid-5">
       {
-        stages.map((stage) => (
-          <a class="card" href={stage.href} style="text-decoration:none;color:inherit;">
-            <div class="stage-num">Stage {stage.number}</div>
-            <h3>{stage.title}</h3>
-            <p class="small">{stage.short}</p>
+        rules.map((rule, index) => (
+          <a class="card" href={rule.href} style="text-decoration:none;color:inherit;">
+            <div class="stage-num">Rule {index + 1}</div>
+            <h3>{rule.title}</h3>
+            <p class="small">{rule.text}</p>
           </a>
         ))
       }
@@ -82,12 +98,17 @@ const featured = products.filter((product) =>
 
   <section class="section">
     <p class="section-num">03</p>
-    <h2>The opposite of a coaching contract</h2>
+    <h2>You haven't billed an hour. They want {dollars(lawyeristLab.monthlyFrom)} a month.</h2>
     <p>
-      Lawyerist Lab memberships start at {formatUsd(lawyeristLab.monthlyFrom)} per month, with a
-      hands-on option at {formatUsd(lawyeristLab.monthlyHandsOn)} per month, according to{' '}
-      <a href={lawyeristLab.source}>Lawyerist's Lab page</a> as checked on {lawyeristLab.checked}.
-      LawStack sells one-time downloads.
+      That is where Lawyerist Lab membership starts, on a {lawyeristLab.contractMonths}-month
+      contract, according to <a href={lawyeristLab.source}>their Lab page</a> as checked on{' '}
+      {lawyeristLab.checked}. Lawyerist also tells owners to keep strategic support to 2 to 4 percent
+      of revenue. At the starting price, a year of Lab is {dollars(labYear)}. By their own rule, your
+      firm should be bringing in about {dollars(labRevenueNeeded)} first.
+    </p>
+    <p>
+      If you're there and you want a strategist, take a look at Lab. If it's you, a laptop, and a bar
+      card, buy the files.
     </p>
     <p class="table-hint">Each comparison row stacks on a phone so the LawStack column stays readable.</p>
     <div class="table-wrap">
@@ -95,7 +116,7 @@ const featured = products.filter((product) =>
         <thead>
           <tr>
             <th scope="col">Comparison</th>
-            <th scope="col">Lawyerist (Lab)</th>
+            <th scope="col">Lawyerist Lab</th>
             <th scope="col">LawStack</th>
           </tr>
         </thead>
@@ -103,21 +124,24 @@ const featured = products.filter((product) =>
           <tr>
             <td>Cost</td>
             <td>
-              Coaching from {formatUsd(lawyeristLab.monthlyFrom)}/month, or {formatUsd(lawyeristLab.monthlyHandsOn)}/month
-              for more support
+              From {dollars(lawyeristLab.monthlyFrom)}/month, or {dollars(lawyeristLab.monthlyHandsOn)}/month
+              for more hands-on support
               (<a href={lawyeristLab.source}>source</a>)
             </td>
-            <td>One-time downloads from {formatUsd(19)} to {formatUsd(149)}. No subscription.</td>
+            <td>{formatUsd(19)} to {formatUsd(pricing.fullStack.lifetimeUpdates)}, paid once</td>
           </tr>
           <tr>
-            <td>How you get help</td>
-            <td>A dedicated strategist, check-ins and a community</td>
-            <td>Do-it-yourself templates, SOPs, calculators and AI prompt packs you use today</td>
+            <td>Commitment</td>
+            <td>
+              {lawyeristLab.contractMonths}-month contract, or {dollars(labContract)} at the starting
+              price. Lawyerist describes the first 30 days as risk-free.
+            </td>
+            <td>None. Full refund within 7 days if you ask for it.</td>
           </tr>
           <tr>
             <td>What you get</td>
-            <td>Strategy and accountability for firms that already have staff</td>
-            <td>Named vendor stacks with real prices, set up for new solos and 3Ls</td>
+            <td>A dedicated strategist, quarterly planning, check-ins, weekly sessions, and a community</td>
+            <td>Checklists, procedures, spreadsheets, and AI prompts to edit and use today</td>
           </tr>
         </tbody>
       </table>
@@ -126,28 +150,16 @@ const featured = products.filter((product) =>
 
   <section class="section">
     <p class="section-num">04</p>
-    <h2>Named stacks, dated prices</h2>
-    <p>Comparison pages list tools by job, with prices checked on the vendor site or marked unverified. Use the <a href="/tools/stack-cost/">free monthly cost estimator</a> to add published starting fees.</p>
-    <div class="card-grid three">
-      {
-        stackCategories.map((stack) => (
-          <a class="card" href={stack.href} style="text-decoration:none;color:inherit;">
-            <h3>{stack.title}</h3>
-            <p>{stack.summary}</p>
-          </a>
-        ))
-      }
-    </div>
-    <p><a href="/stacks/">All stacks</a> · <a href="/stacks/by-practice/solo-personal-injury/">Stacks by practice type</a></p>
-  </section>
-
-  <section class="section">
-    <h2>Store highlights</h2>
+    <h2>Congratulations, counselor. You're also the receptionist.</h2>
+    <p>
+      The name on the door comes with every other job in the building. Each kit gives you one of them
+      in writing, so you can do it well and go back to being the lawyer.
+    </p>
     <div class="card-grid three">
       {
         featured.map((product) => (
           <article class="card">
-            <p class="small muted">#{product.number}</p>
+            <p class="small muted">{jobs[product.id]}</p>
             <h3><a href={`/store/${product.id}/`}>{product.name}</a></h3>
             <p>{product.promise}</p>
             <p class="price">{formatUsd(product.price)}</p>
@@ -155,22 +167,33 @@ const featured = products.filter((product) =>
         ))
       }
     </div>
-    <p><a href="/store/">All 15 products</a> · <a href="/store/bundles/">Bundles</a></p>
+    <p><a href="/store/">See all 15 kits</a> · <a href="/store/bundles/">Shop by bundle</a></p>
+  </section>
+
+  <NotFor />
+
+  <section class="section">
+    <h2>You bring the law. I'll bring the rest.</h2>
+    <p>
+      I'm Pep Dekker. I'm not a lawyer. I build businesses, and I've spent eighteen years marketing
+      them in regulated industries, legal included.
+    </p>
+    <p>
+      I like people who start things. I don't like watching them get charged by the month for the
+      nerve. You pay LawStack once, and the files are yours to run your firm with.
+    </p>
+    <p><a href="/about/">How LawStack works</a></p>
   </section>
 
   <FullStackPricing />
 
   <Faq />
 
-  <section class="section">
-    <h2>Updates</h2>
-    <p>Questions about a download, a price, or a guide? Email the team.</p>
-    <NewsletterForm />
-  </section>
   <StickyBuy
-    href="/store/full-stack/"
+    id="full-stack-lifetime"
     price={pricing.fullStack.lifetimeUpdates}
-    label="See Full Stack"
+    label="Get all 15 kits"
+    name="LawStack Full Stack + Lifetime Updates"
     observe="[data-buy-target]"
   />
 </Base>

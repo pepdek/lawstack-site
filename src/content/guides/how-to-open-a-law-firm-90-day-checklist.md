@@ -1,10 +1,10 @@
 ---
 title: "How to Open a Law Firm: The 90-Day Checklist"
-description: "A week-by-week launch checklist for a new solo: entity, EIN, banks, insurance, bar registration, software, and website."
-updated: "2026-12-29"
+description: "How to open a law firm in 90 days: entity, EIN, bank and trust accounts, insurance, software, and website, in order."
+updated: "2026-12-31"
 ---
 
-Opening a firm is a 90-day operations project. The order below is a planning checklist, not a filing instruction. Your state bar, secretary of state, tax agency, and IOLTA program control the real requirements.
+Ninety days from now you could be answering the phone with your own name. Between here and there is a list of small jobs, and most of them depend on the one before. This is the order we'd plan them in. Your state bar, secretary of state, tax agency, and IOLTA program decide what's required.
 
 ## Days 1–30: permission and structure
 
@@ -35,6 +35,6 @@ Opening a firm is a 90-day operations project. The order below is a planning che
 
 ## What to buy
 
-The [90-Day Firm Launch Checklist](/store/90-day-firm-launch-checklist/) is the Notion and PDF version of this sequence. The [Launch Bundle](/store/bundles/launch/) adds the decision kit and the entity/bank/trust workbook.
+This page is the outline. The [90-Day Firm Launch Checklist](/store/90-day-firm-launch-checklist/) is the working copy: 48 tasks across 12 weeks, with gate checks, in Word, PDF, and a Notion import file. It's $29. The [Launch Bundle](/store/bundles/launch/) adds the decision kit and the entity, bank, and trust workbook for $59.
 
 Do not treat this checklist as proof that a filing, account, or policy is complete. Check each item with the agency or carrier that owns it.

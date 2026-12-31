@@ -1,11 +1,11 @@
 ---
 title: "Best Legal Billing and Payment Software for Small Firms"
-description: "Compare legal payment processors and billing tools, including LawPay rates checked on December 29, 2026."
-updated: "2026-12-29"
+description: "Legal billing and payment software compared, including LawPay rates checked on December 29, 2026, and what to ask about trust deposits."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-Small firms get paid faster when the invoice has a payment link and the deposit lands in the correct account. The processor has to fit trust rules, not just card rates.
+The easier you are to pay, the sooner you get paid. Put a payment link on the invoice. Then make sure the money lands in the right account, because a law firm's processor has to respect trust rules as well as card rates.
 
 ## LawPay, checked December 29, 2026
 
@@ -32,4 +32,4 @@ Clio’s pricing page lists card payments at 2.95% (3.75% Amex) and eCheck/ACH a
 - Can you send a payment link from the invoice?
 - What happens on a chargeback?
 
-See the [billing stack](/stacks/billing-payments/) and the [Billing & Collections SOP](/store/billing-collections-sop/). Confirm trust handling with your state IOLTA program. This is not a compliance opinion.
+Compare vendors on the [billing stack](/stacks/billing-payments/). Confirm trust handling with your state IOLTA program, since this is not a compliance opinion. And remember that no processor sends the awkward email for you. The [Billing & Collections SOP](/store/billing-collections-sop/) has those emails written, from the due date through day 60.

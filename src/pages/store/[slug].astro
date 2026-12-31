@@ -5,7 +5,7 @@ import StickyBuy from '../../components/StickyBuy.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import { products, categoryById } from '../../data/products';
 import { bundles } from '../../data/bundles';
-import { formatUsd } from '../../config/pricing';
+import { formatUsd, pricing } from '../../config/pricing';
 import { site } from '../../config/site';
 import { guides } from '../../data/nav';
 
@@ -46,34 +46,45 @@ const schema = {
     <div>
       <p class="kicker">{category?.name} · Product {product.number}</p>
       <h1>{product.name}</h1>
-      <p class="lede">{product.promise}</p>
-      <Disclaimer />
-      <h2>What's inside</h2>
-      <ul>
-        {product.inside.map((item) => <li>{item}</li>)}
-      </ul>
-      <h2>Related guides</h2>
-      <ul>
-        {
-          product.relatedGuides.map((slug) => {
-            const guide = guides.find((item) => item.slug === slug);
-            return guide ? <li><a href={`/guides/${guide.slug}/`}>{guide.title}</a></li> : null;
-          })
-        }
-      </ul>
+      <p class="lede">{product.hook}</p>
+      {product.story.map((paragraph) => <p>{paragraph}</p>)}
+      <h2>Look inside</h2>
+      <div class="doc-preview">
+        <p class="small muted">From the file: {product.preview.file}</p>
+        <h3>{product.preview.heading}</h3>
+        {product.preview.lines.map((line) => <p>{line}</p>)}
+      </div>
     </div>
     <aside class="buy-box">
       <p class="price" style="font-size:1.8rem;">{formatUsd(product.price)}</p>
-      <p class="small">One-time download. Instant download after checkout. Licensed for use in your own firm.</p>
-      <BuyButton id={product.id} price={product.price} name={product.name} />
+      <p class="small">Pay once. Download right after checkout. Edit it for your own firm.</p>
+      <BuyButton id={product.id} price={product.price} label={product.cta} name={product.name} />
       {
         bundle && (
           <p>
-            Or get the <a href={`/store/bundles/${bundle.id}/`}>{bundle.name}</a> for {formatUsd(bundle.price)}.
+            Get this and two more in the <a href={`/store/bundles/${bundle.id}/`}>{bundle.name}</a> for {formatUsd(bundle.price)}, or all 15 in <a href="/store/full-stack/">Full Stack</a> for {formatUsd(pricing.fullStack.lifetimeUpdates)}.
           </p>
         )
       }
+      <p><strong>Formats.</strong> {product.formats}</p>
+      <p><strong>Do this first.</strong> {product.start}</p>
     </aside>
   </div>
-  <StickyBuy id={product.id} price={product.price} label="Buy" name={product.name} />
+  <h2>What's inside</h2>
+  <ul>
+    {product.inside.map((item) => <li>{item}</li>)}
+  </ul>
+  <h2>Is this the right one?</h2>
+  <p>{product.fit}</p>
+  <Disclaimer />
+  <h2>Read before you buy</h2>
+  <ul>
+    {
+      product.relatedGuides.map((slug) => {
+        const guide = guides.find((item) => item.slug === slug);
+        return guide ? <li><a href={`/guides/${guide.slug}/`}>{guide.title}</a></li> : null;
+      })
+    }
+  </ul>
+  <StickyBuy id={product.id} price={product.price} label={product.cta} name={product.name} />
 </Base>

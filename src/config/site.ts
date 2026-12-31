@@ -4,11 +4,10 @@ export const site = {
   url: 'https://lawstack.co',
   tagline: 'Law firm templates and checklists to launch and run your solo practice. Pay once.',
   description:
-    'Law firm templates, checklists, and spreadsheets for solos and firms of up to 5 attorneys. Instant download. Licensed for use in your own firm. Pay once. No coaching contract. No monthly fee.',
+    'Templates, checklists, and spreadsheets to open and run your own law firm. For solos and firms of up to 5 attorneys. Pay once and download today.',
   positioning:
-    'LawStack is the do-it-yourself operating system for new solo and small-firm lawyers: the exact tools, prices, templates and AI workflows to go from 3L to a $1M practice, bought once, with no coach and no monthly fee.',
+    'Solo is the plan. LawStack makes the templates, checklists, and spreadsheets that help lawyers open a firm of their own and keep it running. You buy them once.',
   audience: 'Solos and firms of up to 5 attorneys, from 3L through a $1M/year practice.',
-  newsletterName: 'The Weekly Stack',
   pricesChecked: '2026-12-29',
   productDisclaimer:
     'Business templates for law firm operations. Rules vary by state. Check your state bar\'s rules before use.',
@@ -17,7 +16,10 @@ export const site = {
 export const lawyeristLab = {
   monthlyFrom: 1199,
   monthlyHandsOn: 2499,
+  contractMonths: 6,
+  /** Upper end of the share of revenue Lawyerist's own page suggests for strategic support. */
+  maxRevenueShare: 0.04,
   source: 'https://go.lawyerist.com/lab',
   sourceAlt: 'https://lawyerist.com/lab/',
-  checked: '2026-12-29',
+  checked: '2026-12-31',
 } as const;

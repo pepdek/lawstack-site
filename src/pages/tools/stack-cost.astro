@@ -6,7 +6,7 @@ import { site } from '../../config/site';
 
 <Base
   title="Solo stack monthly cost estimator"
-  description="Add published monthly software fees for a new solo law firm. Quote-only tools stay out of the total."
+  description="Free calculator: add up what your solo law firm's software will cost each month, using dated prices from vendor sites."
 >
   <nav class="breadcrumbs" aria-label="Breadcrumb">
     <ol>
@@ -15,10 +15,10 @@ import { site } from '../../config/site';
     </ol>
   </nav>
   <p class="kicker">Free tool</p>
-  <h1>Solo stack monthly cost estimator</h1>
+  <h1>What will your firm cost to run each month?</h1>
   <p class="lede">
-    Pick the published fees you would actually start with. The total uses prices checked on vendor
-    pages on {site.pricesChecked}. Quote-only tools are listed and left out of the math.
+    Pick what you'd open with and watch the total. Prices come from vendor pages checked on{' '}
+    {site.pricesChecked}. Tools that only give quotes are listed, but we leave them out of the math.
   </p>
   <Disclaimer />
 
@@ -113,7 +113,7 @@ import { site } from '../../config/site';
     <p>The running total needs JavaScript. The dated figures above are the same numbers used on the stack pages.</p>
   </noscript>
 
-  <h2>What this estimator leaves out</h2>
+  <h2>What this total leaves out</h2>
   <ul>
     <li>Card and eCheck processing rates, which depend on collections.</li>
     <li>Higher practice-management tiers, extra seats, and quote-only products.</li>
@@ -126,6 +126,10 @@ import { site } from '../../config/site';
     <a href="https://www.lawpay.com/pricing/">LawPay pricing</a>,
     <a href="https://smith.ai/pricing">Smith.ai pricing</a>.
     See the <a href="/guides/solo-law-firm-tech-stack/">solo tech stack guide</a> for the longer list.
+  </p>
+  <p>
+    Want card fees, extra seats, and three full budgets in one sheet? That is the{' '}
+    <a href="/store/solo-tech-stack-blueprint/">Solo Tech Stack Blueprint</a>.
   </p>
   <script is:inline src="/stack-cost.js" defer></script>
 </Base>

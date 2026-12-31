@@ -8,18 +8,19 @@ import { bundles } from '../../data/bundles';
 
 <Base
   title="Store"
-  description="15 one-time downloads for new solo and small-firm lawyers, from $19 to $49, plus bundles and Full Stack."
+  description="15 kits for the jobs that come with owning a law firm: launch, software, clients, billing, and money. $19 to $49 each, or all of them for $149."
 >
-  <h1>Store</h1>
+  <h1>Everything that comes with your name on the door</h1>
   <p class="lede">
-    One-time downloads. Instant download after checkout. Licensed for use in your own firm. No coaching contract. No monthly fee. All 15 separately:
+    Open a firm and you get every job in the building. Each kit here takes one of them off your
+    list. Buy the one you need today, or get all 15 in Full Stack for{' '}
+    {formatUsd(pricing.fullStack.lifetimeUpdates)} instead of{' '}
     <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
-    Full Stack + lifetime updates: {formatUsd(pricing.fullStack.lifetimeUpdates)}.
   </p>
   <Disclaimer />
   <p>
-    <a href="/store/bundles/">Category bundles</a> ·
-    <a href="/store/full-stack/">Full Stack</a>
+    <a href="/store/full-stack/">Get all 15 in Full Stack</a> ·
+    <a href="/store/bundles/">Shop by bundle</a>
   </p>
   {
     categories.map((category) => (
@@ -37,10 +38,11 @@ import { bundles } from '../../data/bundles';
           ))}
         </div>
         <p>
-          Bundle:{' '}
+          Need all three? Get the{' '}
           <a href={`/store/bundles/${category.id}/`}>
             {bundles.find((bundle) => bundle.category === category.id)?.name}
-          </a>
+          </a>{' '}
+          for {formatUsd(bundles.find((bundle) => bundle.category === category.id)?.price ?? 0)}.
         </p>
       </section>
     ))

@@ -1,10 +1,10 @@
 ---
 title: "How to Set Up an IOLTA Trust Account (and Why the Rules Depend on Your State)"
-description: "A state-verification checklist for opening a lawyer trust account. LawStack does not publish one national IOLTA rule."
-updated: "2026-12-29"
+description: "The questions to ask your state bar before you open an IOLTA trust account, and a setup order that stays inside the answers."
+updated: "2026-12-31"
 ---
 
-An IOLTA or lawyer trust account holds client or third-party funds that are not yet earned. The rules are state rules. Approved banks, what must be deposited, recordkeeping, reconciliation, and reporting all vary. This guide is a checklist of questions to take to your state bar or IOLTA program. It is not a national procedure.
+Client money isn't yours until you've earned it, and your state has detailed opinions about where it waits. An IOLTA or lawyer trust account holds client or third-party funds that are not yet earned. Approved banks, required deposits, records, reconciliation, and reporting all vary by state. So this guide gives you the questions to take to your state bar or IOLTA program. It is not a national procedure.
 
 ## Ask your state program these questions
 
@@ -32,7 +32,7 @@ Write the answers down with the date and the URL or staff name. Recheck them whe
 7. Calendar the reconciliation.
 8. Complete any bar certification.
 
-The [Entity, Bank & Trust Account Setup Workbook](/store/entity-bank-trust-account-setup-workbook/) includes a setup-order checklist, a trust-versus-operating tracker, a three-way reconciliation sheet, and a state-verification checklist. The reconciliation sheet is a worksheet. It does not certify that your books meet the rule.
+The [Entity, Bank & Trust Account Setup Workbook](/store/entity-bank-trust-account-setup-workbook/) gives you somewhere to put the answers. It has the setup order, a trust-versus-operating tracker, a three-way reconciliation sheet, and the state-verification checklist. The reconciliation sheet is a worksheet. It does not certify that your books meet the rule.
 
 ## What this site will not do
 

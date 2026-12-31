@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import FullStackPricing from '../../components/FullStackPricing.astro';
+import NotFor from '../../components/NotFor.astro';
 import Faq from '../../components/Faq.astro';
 import StickyBuy from '../../components/StickyBuy.astro';
 import { products } from '../../data/products';
@@ -13,7 +14,7 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'Product',
   name: 'LawStack Full Stack + lifetime updates',
-  description: 'All 15 LawStack products, plus every future update and new product added to the Full Stack.',
+  description: 'All 15 LawStack kits for opening and running a law firm, plus every future update and new product added to the Full Stack.',
   brand: { '@type': 'Brand', name: site.name },
   image: `${site.url}/og.jpg`,
   offers: {
@@ -28,7 +29,7 @@ const schema = {
 
 <Base
   title="Full Stack"
-  description="All 15 LawStack products for $149 with lifetime updates, versus $515 bought separately."
+  description="All 15 kits to open and run your own law firm for $149, once. Lifetime updates included. $515 if you buy them separately."
   schema={[
     schema,
     {
@@ -42,26 +43,36 @@ const schema = {
     },
   ]}
 >
-  <h1 data-ga-view-item={JSON.stringify({ item_id: 'full-stack-lifetime', item_name: 'LawStack Full Stack + Lifetime Updates', item_category: 'Full Stack', price: pricing.fullStack.lifetimeUpdates })}>Full Stack</h1>
+  <h1 data-ga-view-item={JSON.stringify({ item_id: 'full-stack-lifetime', item_name: 'LawStack Full Stack + Lifetime Updates', item_category: 'Full Stack', price: pricing.fullStack.lifetimeUpdates })}>Own the firm. Own what runs it.</h1>
   <p class="lede">
-    All 15 products. Bought separately: <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
-    Full Stack + lifetime updates: {formatUsd(pricing.fullStack.lifetimeUpdates)}.
+    Full Stack is all 15 LawStack kits for {formatUsd(pricing.fullStack.lifetimeUpdates)}. One at a
+    time, they come to <span class="strike">{formatUsd(pricing.allSeparately)}</span>.
   </p>
-  <Disclaimer />
+  <p>
+    The problems of a new firm don't arrive one at a time. In the same month you'll open a bank
+    account, price a matter, miss a call, and wonder what to set aside for taxes. Full Stack means
+    the answer is already in your files when that happens.
+  </p>
+  <p>
+    You don't have to use it all at once. Start with the 90-day checklist. Open the next kit when
+    the firm gets there. When a kit is updated or a new one is added, you get that too.
+  </p>
   <FullStackPricing />
-  <h2>What's in the set</h2>
+  <h2>Fifteen jobs, already written down</h2>
   <ol>
     {products.map((product) => (
       <li>
-        <a href={`/store/${product.id}/`}>{product.name}</a> · {formatUsd(product.price)}
+        <a href={`/store/${product.id}/`}>{product.name}</a> · {formatUsd(product.price)}. {product.promise}
       </li>
     ))}
   </ol>
-  <Faq />
+  <NotFor />
+  <Disclaimer />
+  <Faq heading="Before you buy" />
   <StickyBuy
     id="full-stack-lifetime"
     price={pricing.fullStack.lifetimeUpdates}
-    label="Buy Full Stack"
+    label="Get all 15 kits"
     name="LawStack Full Stack + Lifetime Updates"
   />
 </Base>

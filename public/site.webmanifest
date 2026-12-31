@@ -1,7 +1,7 @@
 {
   "name": "LawStack",
   "short_name": "LawStack",
-  "description": "DIY tools, prices, and templates for new solo and small-firm lawyers.",
+  "description": "Templates and checklists for lawyers opening their own firm.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fbfaf6",

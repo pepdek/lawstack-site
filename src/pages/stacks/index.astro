@@ -6,12 +6,12 @@ import { stackCategories, practices } from '../../data/nav';
 
 <Base
   title="Stacks"
-  description="Named vendor stacks for new solo and small-firm lawyers, with dated prices or prices marked unverified."
+  description="Law firm software compared by the job it does, with prices from the vendor's own site and the date we checked them."
 >
-  <h1>Stacks</h1>
+  <h1>What a law firm runs on, and what it costs</h1>
   <p class="lede">
-    Pick tools by job. Each category page compares named vendors. Prices are copied from the vendor
-    page on the check date, or marked unverified.
+    Start with the job you need done, then look at who does it. Prices come from the vendor's own
+    page on the date shown. If we couldn't find one, the page says so.
   </p>
   <AffiliateNote />
   <div class="card-grid three">
@@ -24,8 +24,8 @@ import { stackCategories, practices } from '../../data/nav';
       ))
     }
   </div>
-  <h2>Stacks by practice type</h2>
-  <p>Exact-stack pages with monthly cost. Unverified line items stay marked until a price is checked.</p>
+  <h2>Stacks by practice area</h2>
+  <p>A PI firm and an estate-planning firm need different tools. See what each one runs on. Costs we could not verify are marked.</p>
   <ul>
     {practices.map((practice) => <li><a href={practice.href}>{practice.title}</a></li>)}
   </ul>

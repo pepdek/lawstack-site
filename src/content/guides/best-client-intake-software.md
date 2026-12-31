@@ -1,11 +1,11 @@
 ---
 title: "Best Client Intake Software for Law Firms"
-description: "Intake software matters after the script, the conflict check, and the callback rule are written."
-updated: "2026-12-29"
+description: "Client intake software for law firms, with dated prices, and the script to write before you pay for any of it."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-Intake software stores leads and follow-ups. It does not answer the phone for you, and it does not replace a conflict check.
+Software can't rescue a lead nobody called back. It stores names and sends reminders. Somebody still has to answer the phone, ask the right questions, and check for conflicts. Get that working first and you'll know which tool you need, or whether you need one.
 
 ## Write the workflow first
 
@@ -16,7 +16,7 @@ Intake software stores leads and follow-ups. It does not answer the phone for yo
 5. How a consult is booked
 6. What happens if the person does not hire you
 
-The [Intake & Speed-to-Lead SOP](/store/intake-speed-to-lead-sop/) is that workflow in template form.
+The [Intake & Speed-to-Lead SOP](/store/intake-speed-to-lead-sop/) has all six written for you: the call script, the five-minute response routine, the follow-up messages, the intake form, and a lead tracker. You can run it with a phone and a spreadsheet today, and move it into software later.
 
 ## Named tools
 

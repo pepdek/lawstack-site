@@ -1,11 +1,11 @@
 ---
 title: "Best Practice Management Software for Small Law Firms (2–5 Attorneys)"
-description: "What changes when a second attorney joins: permissions, shared calendars, billing, and trust accounting."
-updated: "2026-12-29"
+description: "Practice management software for firms of 2 to 5 attorneys: permissions, shared calendars, billing, trust accounting, and per-seat cost."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-A two-to-five attorney firm needs the same core jobs as a solo, plus sharing. The software has to show who owns a matter, who can see a file, and whose time is on the invoice.
+The system that lived in your head stops working the day a second attorney joins. Now the software has to show who owns a matter, who can see a file, and whose time is on the invoice. It also gets more expensive, because almost everyone charges by the seat.
 
 ## What changes after the first hire
 
@@ -39,6 +39,6 @@ Smokeball’s public page is quote-only. Lawmatics, if you add a separate CRM, i
 
 See [practice management](/stacks/practice-management/) for the dated table and [Best Practice Management Software for Solo Lawyers](/guides/best-practice-management-software-solo-lawyers/) if you are still a one-person firm.
 
-The paid worksheet for mapping tools and monthly cost is the [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/). If you want written procedures after the software is chosen, see the [Core Firm SOP Pack](/store/core-firm-sop-pack/).
+The [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/) has the calculator for this: put in your seats and see the real monthly bill. Once the software is chosen, everyone needs to use it the same way. The [Core Firm SOP Pack](/store/core-firm-sop-pack/) gives you five written procedures to hand the team.
 
 Rules for supervision, confidentiality, and trust accounts still come from your state. Software settings are not a compliance opinion.

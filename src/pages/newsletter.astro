@@ -1,22 +1,21 @@
 ---
 import Base from '../layouts/Base.astro';
-import NewsletterForm from '../components/NewsletterForm.astro';
+import { newsletter } from '../config/newsletter';
 ---
 
 <Base
-  title="Updates"
-  description="Email LawStack at team@lawstack.co with questions about downloads, prices, or guides."
+  title="Contact"
+  description="Email LawStack about an order, a refund, a download link, or a vendor price that has changed."
 >
-  <h1>Updates</h1>
+  <h1>Contact</h1>
   <p class="lede">
-    Email the team if you want a note when a tool price or download changes, or if you have a
-    question about an order.
+    Email <a href={`mailto:${newsletter.contactEmail}`}>{newsletter.contactEmail}</a>.
   </p>
-  <NewsletterForm />
-  <h2>What to write about</h2>
+  <h2>What to send</h2>
   <ul>
-    <li>A stack or price change you want checked</li>
-    <li>A launch, billing, intake, or money task you are working through</li>
-    <li>A download link, receipt, or refund request</li>
+    <li>For a download link or receipt: the email you used at checkout.</li>
+    <li>For a refund: the same, within 7 days of purchase.</li>
+    <li>For a price that has changed: the vendor's name and the page.</li>
+    <li>For a kit you wish existed: the job you're stuck on.</li>
   </ul>
 </Base>

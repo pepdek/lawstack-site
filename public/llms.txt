@@ -1,8 +1,8 @@
 # LawStack
 
-> Editable templates, checklists, and spreadsheets for solos and firms of up to 5 attorneys. Instant download. Licensed for use in your own firm. Pay once. No coaching contract. No monthly fee.
+> Templates, checklists, and spreadsheets to open and run your own law firm. For solos and firms of up to 5 attorneys. Instant download. Licensed for use in your own firm. Pay once. No coaching contract. No monthly fee.
 
-LawStack publishes business and operations material for lawyers. It is not a law firm. Not legal advice. No attorney-client relationship. Rules vary by state.
+LawStack publishes business and operations material for lawyers. It is run by Pep Dekker, a business operator who is not a lawyer. It is not a law firm. Not legal advice. No attorney-client relationship. Rules vary by state.
 
 Payments are processed by Stripe. After purchase, the buyer gets an instant download page. The download link is valid for 30 days. 7-day money-back guarantee: email team@lawstack.co within 7 days of purchase for a full refund.
 
@@ -18,7 +18,7 @@ Canonical site: https://lawstack.co
 - [Store](https://lawstack.co/store/): 15 one-time downloads
 - [Full Stack](https://lawstack.co/store/full-stack/): all 15 products with lifetime updates, $149
 - [Stack cost estimator](https://lawstack.co/tools/stack-cost/): free tool that adds published monthly software fees
-- [Updates](https://lawstack.co/newsletter/): email team@lawstack.co
+- [Contact](https://lawstack.co/newsletter/): email team@lawstack.co
 - [About and disclosures](https://lawstack.co/about/)
 - [Affiliate disclosure](https://lawstack.co/affiliate-disclosure/)
 - [Disclaimer](https://lawstack.co/disclaimer/)

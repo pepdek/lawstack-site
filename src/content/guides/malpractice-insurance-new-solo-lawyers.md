@@ -1,11 +1,11 @@
 ---
 title: "Malpractice Insurance for New Solo Lawyers: What to Compare"
-description: "What to compare in a first malpractice quote. Premiums are quotes, not list prices."
-updated: "2026-12-29"
+description: "What to compare in your first malpractice insurance quote, and why you should ignore sample premiums."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-Bind malpractice coverage before the first matter. Do not budget from a sample premium. Quotes depend on practice area, location, limits, deductible, claims history, and the carrier.
+Get malpractice coverage in place before you take the first matter. Then ignore any article that tells you what it costs. Your quote depends on practice area, location, limits, deductible, claims history, and the carrier, so the only useful number is the one with your name on it.
 
 ## What to compare
 
@@ -22,6 +22,6 @@ Bind malpractice coverage before the first matter. Do not budget from a sample p
 
 Health, disability, and a basic business policy are separate quotes. No premium is listed here.
 
-The [Lawyer Personal Finance Starter](/store/lawyer-personal-finance-starter/) includes an insurance checklist for disability, life, and malpractice. It does not recommend a carrier.
+Walk into those calls with your questions ready. The [Lawyer Personal Finance Starter](/store/lawyer-personal-finance-starter/) includes a checklist for malpractice, disability, and life coverage, along with the budget the premiums have to fit in. It does not recommend a carrier.
 
 See [formation and insurance](/stacks/formation-insurance/).

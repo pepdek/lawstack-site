@@ -8,10 +8,10 @@ import { formatUsd } from '../../../config/pricing';
 
 <Base
   title="Bundles"
-  description="Category bundles and Full Stack pricing for LawStack downloads."
+  description="Three LawStack kits for one stage of your law firm, from $59. Launch, software, clients, billing, and money."
 >
-  <h1>Bundles</h1>
-  <p class="lede">Buy a category, or buy the whole stack. One-time downloads. Instant download after checkout.</p>
+  <h1>Fix one part of the firm</h1>
+  <p class="lede">Each bundle is three kits that work on the same problem. Pick the one that is costing you sleep.</p>
   <Disclaimer />
   <div class="card-grid">
     {
@@ -22,7 +22,8 @@ import { formatUsd } from '../../../config/pricing';
             <span class="strike">{formatUsd(bundle.separately)}</span>
             <span class="price"> {formatUsd(bundle.price)}</span>
           </p>
-          <p>Save {formatUsd(bundle.savings)} versus buying the three products separately.</p>
+          <p>{bundle.promise}</p>
+          <p class="small">Three kits. Save {formatUsd(bundle.savings)} over buying them one at a time.</p>
         </article>
       ))
     }

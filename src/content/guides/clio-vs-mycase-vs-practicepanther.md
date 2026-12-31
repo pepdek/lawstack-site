@@ -1,11 +1,11 @@
 ---
 title: "Clio vs. MyCase vs. PracticePanther for Solo Lawyers"
-description: "A side-by-side of three practice-management products using public prices checked on December 29, 2026."
-updated: "2026-12-29"
+description: "Clio, MyCase, and PracticePanther compared on what a solo lawyer would really pay, using public prices checked December 29, 2026."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-Clio, MyCase, and PracticePanther all sell practice management to small firms. The useful comparison is the plan a solo would actually buy, including trust accounting, not the lowest advertised seat.
+All three will show you a price around $50. The question is what that price leaves out. For most solos it comes down to trust accounting: which plan has it, and what that plan costs. So this comparison looks at the plan you'd buy and skips the one in the ad.
 
 ## Dated price comparison
 
@@ -38,6 +38,6 @@ Use the same fake matter in each trial:
 
 Pick the product you will still open on a Friday afternoon. Feature lists do not matter if the daily path is clumsy.
 
-Related: [practice management stack](/stacks/practice-management/), [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/).
+Want to score them yourself? The [Solo Tech Stack Blueprint](/store/solo-tech-stack-blueprint/) has a comparison sheet you weight by what matters to your firm, and a calculator for the full monthly bill. The dated price table is on the [practice management stack](/stacks/practice-management/).
 
 Vendor links on this page go to official sites.

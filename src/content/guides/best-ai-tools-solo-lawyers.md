@@ -1,11 +1,11 @@
 ---
 title: "Best AI Tools for Solo Lawyers (and the Ethics Rules to Check First)"
-description: "Use AI for firm operations first. Check confidentiality, competence, and supervision, and read ABA Formal Opinion 512 and your state guidance."
-updated: "2026-12-29"
+description: "How a solo lawyer can put AI to work on the business side, and the confidentiality, competence, and fee rules to check first."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-The first AI tool for a new solo is a written review habit. The model is second. Use AI for operations drafts before you put client facts into any system.
+AI can be the first assistant your firm can afford. It can also put a client's facts somewhere they should never be. So decide how you'll review its work before you decide which tool to buy, and start it on jobs that contain no client information.
 
 ## Check these duties first
 
@@ -51,4 +51,4 @@ Write five lines and keep them by the computer:
 4. Where the final work is stored
 5. When the client is told
 
-The [AI Prompt Pack for Solo Lawyers](/store/ai-prompt-pack-for-solo-lawyers/) includes 60+ operations prompts, a confidentiality and review checklist, and links to ethics guidance. The [AI Prompt Library](/guides/ai-prompt-library-law-firm-operations/) shows the categories. Review every output. A prompt is a draft.
+The [AI Prompt Pack for Solo Lawyers](/store/ai-prompt-pack-for-solo-lawyers/) gives you that page as a finished checklist, along with 65 operations prompts and links to the ethics guidance. To see how the prompts are built first, read the free [AI Prompt Library](/guides/ai-prompt-library-law-firm-operations/). Either way, review every output. What comes back is a draft, and the name on it is yours.

@@ -1,16 +1,16 @@
 ---
 title: "Stage 4: Grow clients"
-description: "Website, local listing, ads, reviews, and referrals for a new solo, without result promises."
-updated: "2026-12-29"
+description: "Get found, get chosen, and get the next referral. Website, listing, ads, and reviews for a new law firm."
+updated: "2026-12-31"
 ---
 
-Client growth for a new firm is mostly clarity and follow-up. People need to find you, understand what you do, and reach a person who answers.
+People can't hire a firm they can't find, and they won't hire one that doesn't call back. Most growth for a new firm comes down to those two things. Fix them before you spend anything on ads.
 
 ## Website
 
 A new solo site needs a homepage, a page for each practice area you actually take, an about page that states who you are and where you practice, and a contact path that works on a phone. Skip stock claims about being the best. Follow your state’s advertising rules.
 
-Use the [Law Firm Website Checklist](/guides/law-firm-website-checklist-new-solos/) and, if you want starter outlines, the [New Firm Marketing Swipe File](/store/new-firm-marketing-swipe-file/). That file includes homepage and practice-page outlines, Google Ads starters, a Google Business Profile checklist, and an advertising-rules reminder.
+Check your site against the [Law Firm Website Checklist](/guides/law-firm-website-checklist-new-solos/). If the page is still blank, the [New Firm Marketing Swipe File](/store/new-firm-marketing-swipe-file/) gives you homepage and practice-page outlines to fill in, Google Ads starters, a Google Business Profile checklist, and an advertising-rules check.
 
 ## Local listing
 
@@ -22,10 +22,10 @@ Do not buy ads until the site can turn a visitor into a consult and someone answ
 
 ## Reviews and referrals
 
-Ask for reviews with a short, even-handed request. Track referral sources. Thank people. Do not pay for reviews. Referral-fee rules vary; read your state’s rules before you offer anything of value for a referral. The [Reviews & Referrals Kit](/store/reviews-referrals-kit/) has request templates, a tracker, thank-you notes, and an ethics note.
+Ask for reviews with a short, even-handed request. Track who sends you work. Say thank you. Do not pay for reviews. Referral-fee rules vary, so read your state's rules before you offer anything of value for a referral. The [Reviews & Referrals Kit](/store/reviews-referrals-kit/) has the requests and thank-you notes written, a tracker that shows which partners send work that hires you, and an ethics note.
 
 ## Intake still comes first
 
-Marketing that produces unanswered leads is wasted. Keep the [Intake & Speed-to-Lead SOP](/store/intake-speed-to-lead-sop/) in place before you raise ad spend.
+Every unanswered lead is one you paid for and gave away. Put the [Intake & Speed-to-Lead SOP](/store/intake-speed-to-lead-sop/) in place before you raise your ad spend. All three kits are in the [Clients & Marketing Bundle](/store/bundles/clients-marketing/).
 
-Next: [Stage 5: Scale to $1M](/stages/scale-to-1m/).
+Calendar full? Go to [Stage 5: Scale to $1M](/stages/scale-to-1m/).

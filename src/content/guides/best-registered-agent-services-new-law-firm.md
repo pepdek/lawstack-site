@@ -1,11 +1,11 @@
 ---
 title: "Best Registered Agent Services for a New Law Firm"
-description: "What a registered agent does, and why this guide does not rank providers without verified prices."
-updated: "2026-12-29"
+description: "What a registered agent does for a new law firm, what to compare, and why we don't rank providers without checked prices."
+updated: "2026-12-31"
 affiliates: true
 ---
 
-A registered agent receives service of process and official mail for the entity. Many states require one. Some lawyers use a commercial agent so a home address is not the public service address. Whether that is wise is a privacy and ethics question for your situation.
+If you work from your kitchen table, the address on your public filings matters. A registered agent receives service of process and official mail for the entity, and many states require one. Some lawyers use a commercial agent to keep a home address off the record. Whether that's right for you is a privacy and ethics question.
 
 ## What to compare
 
@@ -21,4 +21,4 @@ Registered-agent prices were not verified on official pages. This guide does not
 
 See [LLC vs. PLLC](/guides/llc-vs-pllc-new-law-firm/) and [formation stack](/stacks/formation-insurance/).
 
-The [Entity, Bank & Trust Account Setup Workbook](/store/entity-bank-trust-account-setup-workbook/) is a setup-order checklist for the entity, bank accounts, and trust account. It is not a formation filing and not legal advice. The [Launch Bundle](/store/bundles/launch/) adds the 90-day checklist and the 3L-to-solo decision kit.
+The agent is one step of several. The [Entity, Bank & Trust Account Setup Workbook](/store/entity-bank-trust-account-setup-workbook/) puts the entity, bank accounts, and trust account in order. It is not a formation filing and not legal advice. The [Launch Bundle](/store/bundles/launch/) adds the 90-day checklist and the 3L-to-solo decision kit.

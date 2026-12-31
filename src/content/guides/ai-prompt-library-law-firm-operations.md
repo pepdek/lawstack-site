@@ -1,10 +1,10 @@
 ---
 title: "AI Prompt Library for Law Firm Operations"
-description: "Prompt categories for intake summaries, marketing drafts, SOPs, admin, and research prep, with a review rule."
-updated: "2026-12-29"
+description: "Where AI prompts help a small law firm: intake, marketing, procedures, admin, and research prep, plus a pattern you can copy."
+updated: "2026-12-31"
 ---
 
-Use prompts for operations drafts. Keep client identifiers out until confidentiality is checked. Review every output.
+Ask AI a vague question and you get a vague page you have to rewrite. Give it one job, the right limits, and a format, and you get a draft worth editing. Keep client identifiers out until you've checked confidentiality, and review every output.
 
 ## Categories
 
@@ -22,4 +22,4 @@ Use prompts for operations drafts. Keep client identifiers out until confidentia
 4. Output: a checklist, table, or draft
 5. Constraint: “Flag anything that needs attorney review.”
 
-Read [Best AI Tools for Solo Lawyers](/guides/best-ai-tools-solo-lawyers/) and ABA Formal Opinion 512 plus your state guidance. The paid [AI Prompt Pack](/store/ai-prompt-pack-for-solo-lawyers/) has 60+ prompts and a confidentiality checklist.
+Before you start, read [Best AI Tools for Solo Lawyers](/guides/best-ai-tools-solo-lawyers/), ABA Formal Opinion 512, and your state's guidance. If you'd rather not write prompts from scratch, the [AI Prompt Pack](/store/ai-prompt-pack-for-solo-lawyers/) has 65 of them across these five categories, plus a confidentiality and review checklist. It's $29, once.
