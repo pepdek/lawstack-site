@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import AgentScript from '../components/AgentScript.astro';
+import AgentSample from '../components/AgentSample.astro';
 import BuyButton from '../components/BuyButton.astro';
 import NotFor from '../components/NotFor.astro';
 import FullStackPricing from '../components/FullStackPricing.astro';
@@ -7,10 +9,8 @@ import Faq from '../components/Faq.astro';
 import StickyBuy from '../components/StickyBuy.astro';
 import { site, lawyeristLab } from '../config/site';
 import { pricing, formatUsd } from '../config/pricing';
-import { products, getProduct } from '../data/products';
+import { products } from '../data/products';
 import { storeFaq } from '../data/faq';
-
-const checklist = getProduct('90-day-firm-launch-checklist')!;
 
 const rules = [
   { title: 'Nobody has to pick you.', text: 'You passed the bar. That was the permission.', href: '/store/bundles/launch/' },
@@ -52,37 +52,42 @@ const featured = products.filter((product) =>
   }}
 >
   <section class="hero">
-    <p class="kicker">15 kits to open and run your own law firm</p>
-    <h1>They'll ask which firm hired you. Say your own name.</h1>
+    <p class="kicker">Back-office kits for new solo law firms</p>
+    <h1>Run your own law firm without the payroll.</h1>
     <p class="lede">
-      Law firm templates and checklists to launch and run your solo practice, from the first bank
-      account to the first tax return. Pay once. Start tonight.
+      Hand 15 law firm templates and kits to your AI assistant. It asks about your firm, then drafts
+      your launch plan, fee menu, intake script, and billing emails. You review and sign off. Pay once.
     </p>
     <BuyButton id="full-stack-lifetime" price={pricing.fullStack.lifetimeUpdates} label="Get all 15 kits" name="LawStack Full Stack + Lifetime Updates" />
   </section>
 
   <section class="section">
     <p class="section-num">01</p>
-    <h2>Here's your first week</h2>
-    <p>Four of the 48 tasks in the 90-day checklist, copied straight from the file.</p>
-    <div class="doc-preview">
-      <p class="small muted">{checklist.name} · Word, PDF, and Notion import</p>
-      <h3>{checklist.preview.heading}</h3>
-      <ol>
-        {checklist.preview.lines.map((line) => <li>{line}</li>)}
-      </ol>
-    </div>
+    <h2>Paste this. Answer six questions.</h2>
+    <p>
+      The script comes with your order and opens your files for you. Your assistant does the filling
+      in, and you do the deciding.
+    </p>
+    <AgentScript />
+    <p><a href="/agent/">See how the script works</a></p>
   </section>
 
   <section class="section">
     <p class="section-num">02</p>
-    <h2>I'd rather own a small firm than a small piece of a big one.</h2>
+    <h2>Get back something you can use</h2>
+    <p>This fee menu came out of one test run. It also shows what you'd earn if the work takes longer than you planned.</p>
+    <AgentSample />
+  </section>
+
+  <section class="section">
+    <p class="section-num">03</p>
+    <h2>Overhead comes out of your paycheck</h2>
     <p>
-      You know the tone. "Oh. You went solo." As if a firm of your own is what happens when nobody
-      calls you back. Look at the name on any old firm. It belongs to somebody who opened a door
-      before anyone told them it was a good idea.
+      A big firm can carry a tool nobody opens and a retainer nobody remembers signing. You can't.
+      When you're the only lawyer, every seat, subscription, and monthly fee is money you don't take
+      home.
     </p>
-    <p>Solo is the plan. These are the rules, and there's a set of kits behind each one.</p>
+    <p>So keep the firm small and keep the money. Five rules, with a set of kits behind each one.</p>
     <div class="grid-5">
       {
         rules.map((rule, index) => (
@@ -97,7 +102,7 @@ const featured = products.filter((product) =>
   </section>
 
   <section class="section">
-    <p class="section-num">03</p>
+    <p class="section-num">04</p>
     <h2>You haven't billed an hour. They want {dollars(lawyeristLab.monthlyFrom)} a month.</h2>
     <p>
       That is where Lawyerist Lab membership starts, on a {lawyeristLab.contractMonths}-month
@@ -141,7 +146,7 @@ const featured = products.filter((product) =>
           <tr>
             <td>What you get</td>
             <td>A dedicated strategist, quarterly planning, check-ins, weekly sessions, and a community</td>
-            <td>Checklists, procedures, spreadsheets, and AI prompts to edit and use today</td>
+            <td>15 kits and a script that has your AI assistant draft your documents from them</td>
           </tr>
         </tbody>
       </table>
@@ -149,11 +154,11 @@ const featured = products.filter((product) =>
   </section>
 
   <section class="section">
-    <p class="section-num">04</p>
+    <p class="section-num">05</p>
     <h2>Congratulations, counselor. You're also the receptionist.</h2>
     <p>
-      The name on the door comes with every other job in the building. Each kit gives you one of them
-      in writing, so you can do it well and go back to being the lawyer.
+      You opened a firm and got every other job in the building. Each kit takes one of them and gives
+      your assistant enough to draft it.
     </p>
     <div class="card-grid three">
       {

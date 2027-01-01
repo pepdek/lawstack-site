@@ -1,0 +1,38 @@
+---
+/** Output of a test run of the script with Claude on an invented firm, December 31, 2026. */
+const rows = [
+  { service: 'Powers of attorney and health directive', hours: 2, fee: '$690', rate: '$345', overrun: '$256' },
+  { service: 'Individual estate plan', hours: 6, fee: '$2,120', rate: '$347', overrun: '$257' },
+  { service: 'Married couple revocable trust', hours: 10, fee: '$3,540', rate: '$347', overrun: '$257' },
+];
+---
+
+<p class="table-hint">Each row stacks on a phone.</p>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th scope="col">Service</th>
+        <th scope="col">Hours</th>
+        <th scope="col">Flat fee</th>
+        <th scope="col">You earn per hour</th>
+        <th scope="col">If it runs 35% over</th>
+      </tr>
+    </thead>
+    <tbody>
+      {rows.map((row) => (
+        <tr>
+          <td>{row.service}</td>
+          <td>{row.hours}</td>
+          <td>{row.fee}</td>
+          <td>{row.rate}</td>
+          <td>{row.overrun}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<p class="small muted">
+  From our test run with Claude on a made-up estate planning solo who wants to earn $250 an hour and
+  has no staff. The hours are invented. Your fees come from your own numbers.
+</p>

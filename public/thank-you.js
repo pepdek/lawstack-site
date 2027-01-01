@@ -42,10 +42,42 @@
     } catch (e) {}
   }
 
+  function showAgent(agent) {
+    var box = document.querySelector('[data-agent]');
+    var script = document.querySelector('[data-agent-script]');
+    var copy = document.querySelector('[data-agent-copy]');
+    var file = document.querySelector('[data-agent-file]');
+    var status = document.querySelector('[data-agent-status]');
+    if (!box || !script || !agent || !agent.script) return;
+    script.value = agent.script;
+    if (file) file.href = agent.fileUrl;
+    if (copy) {
+      copy.addEventListener('click', function () {
+        function done() {
+          if (status) status.textContent = 'Copied. Paste it into a new chat with your assistant.';
+        }
+        function fallback() {
+          script.focus();
+          script.select();
+          var ok = false;
+          try { ok = document.execCommand('copy'); } catch (e) {}
+          if (ok) done();
+          else if (status) status.textContent = 'The script is selected. Press Ctrl+C or Cmd+C to copy it.';
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(script.value).then(done, fallback);
+        } else {
+          fallback();
+        }
+      });
+    }
+    box.hidden = false;
+  }
+
   function showReady(order) {
-    if (heading) heading.textContent = 'Thanks! Your download is ready.';
+    if (heading) heading.textContent = 'Thanks! Your files are ready.';
     if (lede) {
-      lede.textContent = 'Your payment was confirmed through Stripe. Download your files below.';
+      lede.textContent = 'Your payment was confirmed through Stripe. Start with the script, or download your files below.';
     }
     if (itemTarget) {
       itemTarget.textContent = order.name + ' ($' + order.price + ')';
@@ -74,6 +106,7 @@
           '</strong>). Bookmark this page if you want to download again later.';
       } catch (e) {}
     }
+    showAgent(order.agent);
     if (loadingBox) loadingBox.hidden = true;
     if (errorBox) errorBox.hidden = true;
     if (readyBox) readyBox.hidden = false;

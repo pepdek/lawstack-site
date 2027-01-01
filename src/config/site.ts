@@ -4,9 +4,9 @@ export const site = {
   url: 'https://lawstack.co',
   tagline: 'Law firm templates and checklists to launch and run your solo practice. Pay once.',
   description:
-    'Templates, checklists, and spreadsheets to open and run your own law firm. For solos and firms of up to 5 attorneys. Pay once and download today.',
+    'Run your own law firm without the payroll. 15 kits and a script for your AI assistant to draft your launch plan, fees, intake, and billing. Pay once.',
   positioning:
-    'Solo is the plan. LawStack makes the templates, checklists, and spreadsheets that help lawyers open a firm of their own and keep it running. You buy them once.',
+    'LawStack makes the back office for solo law firms: templates, checklists, and spreadsheets, plus a script that has your AI assistant draft them with you. You buy it once.',
   audience: 'Solos and firms of up to 5 attorneys, from 3L through a $1M/year practice.',
   pricesChecked: '2026-12-29',
   productDisclaimer:

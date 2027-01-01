@@ -101,3 +101,11 @@ Keep a note of each campaign name so later reports can be compared.
 - Privacy, terms, refunds, and affiliate disclosure pages
 
 Checkout uses live Stripe Payment Links (no secrets in this repository). GA4 (`G-7684XHBVTX`) and Cloudflare Web Analytics are active.
+
+## Agent links ("For your agent")
+
+Every paid order gets a private link, `/agent/k/<key>`, that serves text versions of the kits in that order. The order page puts the link inside the script from `src/data/agent.ts`.
+
+- Kit text lives in the `DOWNLOADS` KV namespace as `text:<product-id>`. Never commit it, because this repo is public. When a kit's ZIP changes, update its `text:` key too.
+- Links are stored as `agent:<key>` and last one year.
+- To shut a link off after a refund, set that key's value to `{"slug":"...","created":0,"revoked":true}`. Deleting it is not enough: opening the order page again within 30 days would bring it back.

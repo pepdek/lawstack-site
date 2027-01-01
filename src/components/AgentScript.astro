@@ -1,0 +1,11 @@
+---
+import { AGENT_LINK_PLACEHOLDER, buildAgentScript } from '../data/agent';
+import { products } from '../data/products';
+
+const paragraphs = buildAgentScript(AGENT_LINK_PLACEHOLDER, products.map((product) => product.id)).split('\n\n');
+---
+
+<div class="doc-preview">
+  <p class="small muted">The Full Stack script. Your private file link goes in when you buy.</p>
+  {paragraphs.map((paragraph) => <p style="white-space:pre-line;overflow-wrap:anywhere;">{paragraph}</p>)}
+</div>

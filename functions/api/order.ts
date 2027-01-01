@@ -1,5 +1,7 @@
 import type { PagesContext } from '../_lib/types';
 import { resolveOrder } from '../_lib/catalog';
+import { ensureAgentLink, kitsForSlug } from '../_lib/agent';
+import { buildAgentScript } from '../../src/data/agent';
 
 function jsonResponse(body: unknown, status: number): Response {
   return new Response(JSON.stringify(body), {
@@ -51,6 +53,20 @@ export async function onRequestGet(context: PagesContext): Promise<Response> {
   }
 
   const { order, item, expiresAt } = result;
+
+  // The downloads matter most, so a problem here must never block them.
+  let agent: { script: string; fileUrl: string } | null = null;
+  try {
+    const key = await ensureAgentLink(context.env, order.sessionId, item.slug, order.created);
+    const kits = kitsForSlug(item.slug);
+    if (key && kits.length) {
+      const link = `${url.origin}/agent/k/${key}`;
+      agent = { script: buildAgentScript(link, kits), fileUrl: `${link}/all.txt?download=1` };
+    }
+  } catch {
+    agent = null;
+  }
+
   return jsonResponse(
     {
       ok: true,
@@ -60,6 +76,7 @@ export async function onRequestGet(context: PagesContext): Promise<Response> {
       price: item.price,
       created: order.created,
       expiresAt,
+      agent,
       downloads: item.downloads.map((d) => ({
         id: d.id,
         label: d.label,

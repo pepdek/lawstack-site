@@ -1,0 +1,75 @@
+---
+import Base from '../layouts/Base.astro';
+import AgentScript from '../components/AgentScript.astro';
+import AgentSample from '../components/AgentSample.astro';
+import BuyButton from '../components/BuyButton.astro';
+import Disclaimer from '../components/Disclaimer.astro';
+import StickyBuy from '../components/StickyBuy.astro';
+import { agentSteps } from '../data/agent';
+import { products } from '../data/products';
+import { pricing } from '../config/pricing';
+---
+
+<Base
+  title="For your agent"
+  description="One script that hands your AI assistant 15 law firm kits. It asks about your firm, then drafts your launch plan, fees, intake script, and billing emails."
+>
+  <section class="hero">
+  <p class="kicker">For your agent</p>
+  <h1>Paste one script. Get your back office drafted.</h1>
+  <p class="lede">
+    You could fill in 15 kits by hand. Or give them to the AI assistant you already use, answer six
+    questions, and read what comes back.
+  </p>
+  <BuyButton id="full-stack-lifetime" price={pricing.fullStack.lifetimeUpdates} label="Get the script and all 15 kits" name="LawStack Full Stack + Lifetime Updates" />
+  </section>
+
+  <h2>The script</h2>
+  <AgentScript />
+
+  <h2>How it works</h2>
+  <ol>
+    <li>Buy the kits. Your script is on the order page, with your private file link already in it.</li>
+    <li>Paste it into a new chat with your assistant.</li>
+    <li>Answer its questions: state, practice area, opening date, monthly budget, hourly rate, and what's already done. It asks for a few more numbers as it goes, like your savings.</li>
+    <li>It drafts one document at a time and waits for your OK.</li>
+  </ol>
+  <p>
+    Your assistant needs to be able to open a web link. If yours can't, download the same files as one
+    text file and attach it.
+  </p>
+
+  <h2>What you end up with</h2>
+  <ol>
+    {agentSteps.map((step) => <li><strong>{step.title}.</strong> {step.result}</li>)}
+  </ol>
+
+  <h2>Here's a fee menu it drafted</h2>
+  <AgentSample />
+
+  <h2>The files it reads</h2>
+  <p>All 15 kits as plain text, including every spreadsheet formula. Your link opens the ones you bought.</p>
+  <ul>
+    {products.map((product) => (
+      <li><a href={`/store/${product.id}/`}>{product.name}</a></li>
+    ))}
+  </ul>
+
+  <h2>What it won't do</h2>
+  <ul>
+    <li>Sign anything, file anything, or talk to a client. That's you.</li>
+    <li>Tell you what your state's rules are. It gives you a list to check with your state bar.</li>
+    <li>Need client names or case facts. Keep them out of the chat.</li>
+    <li>Get everything right. AI makes mistakes, so read each page before you use it.</li>
+  </ul>
+  <p>
+    Don't want to use AI? Every kit also comes as Word, Excel, and PDF files you can fill in yourself.
+  </p>
+  <Disclaimer />
+  <StickyBuy
+    id="full-stack-lifetime"
+    price={pricing.fullStack.lifetimeUpdates}
+    label="Get the script and kits"
+    name="LawStack Full Stack + Lifetime Updates"
+  />
+</Base>

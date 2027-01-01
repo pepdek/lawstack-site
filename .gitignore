@@ -22,3 +22,6 @@ pnpm-debug.log*
 
 # editor
 .idea/
+
+# wrangler local state
+.wrangler/

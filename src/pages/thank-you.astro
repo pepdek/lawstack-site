@@ -37,8 +37,36 @@ catalog['full-stack-lifetime'] = {
       <p>This usually takes a second.</p>
     </div>
 
+    <div class="callout" data-agent hidden>
+      <h2>Hand it to your assistant</h2>
+      <p>
+        Copy this script into a new chat with your AI assistant. Your private file link is already in
+        it. The assistant will ask about your firm and then draft your documents one at a time.
+      </p>
+      <p>
+        <label for="agent-script"><strong>Your script</strong></label>
+        <textarea
+          id="agent-script"
+          data-agent-script
+          readonly
+          rows="14"
+          style="display:block;box-sizing:border-box;width:100%;margin-top:0.5rem;padding:0.75rem;font:inherit;color:inherit;background:#fff;border:1px solid currentColor;border-radius:6px;"
+        ></textarea>
+      </p>
+      <p>
+        <button type="button" class="btn btn-primary" data-agent-copy>Copy the script</button>{' '}
+        <a class="btn btn-secondary" data-agent-file href="#agent-script">Download the files as text</a>
+      </p>
+      <p role="status" data-agent-status></p>
+      <p class="small">
+        If your assistant can't open links, download the text file and attach it to the chat with the
+        script. Anyone with your link can read your files, so treat it like a password. It works for a
+        year. Keep client names and case facts out of the chat.
+      </p>
+    </div>
+
     <div class="callout" data-order-ready hidden>
-      <h2>Your files are ready</h2>
+      <h2>Your files</h2>
       <p>
         Order for <strong data-purchased-item>your LawStack kit</strong>. Download the ZIP below, then open it and pick one file to start with today.
       </p>

@@ -10,6 +10,16 @@ export const storeFaq = [
       'Pep Dekker makes them, and he is not a lawyer. He is an operator with a marketing background in regulated industries, legal included. LawStack covers the business side of the firm. You bring the law.',
   },
   {
+    question: 'How does the AI part work?',
+    answer:
+      'Your order page has a script with a private link to text versions of your files. Paste it into the AI assistant you already use. It asks about your firm, then drafts your documents one at a time for you to check. We do not supply the assistant, and it needs to open links or accept an attached file. The link works for a year.',
+  },
+  {
+    question: 'Do I have to use AI?',
+    answer:
+      'No. Every kit comes as files you can open and fill in yourself. The script is there so you do not have to start with a blank form.',
+  },
+  {
     question: 'Is this a subscription or a coaching contract?',
     answer:
       'No. You pay once for a download. There is no monthly fee and no contract. Full Stack is a one-time $149 purchase, and future updates are included.',
@@ -32,6 +42,6 @@ export const storeFaq = [
   {
     question: 'Can I share or resell the files?',
     answer:
-      'The files are licensed for use in your own firm. Edit them however your practice needs. You may not resell, republish, or share them as a product of your own.',
+      'The files are licensed for use in your own firm. Edit them however your practice needs. You can give them to your own AI assistant. You may not resell, republish, or share them as a product of your own, and please keep your private link to yourself.',
   },
 ] as const;
