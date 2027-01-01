@@ -39,8 +39,9 @@ export async function onRequestGet({ request, env, params }: Context): Promise<R
       const product = getProduct(id)!;
       return `## ${product.name}\n${product.promise}\n${base}/${id}.txt`;
     });
+    const count = kits.length === 1 ? 'There is 1 kit.' : `There are ${kits.length} kits. Open each link below separately.`;
     return text(
-      `# LawStack files for this firm\n\n${NOTICE}\n\n${kits.length === 1 ? 'There is 1 kit.' : `There are ${kits.length} kits.`} Each link below is plain text. Spreadsheets list each cell and its formula, so the math can be redone with the firm's own numbers.\n\nEverything in one file: ${base}/all.txt\n\n${lines.join('\n\n')}\n`,
+      `# LawStack files for this firm\n\n${NOTICE}\n\n${count} Each one is plain text. Spreadsheets list every cell and its formula, so the math can be redone with the firm's own numbers.\n\n${lines.join('\n\n')}\n\n## Everything in one file\nLong. Some tools cut it off partway, so use the separate links when you can.\n${base}/all.txt\n`,
     );
   }
 
