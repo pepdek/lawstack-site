@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import Disclaimer from '../components/Disclaimer.astro';
+
+const consentText =
+  'I agree that PepDek LLC (LawStack) may store my email address to send me the free Solo Firm Launch Checklist and occasional LawStack updates. I can unsubscribe or ask for deletion by emailing team@lawstack.co.';
+---
+
+<Base
+  title="Solo Firm Launch Checklist (free sample)"
+  description="A free one-page launch checklist for new solo firms. Enter your email to download the sample drawn from the 90-day guide."
+>
+  <p class="kicker">Free sample</p>
+  <h1>Solo Firm Launch Checklist</h1>
+  <p class="lede">
+    A one-page outline of the first 90 days: permission and structure, money and trust, then work and
+    clients. It is the short version of the free 90-day guide. The paid kit is the week-by-week working copy.
+  </p>
+  <Disclaimer />
+
+  <form class="form" data-subscribe method="post" action="/api/subscribe" novalidate>
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" />
+
+    <div class="hp" aria-hidden="true">
+      <label for="website">Website</label>
+      <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+
+    <label class="consent">
+      <input name="consent" type="checkbox" required />
+      <span>{consentText} See the <a href="/privacy/">privacy policy</a>.</span>
+    </label>
+
+    <p>
+      <button class="btn btn-primary" type="submit">Email me the checklist</button>
+    </p>
+    <p class="form-status" data-subscribe-status role="status"></p>
+  </form>
+
+  <div class="callout" data-subscribe-success hidden>
+    <h2>Your checklist is ready</h2>
+    <p>Download the PDF, or open the printable page and use your browser’s print command.</p>
+    <p>
+      <a class="btn btn-primary" data-subscribe-pdf href="/solo-firm-launch-checklist.pdf">Download the PDF</a>{' '}
+      <a class="btn btn-secondary" data-subscribe-html href="/solo-firm-launch-checklist.html">Open the printable checklist</a>
+    </p>
+  </div>
+
+  <h2>What this sample covers</h2>
+  <ul>
+    <li>Days 1–30: admission, entity, EIN, malpractice quotes, and runway.</li>
+    <li>Days 31–60: operating account, IOLTA homework, payments, books, and bar registration.</li>
+    <li>Days 61–90: software, files, intake, a simple website, and a reviewed engagement-letter start.</li>
+  </ul>
+  <p>
+    The working copy is the <a href="/store/90-day-firm-launch-checklist/">90-Day Firm Launch Checklist</a>:
+    48 tasks across 12 weeks, with gate checks. The free outline lives on the{' '}
+    <a href="/guides/how-to-open-a-law-firm-90-day-checklist/">90-day guide</a>.
+  </p>
+  <script is:inline src="/subscribe.js" defer></script>
+</Base>

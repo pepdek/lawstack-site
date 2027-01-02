@@ -39,7 +39,7 @@ npm run check:links
 | Stripe checkout URLs | `src/config/checkout.ts` | Live Stripe Payment Links. Leave unused links in Stripe; do not delete them there. |
 | Store prices | `src/config/pricing.ts` | Product, bundle, Full Stack, and order-bump prices. |
 | Affiliate URLs | `src/config/affiliates.ts` | Paste `affiliateUrl` and set `approved: true` after a program accepts the site. |
-| Updates / contact | `src/config/newsletter.ts` | There is no mailing list. The updates page asks visitors to email `team@lawstack.co`. |
+| Updates / contact | `src/config/newsletter.ts` | Contact stays on `team@lawstack.co`. The free checklist signup is `/free-checklist/`. |
 | GA4 measurement ID | `src/config/analytics.ts` | Fill `ga4MeasurementId`. Empty means Google Analytics does not load. |
 | Cloudflare Web Analytics token | `src/config/analytics.ts` | Fill `cloudflareWebAnalyticsToken`. Empty means that beacon does not load. |
 | Google Search Console | `src/config/analytics.ts` | Fill `googleSiteVerification` with the HTML-tag content value. |
@@ -65,7 +65,7 @@ If you leave the policy unchanged, the browser will block those scripts.
 - [x] Contact email set to `team@lawstack.co` in `security.txt`, privacy, and refunds
 - [x] Confirm the refund window and contact path before sales open
 - [x] Create Stripe products and paste checkout URLs, then set checkout `live: true`
-- [x] Newsletter form replaced with email contact until a provider exists
+- [x] Free checklist signup stores emails in Workers KV; contact stays on email
 - [ ] Apply to affiliate programs you want, then paste approved URLs
 - [ ] Recheck vendor prices, especially quote-only rows
 - [ ] Add a GA4 ID and/or Cloudflare Web Analytics token if you want analytics
@@ -73,7 +73,7 @@ If you leave the policy unchanged, the browser will block those scripts.
 - [ ] Turn on Turnstile only after a form backend or provider can verify it
 - [ ] Update `_headers` if you enable any third-party script or form host
 - [ ] Read the disclaimer, privacy, terms, refunds, and affiliate pages once more before launch
-- [ ] Choose a newsletter provider before collecting emails (the site still asks visitors to email the team)
+- [ ] Export checklist signups from KV when you want to send updates (see below). There is still no third-party email service.
 
 ## UTM naming convention
 
@@ -101,6 +101,31 @@ Keep a note of each campaign name so later reports can be compared.
 - Privacy, terms, refunds, and affiliate disclosure pages
 
 Checkout uses live Stripe Payment Links (no secrets in this repository). GA4 (`G-7684XHBVTX`) and Cloudflare Web Analytics are active.
+
+LawStack is published and operated by PepDek LLC.
+
+## Free checklist signup
+
+`/free-checklist/` offers a one-page Solo Firm Launch Checklist sample. The form posts to `/api/subscribe`. That Pages Function checks same-origin, a honeypot field, email format, a required consent box, and a per-IP-hash rate limit, then stores the record in the existing `DOWNLOADS` KV namespace.
+
+Stored fields: email, consent text, timestamp, source page, and UTM parameters. Keys use the prefix `subscriber:`. Rate-limit keys use `ratelimit:subscribe:`.
+
+The download is shown on the page immediately. No third-party email service is used.
+
+KV namespace: `lawstack-downloads` (`4cf9906a362a41d28457dfdab77c275b`), bound as `DOWNLOADS`.
+
+Export later with Wrangler (admin-free, from a machine that can log in to this Cloudflare account):
+
+```bash
+npx wrangler kv key list --namespace-id 4cf9906a362a41d28457dfdab77c275b --prefix subscriber: --remote
+npx wrangler kv key get --namespace-id 4cf9906a362a41d28457dfdab77c275b "subscriber:person@example.com" --remote
+```
+
+To delete a signup after someone emails `team@lawstack.co`:
+
+```bash
+npx wrangler kv key delete --namespace-id 4cf9906a362a41d28457dfdab77c275b "subscriber:person@example.com" --remote
+```
 
 ## Agent links ("For your agent")
 

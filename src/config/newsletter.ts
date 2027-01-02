@@ -1,6 +1,6 @@
 /**
- * There is no newsletter provider. The public page asks visitors to email
- * the team instead of collecting addresses in a form that stores nothing.
+ * Contact stays on email. The free checklist signup lives at /free-checklist/
+ * and stores addresses in the DOWNLOADS KV namespace.
  */
 export const newsletter = {
   name: 'Contact',

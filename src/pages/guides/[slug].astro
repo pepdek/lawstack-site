@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import AffiliateNote from '../../components/AffiliateNote.astro';
+import ChecklistCta from '../../components/ChecklistCta.astro';
 import { guides } from '../../data/nav';
 import { site } from '../../config/site';
 
@@ -31,8 +32,8 @@ const schema = {
   dateModified: frontmatter.updated,
   image: `${site.url}/og.jpg`,
   mainEntityOfPage: `${site.url}/guides/${guide.slug}/`,
-  author: { '@type': 'Organization', name: site.name, url: site.url },
-  publisher: { '@type': 'Organization', name: site.name, url: site.url },
+  author: { '@type': 'Organization', name: site.publisher, url: site.url },
+  publisher: { '@type': 'Organization', name: site.publisher, url: site.url },
 };
 ---
 
@@ -52,4 +53,5 @@ const schema = {
   <article class="prose">
     <Content />
   </article>
+  {guide.slug === 'how-to-open-a-law-firm-90-day-checklist' && <ChecklistCta />}
 </Base>

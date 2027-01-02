@@ -1,5 +1,6 @@
 export const site = {
   name: 'LawStack',
+  publisher: 'PepDek LLC',
   domain: 'lawstack.co',
   url: 'https://lawstack.co',
   tagline: 'Law firm templates and checklists to launch and run your solo practice. Pay once.',

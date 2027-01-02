@@ -27,8 +27,8 @@ const schema = {
   dateModified: frontmatter.updated,
   image: `${site.url}/og.jpg`,
   mainEntityOfPage: `${site.url}/stages/${stage.slug}/`,
-  author: { '@type': 'Organization', name: site.name, url: site.url },
-  publisher: { '@type': 'Organization', name: site.name, url: site.url },
+  author: { '@type': 'Organization', name: site.publisher, url: site.url },
+  publisher: { '@type': 'Organization', name: site.publisher, url: site.url },
 };
 ---
 
