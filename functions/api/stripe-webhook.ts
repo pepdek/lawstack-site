@@ -5,6 +5,7 @@ import {
   PAYMENT_LINK_TO_SLUG,
   type StoredOrder,
 } from '../_lib/catalog';
+import { sendMetaPurchase } from '../_lib/meta-capi';
 
 function timingSafeEqualHex(a: string, b: string): boolean {
   if (a.length !== b.length) return false;
@@ -87,6 +88,9 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
         currency?: string | null;
         payment_link?: string | null;
         metadata?: Record<string, string> | null;
+        client_reference_id?: string | null;
+        customer_email?: string | null;
+        customer_details?: { email?: string | null } | null;
       };
     };
   };
@@ -122,6 +126,7 @@ export async function onRequestPost(context: PagesContext): Promise<Response> {
         await env.DOWNLOADS.put(`order:${session.id}`, JSON.stringify(order), {
           expirationTtl: DOWNLOAD_WINDOW_SECONDS,
         });
+        context.waitUntil(sendMetaPurchase(env, session, slug));
       }
     }
   }

@@ -566,6 +566,37 @@ tr:last-child td {
   min-height: 1.4rem;
 }
 
+.consent-banner {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: calc(var(--z-sticky) + 1);
+  background: var(--bg);
+  border-top: 2px solid var(--fg);
+  padding: var(--space-4) 0 calc(var(--space-4) + env(safe-area-inset-bottom, 0px));
+}
+
+.consent-banner[hidden],
+[data-privacy-choices][hidden] {
+  display: none;
+}
+
+.consent-banner-inner {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.consent-banner-actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.consent-banner-actions .btn {
+  flex: 1 1 8rem;
+}
+
 .list-plain {
   list-style: none;
   padding: 0;

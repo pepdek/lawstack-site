@@ -111,10 +111,32 @@
     if (errorBox) errorBox.hidden = true;
     if (readyBox) readyBox.hidden = false;
     firePurchaseEvent(order);
+    try {
+      window.dispatchEvent(new CustomEvent('lawstack:order-confirmed', { detail: order }));
+    } catch (e) {}
   }
 
   var params = new URLSearchParams(window.location.search);
-  var sessionId = params.get('session_id') || '';
+  var sessionId = window.__lawstackSessionId || params.get('session_id') || '';
+  try {
+    if (!sessionId) sessionId = sessionStorage.getItem('ls_thank_you_session') || '';
+    if (sessionId) {
+      window.__lawstackSessionId = sessionId;
+      sessionStorage.setItem('ls_thank_you_session', sessionId);
+    }
+    if (params.get('session_id')) {
+      params.delete('session_id');
+      var next = window.location.pathname + (params.toString() ? '?' + params.toString() : '') + window.location.hash;
+      window.history.replaceState({}, '', next);
+    }
+  } catch (e) {}
+
+  var saveBox = document.querySelector('[data-save-link]');
+  var saveInput = document.querySelector('[data-save-order-link]');
+  if (sessionId && saveBox && saveInput) {
+    saveInput.value = window.location.origin + '/thank-you/?session_id=' + encodeURIComponent(sessionId);
+    saveBox.hidden = false;
+  }
 
   if (!sessionId) {
     showError('No order ID was found in this URL. Check your Stripe confirmation or email team@lawstack.co.');

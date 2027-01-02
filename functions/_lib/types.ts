@@ -12,6 +12,10 @@ export interface Env {
   DOWNLOADS: KVNamespace;
   STRIPE_WEBHOOK_SECRET?: string;
   STRIPE_SECRET_KEY?: string;
+  META_PIXEL_ID?: string;
+  META_CAPI_ACCESS_TOKEN?: string;
+  META_TEST_EVENT_CODE?: string;
+  META_GRAPH_API_VERSION?: string;
 }
 
 export interface PagesContext {

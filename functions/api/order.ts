@@ -1,6 +1,7 @@
 import type { PagesContext } from '../_lib/types';
 import { resolveOrder } from '../_lib/catalog';
 import { ensureAgentLink, kitsForSlug } from '../_lib/agent';
+import { centsToDollars, purchaseEventId } from '../_lib/meta';
 import { buildAgentScript } from '../../src/data/agent';
 
 function jsonResponse(body: unknown, status: number): Response {
@@ -67,6 +68,9 @@ export async function onRequestGet(context: PagesContext): Promise<Response> {
     agent = null;
   }
 
+  const amountTotal = centsToDollars(order.amountTotal ?? null);
+  const eventId = await purchaseEventId(order.sessionId);
+
   return jsonResponse(
     {
       ok: true,
@@ -74,6 +78,9 @@ export async function onRequestGet(context: PagesContext): Promise<Response> {
       slug: item.slug,
       name: item.name,
       price: item.price,
+      amountTotal,
+      currency: (order.currency || 'usd').toUpperCase(),
+      event_id: eventId,
       created: order.created,
       expiresAt,
       agent,
