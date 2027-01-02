@@ -534,6 +534,11 @@ tr:last-child td {
   max-width: 40rem;
 }
 
+.form[hidden],
+[data-subscribe-success][hidden] {
+  display: none;
+}
+
 .form fieldset {
   border: 0;
   margin: 0 0 var(--space-5);
@@ -560,6 +565,28 @@ tr:last-child td {
   font: inherit;
   background: var(--surface);
   color: var(--fg);
+}
+
+.form .consent {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+  font-weight: 400;
+}
+
+.form .consent input {
+  margin-top: 0.3rem;
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: 0 0 auto;
+}
+
+.hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
 }
 
 .form-status {

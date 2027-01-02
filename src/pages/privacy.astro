@@ -1,13 +1,14 @@
 ---
 import Base from '../layouts/Base.astro';
 import { analytics } from '../config/analytics';
+import { site } from '../config/site';
 ---
 
-<Base title="Privacy" description="How LawStack handles information on this static site.">
+<Base title="Privacy" description="How LawStack handles information on this site.">
   <h1>Privacy</h1>
   <p>Last updated: January 2, 2027.</p>
   <p>
-    This site is a static publication. It does not run its own user accounts or comments.
+    This site is published by {site.publisher}. It does not run its own user accounts or comments.
   </p>
   <h2>What this site collects</h2>
   <ul>
@@ -19,14 +20,23 @@ import { analytics } from '../config/analytics';
       <strong>Checkout:</strong> Payments are processed by Stripe (<a href="https://stripe.com/privacy" rel="noopener noreferrer" target="_blank">Stripe Privacy Policy</a>). Stripe collects the email address and payment details needed to complete your order and issue a receipt. LawStack never sees or stores your card number. To run your order page we store your Stripe order ID, what you bought, and a private link to your files. The order record is kept for 30 days and the private link for a year. If you give that link to an AI assistant, that company's own privacy terms apply to your chat.
     </li>
     <li>
-      <strong>Email:</strong> If you write to <a href="mailto:team@lawstack.co">team@lawstack.co</a>, we use that message and your email address to reply. This site does not collect newsletter signups.
+      <strong>Email:</strong> If you write to <a href="mailto:team@lawstack.co">team@lawstack.co</a>, we use that message and your email address to reply.
+    </li>
+    <li>
+      <strong>Free checklist signup:</strong> If you request the Solo Firm Launch Checklist, we store your email address, the consent text you agreed to, the time of signup, the page you used, and any UTM campaign parameters in the link. The checklist is shown on the page right after signup. We keep the email for a consent record and occasional LawStack updates. We keep checklist signups until you ask us to delete them. We do not sell the list. There is no third-party email service on this form.
     </li>
   </ul>
+  <h2>Unsubscribe or delete a signup</h2>
+  <p>
+    You can unsubscribe or ask us to delete a signup anytime by emailing{' '}
+    <a href="mailto:team@lawstack.co">team@lawstack.co</a> from the address you used, or by telling us
+    that address. We will remove the stored signup.
+  </p>
   <h2>Forms and Turnstile</h2>
   <p>
-    This site does not currently collect form submissions. If a form is added later, it may use
-    Cloudflare Turnstile. Turnstile is off by default. When it is turned on, Cloudflare may process
-    technical signals needed to tell people from bots.
+    The free checklist form is processed by a LawStack function on this site. Cloudflare Turnstile is
+    off by default. When it is turned on, Cloudflare may process technical signals needed to tell
+    people from bots.
   </p>
   <h2>Advertising measurement</h2>
   <p>
