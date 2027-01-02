@@ -56,6 +56,7 @@ The current policy only allows this site. After you fill an analytics ID, add th
 - GA4: `https://www.googletagmanager.com` and `https://www.google-analytics.com` (and `https://analytics.google.com` if reports require it)
 - Cloudflare Web Analytics: `https://static.cloudflareinsights.com` and `https://cloudflareinsights.com`
 - Turnstile: `https://challenges.cloudflare.com` in `script-src` and `frame-src`
+- Meta Pixel: already listed in `public/_headers` (`https://connect.facebook.net` and `https://www.facebook.com`). Inline scripts stay blocked.
 
 If you leave the policy unchanged, the browser will block those scripts.
 
@@ -72,6 +73,7 @@ If you leave the policy unchanged, the browser will block those scripts.
 - [ ] Add the Search Console verification value and submit the sitemap
 - [ ] Turn on Turnstile only after a form backend or provider can verify it
 - [ ] Update `_headers` if you enable any third-party script or form host
+- [ ] Set Meta Pages env vars if you want advertising measurement (see below). Leave them unset to keep tracking off.
 - [ ] Read the disclaimer, privacy, terms, refunds, and affiliate pages once more before launch
 - [ ] Export checklist signups from KV when you want to send updates (see below). There is still no third-party email service.
 
@@ -134,3 +136,26 @@ Every paid order gets a private link, `/agent/k/<key>`, that serves text version
 - Kit text lives in the `DOWNLOADS` KV namespace as `text:<product-id>`. Never commit it, because this repo is public. When a kit's ZIP changes, update its `text:` key too.
 - Links are stored as `agent:<key>` and last one year.
 - To shut a link off after a refund, set that key's value to `{"slug":"...","created":0,"revoked":true}`. Deleting it is not enough: opening the order page again within 30 days would bring it back.
+
+## Meta Pixel and Conversions API
+
+Tracking stays fully off unless both `META_PIXEL_ID` and `META_CAPI_ACCESS_TOKEN` are set in Cloudflare Pages. The site builds and sells with those variables unset.
+
+Set these in the Pages project (Production, and Preview only if you want a preview test):
+
+| Variable | Secret? | Purpose |
+| --- | --- | --- |
+| `META_PIXEL_ID` | No. Served by `/api/meta-config`. | Public pixel ID. |
+| `META_CAPI_ACCESS_TOKEN` | Yes. Never commit it. | Conversions API token. |
+| `META_TEST_EVENT_CODE` | Optional | Meta test-event code. |
+| `META_GRAPH_API_VERSION` | Optional | Defaults to `v21.0`. |
+
+The browser loads `/meta-pixel.js` from the layout. The pixel itself loads only on `lawstack.co`, only after Accept, and never on `/agent/`, `/download`, or `/api` routes. Decline and Global Privacy Control keep it off. Footer **Privacy choices** reopens the banner.
+
+On Accept, the browser posts `/api/meta-checkout`. That stores consent, `_fbc`, `_fbp`, user agent, and UTMs in `DOWNLOADS` under `meta:checkout:<id>` for 30 days, then adds `client_reference_id=<id>` to live Stripe Payment Links.
+
+`/thank-you/` strips `session_id` from the visible URL before the pixel can load, keeps the ID in memory, and shows a saveable link. Browser Purchase fires only after `/api/order` confirms a paid order. The event ID is SHA-256 of `lawstack.meta.purchase:` plus the session ID.
+
+The Stripe webhook still verifies the signature and saves the paid order first. After that it may send a Conversions API Purchase with the same event ID, hashed lowercase email, stored cookies, and user agent, but only when a consent record exists. Failures are caught and timed out. They never block downloads. Old orders are not backfilled. Tokens, emails, and session IDs are not written to logs.
+
+A per-order marker `meta:purchase:<session id>` stops duplicate server sends.
