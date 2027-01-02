@@ -2,7 +2,7 @@ import type { PagesContext } from '../_lib/types';
 import { clamp, clientIp, isSameOrigin, jsonResponse, sha256Hex } from '../_lib/request';
 
 const CONSENT_TEXT =
-  'I agree that PepDek LLC (LawStack) may store my email address to send me the free Solo Firm Launch Checklist and occasional LawStack updates. I can unsubscribe or ask for deletion by emailing team@lawstack.co.';
+  'I agree that PepDek LLC (LawStack) may store my email address. The checklist is shown on this page right after signup. The email is kept for occasional LawStack updates. I can unsubscribe or ask for deletion anytime by emailing team@lawstack.co.';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const RATE_LIMIT = 8;
