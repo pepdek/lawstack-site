@@ -7,7 +7,7 @@ export const storeFaq = [
   {
     question: 'Who makes these? Are you a lawyer?',
     answer:
-      'Pep Dekker makes them, and he is not a lawyer. He is an operator with a marketing background in regulated industries, legal included. LawStack covers the business side of the firm. You bring the law.',
+      'PepDek LLC publishes them. LawStack is not a law firm. The kits cover the business side of opening and running a firm: templates, checklists, and spreadsheets you edit for your practice. You bring the law.',
   },
   {
     question: 'How does the AI part work?',

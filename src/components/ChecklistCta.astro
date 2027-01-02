@@ -1,0 +1,21 @@
+---
+interface Props {
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+---
+
+<p class={compact ? 'small' : undefined}>
+  {compact ? (
+    <>
+      Free sample: <a href="/free-checklist/">Solo Firm Launch Checklist</a>
+    </>
+  ) : (
+    <>
+      Want the short version first? Get the free{' '}
+      <a href="/free-checklist/">Solo Firm Launch Checklist</a>, a one-page sample from the 90-day
+      guide.
+    </>
+  )}
+</p>

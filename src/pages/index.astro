@@ -6,6 +6,7 @@ import BuyButton from '../components/BuyButton.astro';
 import NotFor from '../components/NotFor.astro';
 import FullStackPricing from '../components/FullStackPricing.astro';
 import Faq from '../components/Faq.astro';
+import ChecklistCta from '../components/ChecklistCta.astro';
 import StickyBuy from '../components/StickyBuy.astro';
 import { site, lawyeristLab } from '../config/site';
 import { pricing, formatUsd } from '../config/pricing';
@@ -178,16 +179,13 @@ const featured = products.filter((product) =>
   <NotFor />
 
   <section class="section">
-    <h2>You bring the law. I'll bring the rest.</h2>
+    <h2>You bring the law. LawStack covers the rest.</h2>
     <p>
-      I'm Pep Dekker. I'm not a lawyer. I build businesses, and I've spent eighteen years marketing
-      them in regulated industries, legal included.
-    </p>
-    <p>
-      I like people who start things. I don't like watching them get charged by the month for the
-      nerve. You pay LawStack once, and the files are yours to run your firm with.
+      LawStack is published by PepDek LLC. The kits are business and operations files for opening
+      and running a firm. You pay once, and the files are yours to edit.
     </p>
     <p><a href="/about/">How LawStack works</a></p>
+    <ChecklistCta />
   </section>
 
   <FullStackPricing />
